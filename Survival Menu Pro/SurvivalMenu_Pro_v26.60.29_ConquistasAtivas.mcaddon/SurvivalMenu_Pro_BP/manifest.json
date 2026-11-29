@@ -1,8 +1,8 @@
 {
   "format_version": 2,
   "header": {
-    "name": "SurvivalMenu Pro v26.60.29 [BP - Logros activos]",
-    "description": "Menú de trucos, grimorio del menú en la mano, teclado de armaduras y herramientas encantadas, VeinMiner y multiplicador con logros 100 % activos | Optimizado para Minecraft Bedrock 26.60.29 sin desactivar los logros",
+    "name": "SurvivalMenu Pro v26.60.29 [BP - Datos y scripts]",
+    "description": "Menú de supervivencia, forja de armaduras y herramientas, catálogo de objetos, multiplicador, granjas y poderes. Mantiene los logros activos en Minecraft Bedrock 26.60.29.",
     "uuid": "d25386d4-dbfb-4a7e-8847-c86099eeb4d2",
     "version": [
       1,
@@ -17,7 +17,7 @@
   },
   "modules": [
     {
-      "description": "Módulo de datos y recetas de supervivencia (26.60.29)",
+      "description": "Datos, objetos y recetas del menú de supervivencia (26.60.29)",
       "type": "data",
       "uuid": "ae682fe1-cf93-463f-9c45-0796b53f74af",
       "version": [
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "description": "Motor de Script API (@minecraft/server-ui) para el menú sin trucos del mundo",
+      "description": "Motor de Script API para menús e interacciones de supervivencia",
       "language": "javascript",
       "type": "script",
       "uuid": "011fbcf0-788f-495a-b329-b068fd5f9e0a",
