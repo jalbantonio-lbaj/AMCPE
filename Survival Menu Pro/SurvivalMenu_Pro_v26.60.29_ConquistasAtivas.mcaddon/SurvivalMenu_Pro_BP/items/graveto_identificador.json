@@ -13,7 +13,7 @@
         "texture": "graveto_identificador_icon"
       },
       "minecraft:display_name": {
-        "value": "§b§lGraveto Identificador de Baú §r§e(Coloca Glow Frame c/ o Item)"
+        "value": "§b§lVarita identificadora de cofres §r§e(Coloca un marco luminoso con el objeto)"
       },
       "minecraft:glint": true,
       "minecraft:hand_equipped": true
