@@ -51,8 +51,8 @@ world.afterEvents.playerSpawn.subscribe((event) => {
             book.nameTag = "§a§lTeclado & Menú Survival v26.60.29";
             book.setLore([
               "§7Presiona Usar para abrir el menú principal",
-              "§eagáchate + Usar: Abre Direto Armaduras & Encantamientos",
-              "§aCompatível con Bedrock 26.60.29 (logros activos)"
+              "§eAgáchate + Usar: abre directamente armaduras y encantamientos",
+              "§aCompatible con Bedrock 26.60.29 (logros activos)"
             ]);
             inv.addItem(book);
             player.setDynamicProperty("survivalmenu:received_book", true);
@@ -397,25 +397,25 @@ function openMainMenu(player) {
     .title("§l§2SurvivalMenu Pro v26.60.29")
     .body(
       "§7Modo Supervivencia §8| §aLogros: Ativas\n" +
-      `§7Dirección de la mirada para construcciones: §b${basis.dirLabelPt}\n` +
+      `§7Dirección de la mirada para construir: §b${basis.dirLabelPt}\n` +
       "§eAtalho: mira para el suelo y agáchate de los veces para Abrir a Forja."
     )
-    .button("§l§6Centro de expansión (100+ novedades y salas)\n§r§820 Salas de Cofres, 20 Salas especiales, 25 estilos y 60 funciones", "textures/items/nether_star")
-    .button("§l§dAlquimista de bolsillo\n§r§814 Pociones permanentes y combos que persisten después a muerte", "textures/items/potion_bottle_regeneration")
-    .button("§l§2Poderes de supervivencia\n§r§8Imortalidade, Golpe mortal, VeinMiner, imán de Objetos y Niveles de XP", "textures/items/totem")
-    .button("§l§6Arsenal de Armaduras y herramientas\n§r§8244 Columnas Puras sin mistura y galeria de los 18 Plantillas", "textures/items/netherite_chestplate")
-    .button("§l§6Panel de forja y encantamientos\n§r§8Forjar Armaduras, armas, Herramientas y 5 Cajas de shulker", "textures/items/diamond_chestplate")
-    .button("§l§6Centro de 20 kits y granjas\n§r§8Kit de granja de Oro y XP más 19 kits en Cofre doble o Shulker", "textures/items/trident")
+    .button("§l§6Centro de expansión (más de 100 novedades y salas)\n§r§820 salas de cofres, 20 salas especiales, 25 estilos y 60 funciones", "textures/items/nether_star")
+    .button("§l§dAlquimista de bolsillo\n§r§814 pociones permanentes y combinaciones que persisten después de morir", "textures/items/potion_bottle_regeneration")
+    .button("§l§2Poderes de supervivencia\n§r§8Inmortalidad, golpe mortal, VeinMiner, imán de objetos y niveles de XP", "textures/items/totem")
+    .button("§l§6Arsenal de armaduras y herramientas\n§r§8244 columnas puras sin mezclas y galería de las 18 plantillas", "textures/items/netherite_chestplate")
+    .button("§l§6Panel de forja y encantamientos\n§r§8Forja armaduras, armas y herramientas; 5 cajas de shulker", "textures/items/diamond_chestplate")
+    .button("§l§6Centro de 20 kits y granjas\n§r§8Kit de granja de oro y XP, más otros 19 kits en cofres dobles o cajas de shulker", "textures/items/trident")
     .button("§l§bOrganizador inteligente y Reparación\n§r§8Quick-Stack en Cofres cercanos, ordenar Cofre, compactador 9x y reparación", "textures/items/hopper")
     .button("§l§bVara identificadora y Multiplicador\n§r§8Moldura brillante automática en los Cofres y estación multiplicadora", "textures/items/stick")
-    .button("§l§dMultiplicador de Objetos y Yunque\n§r§8Clonar Objetos, Generar Shulker lotada y renomear con Colores", "textures/items/shulker_shell")
+    .button("§l§dMultiplicador de objetos y yunque\n§r§8Clona objetos, genera cajas de shulker llenas y renombra con colores", "textures/items/shulker_shell")
     .button("§l§bCatálogo universal de Objetos\n§r§8Pesquisar más de 1.600 Objetos del jogo o Obtener por ID", "textures/items/diamond")
-    .button("§l§5Mega almacén y Salas de Cofres\n§r§825 estilos arquitetônicos, 20 nuevas Salas de Cofres, sectores y Pociones", "textures/items/chest_minecart")
-    .button("§l§dSala de encantamientos y 42 aldeanos\n§r§842 Libros en el Nivel máximo, insumos y trocas por 1 Esmeralda", "textures/items/book_enchanted")
+    .button("§l§5Mega almacén y salas de cofres\n§r§825 estilos arquitectónicos, 20 nuevas salas de cofres, sectores y pociones", "textures/items/chest_minecart")
+    .button("§l§dSala de encantamientos y 42 aldeanos\n§r§842 libros al nivel máximo, materiales y trueques por 1 esmeralda", "textures/items/book_enchanted")
     .button("§l§bMobTrap Ultimate (18 Andares)\n§r§8construir a estructura en el céu y Generar o Cofre con Los materiales exactos", "textures/items/bucket_water")
     .button("§l§aGranjas automáticas, Pets y Jukebox\n§r§8Cana y Bambú, Lana 16 Colores, generador de Piedra, caballo real y discos", "textures/items/reeds")
     .button("§l§cConstructor de Salas y horno 64x\n§r§820 Salas especiales, Horno 64x, Cofre 360 graus, Nether Hub y abrigo", "textures/items/blast_furnace")
-    .button("§l§ePuntos de referencia, dimensiones y vuelo\n§r§85 waypoints guardados, Viajar ao Nether o The End y ubicación de la muerte", "textures/items/ender_pearl")
+    .button("§l§ePuntos de referencia, dimensiones y vuelo\n§r§85 puntos guardados, viaja al Nether o al End y vuelve al lugar de tu muerte", "textures/items/ender_pearl")
     .button("§l§3Mundo, Clima, Terreno y Radar\n§r§8Horário, Clima, drenar agua o lava, iluminar área, Escudo y HUD", "textures/items/spyglass");
 
   showFormSafely(player, form, (res) => {
@@ -483,16 +483,16 @@ function openArmorToolKeypadMenu(player) {
   const form = new ActionFormData()
     .title("§l§6Panel de forja y encantamientos")
     .body(
-      "§7Elige una opción abajo para Construir o §6Arsenal de 244 Columnas Puras§7, a §dGaleria de los 18 Plantillas§7 o forjar equipamentos personalizados:"
+      "§7Elige una opción para construir el §6arsenal de 244 columnas puras§7, la §dgalería de 18 plantillas§7 o forjar equipo personalizado:"
     )
     .button("§l§6Mega Sala: Arsenal de 244 Columnas Puras\n§r§8152 Columnas de Armaduras y 92 Columnas de armas, Herramientas y Plantillas", "textures/items/netherite_chestplate")
     .button("§l§dGalería real de los 18 Plantillas en 10 Colores\n§r§818 Cofres Dobles con Conjuntos completos en las 10 Colores minerais", "textures/items/amethyst_shard")
     .button("§l§55 Cajas de shulker: Armaduras y Plantillas\n§r§8Gera 5 Cajas de shulker lotadas con 18 Conjuntos completos y todos los Plantillas", "textures/items/shulker_shell")
     .button("§l§bForja de Armaduras Personalizadas\n§r§8Elige el material, una de las 18 plantillas, 10 colores minerales y combinaciones tácticas", "textures/items/diamond_chestplate")
-    .button("§l§3Forja de herramientas encantadas\n§r§8Pico, Hacha, Pala, Azada, tesoura, vara de Pesca y pederneira", "textures/items/netherite_pickaxe")
+    .button("§l§3Forja de herramientas encantadas\n§r§8Pico, hacha, pala, azada, tijeras, caña de pescar y mechero", "textures/items/netherite_pickaxe")
     .button("§l§cForja de armas al Nivel máximo\n§r§8Espadas, maza 1.21, tridente, arco, ballesta y hacha de combate", "textures/items/netherite_sword")
-    .button("§l§aEncantar el Objeto de la mano principal\n§r§8Aplica cualquier Encantamiento en el Objeto que Tú está segurando", "textures/items/book_enchanted")
-    .button("§l§eEquipar conjunto supremo al instante\n§r§8Equipa Netherita con Plantilla del Silencio, espada, Pico y clava", "textures/items/totem")
+    .button("§l§aEncantar el objeto de la mano principal\n§r§8Aplica cualquier encantamiento al objeto que tienes en la mano", "textures/items/book_enchanted")
+    .button("§l§eEquipar conjunto supremo al instante\n§r§8Equipa netherita con la plantilla del Silencio, espada, pico y maza", "textures/items/totem")
     .button("§8« Volver al menú principal");
 
   showFormSafely(player, form, (res) => {
@@ -838,7 +838,7 @@ function openToolSelectorModal(player) {
       inv.addItem(stack);
     }
 
-    player.sendMessage("§8[§aTeclado Forja§8] §bFerramenta(s) Entregado(s) con Los Encantamientos escolhidos!");
+    player.sendMessage("§8[§aPanel de forja§8] §b¡Herramienta(s) entregada(s) con los encantamientos elegidos!");
   });
 }
 
@@ -941,7 +941,7 @@ function openHandItemEnchanterModal(player) {
   const handItem = equip?.getEquipment(EquipmentSlot.Mainhand);
 
   if (!handItem) {
-    player.sendMessage("§8[§cTeclado Forja§8] §cSostén una Armadura, Herramienta o arma en la mano principal primero!");
+    player.sendMessage("§8[§cPanel de forja§8] §cSostén una armadura, herramienta o arma en la mano principal primero.");
     return;
   }
 
@@ -987,9 +987,9 @@ function openHandItemEnchanterModal(player) {
 
     equip.setEquipment(EquipmentSlot.Mainhand, handItem);
     if (ok) {
-      player.sendMessage(`§8[§aTeclado Forja§8] §aAplicado ${chosen.label} (Nivel ${lvl}) en el Objeto de la tu mano!`);
+      player.sendMessage(`§8[§aPanel de forja§8] §aSe aplicó ${chosen.label} (nivel ${lvl}) al objeto que tienes en la mano.`);
     } else {
-      player.sendMessage("§8[§eTeclado Forja§8] §eEncantamentos compatibles fueron aplicados ao Objeto de la mano!");
+      player.sendMessage("§8[§ePanel de forja§8] §eSe aplicaron los encantamientos compatibles al objeto de tu mano.");
     }
   });
 }
@@ -1041,7 +1041,7 @@ function giveInstantMaxedGodGear(player) {
   applySafeEnchant(mace, "mending", 1);
   inv.addItem(mace);
 
-  player.sendMessage("§8[§aTeclado Forja§8] §6Set Netherita completo (ya c/ Plantilla del Silencio aplicado!) equipado + Espada, Pico y Clava Full Encantadas Entregados!");
+  player.sendMessage("§8[§aPanel de forja§8] §6¡Conjunto completo de netherita con la plantilla del Silencio aplicada, espada, pico y maza con encantamientos máximos equipados y entregados!");
 }
 
 // ============================================================================
@@ -1292,14 +1292,14 @@ function openDuplicatorMenu(player) {
     .title("§l§dMultiplicador de Objetos y Yunque")
     .body(
       `§7Objeto actual en la mano: §e${handName}\n` +
-      "§7Bloque Multiplicador: haz clic para lagregar paquetes o golpéalo para Generar una Shulker lotada."
+      "§7Bloque multiplicador: haz clic para agregar paquetes o golpéalo para generar una caja de shulker llena."
     )
     .button("§l§dEstação del Bloque Multiplicador y Cofre doble\n§r§8Instala el bloque multiplicador frente a ti, listo para usarse", "textures/items/compass_item")
-    .button("§l§bGerar Caja de shulker Lotada del Objeto de la mano\n§r§827 espacios completos con até 1.728 Objetos o 27 cópias del equipamento", "textures/items/shulker_shell")
-    .button("§l§aMultiplicar Objeto de la mano (Cantidad Livre)\n§r§8Escolha cualquier Cantidad exata, cómo 64, 500 o 2.304", "textures/items/nether_star")
-    .button("§l§bElegir Objeto del Inventario para multiplicar\n§r§8Selecione cualquier slot de la Inventario para clonar", "textures/items/chest_minecart")
-    .button("§l§eCompletar el Objeto de la mano hasta 64 unidades\n§r§8Preenche al instante o paquete del Objeto segurado", "textures/items/emerald")
-    .button("§l§dMultiplicar todo el Inventario para 64x\n§r§8Transforma cada slot empilhável del Inventario en paquete máximo", "textures/items/totem")
+    .button("§l§bGenerar caja de shulker llena con el objeto de tu mano\n§r§827 espacios completos con hasta 1,728 objetos o 27 copias del equipo", "textures/items/shulker_shell")
+    .button("§l§aMultiplicar objeto de la mano (cantidad libre)\n§r§8Elige cualquier cantidad exacta, como 64, 500 o 2,304", "textures/items/nether_star")
+    .button("§l§bElegir objeto del inventario para multiplicar\n§r§8Selecciona cualquier espacio del inventario para clonarlo", "textures/items/chest_minecart")
+    .button("§l§eCompletar el objeto de la mano hasta 64 unidades\n§r§8Completa al instante la pila del objeto que sostienes", "textures/items/emerald")
+    .button("§l§dMultiplicar todo el inventario por 64\n§r§8Convierte cada espacio apilable del inventario en una pila máxima", "textures/items/totem")
     .button("§l§6Yunque de colores: renombrar el objeto de tu mano\n§r§8Cambia el nombre y la descripción con colores sin gastar XP", "textures/items/name_tag")
     .button("§l§3Reparar la durabilidad del Inventario (100%)\n§r§8Restaura completamente todas las Herramientas y Armaduras", "textures/items/anvil_top_damaged_0")
     .button("§8« Volver al menú principal");
@@ -1334,7 +1334,7 @@ function openDuplicatorMenu(player) {
       const cloned = handItem.clone();
       cloned.amount = cloned.maxAmount || 64;
       equip.setEquipment(EquipmentSlot.Mainhand, cloned);
-      player.sendMessage(`§8[§aMenu§8] §aObjeto de la mano establecido para ${cloned.amount}x!`);
+      player.sendMessage(`§8[§aMenú§8] §aObjeto de la mano establecido en ${cloned.amount}x.`);
     } else if (res.selection === 5) {
       const inv = player.getComponent("minecraft:inventory")?.container;
       if (!inv) return;
@@ -1379,7 +1379,7 @@ function openItemRenamerModal(player) {
   const equip = player.getComponent("minecraft:equippable");
   const handItem = equip?.getEquipment(EquipmentSlot.Mainhand);
   if (!handItem) {
-    player.sendMessage("§8[§cYunque§8] §cSostén un Objeto en la mano principal para renomear!");
+    player.sendMessage("§8[§cYunque§8] §cSostén un objeto en la mano principal para renombrarlo.");
     return;
   }
 
@@ -1405,10 +1405,10 @@ function openItemRenamerModal(player) {
       handItem.nameTag = `${prefix}${String(newName).trim()}§r`;
     }
     if (String(newLore).trim()) {
-      handItem.setLore([`§7${String(newLore).trim()}`, "§aItem Legítimo Survival"]);
+      handItem.setLore([`§7${String(newLore).trim()}`, "§aObjeto legítimo de supervivencia"]);
     }
     equip.setEquipment(EquipmentSlot.Mainhand, handItem);
-    player.sendMessage("§8[§aYunque§8] §aItem renomeado con éxito!");
+    player.sendMessage("§8[§aYunque§8] §a¡Objeto renombrado correctamente!");
   });
 }
 
@@ -1470,12 +1470,12 @@ function openInventorySlotPicker(player) {
 function openAllItemsMenu(player) {
   const form = new ActionFormData()
     .title("§l§bCatálogo universal de Objetos")
-    .body("§7Acesse más de 1.600 Objetos del Minecraft Bedrock o abra a Central de 20 Kits:")
+    .body("§7Accede a más de 1,600 objetos de Minecraft Bedrock o abre el centro de 20 kits:")
     .button("§l§6Centro de 20 kits y granjas\n§r§8Kit de granja de Oro y XP más 19 kits completos", "textures/items/trident")
-    .button("§l§aBuscar en el catálogo completo\n§r§8Busca por nome en todos los Objetos del jogo", "textures/items/compass_item")
+    .button("§l§aBuscar en el catálogo completo\n§r§8Busca por nombre entre todos los objetos del juego", "textures/items/compass_item")
     .button("§l§eRecoger Objeto por ID y Cantidad Livre\n§r§8Digite o ID exato, cómo diamond_block o mace", "textures/items/book_enchanted")
     .button("§l§dPanel de forja y encantamientos\n§r§8Forjar Armaduras, armas y Herramientas encantadas", "textures/items/netherite_chestplate")
-    .button("§l§bCatálogo de minerales, Bloques y plantillas\n§r§8Diamante, netherita, esmeralda, generador de criaturas y baliza", "textures/items/diamond")
+    .button("§l§bCatálogo de minerales, bloques y plantillas\n§r§8Diamante, netherita, esmeralda, generador de criaturas y baliza", "textures/items/diamond")
     .button("§l§6Catálogo de comida, Pociones y cajas de shulker\n§r§8Manzanas doradas, élitros, cohetes y suministros", "textures/items/apple_golden")
     .button("§8« Volver al menú principal");
 
@@ -1556,7 +1556,7 @@ function openUniversalItemSearchModal(player) {
       .slice(0, 60);
 
     if (matches.length === 0) {
-      player.sendMessage(`§8[§cBusca§8] §cNenhum Objeto encontrado contendo "${query}". Tente outro termo!`);
+      player.sendMessage(`§8[§cBúsqueda§8] §cNo se encontraron objetos que contengan "${query}". ¡Prueba con otro término!`);
       return;
     }
 
@@ -1567,7 +1567,7 @@ function openUniversalItemSearchModal(player) {
     for (const id of matches) {
       listForm.button(`§b${id.replace("minecraft:", "")}\n§r§8Receber ${targetQty} unidades`);
     }
-    listForm.button("§8« Nova Pesquisa");
+    listForm.button("§8« Nueva búsqueda");
 
     showFormSafely(player, listForm, (lRes) => {
       if (lRes.selection >= matches.length) {
@@ -1579,7 +1579,7 @@ function openUniversalItemSearchModal(player) {
         const delivered = giveCustomQuantity(player, chosenId, targetQty);
         player.sendMessage(`§8[§aMenu§8] §aEntregado +${delivered}x §b${chosenId}§a!`);
       } catch (e) {
-        player.sendMessage("§8[§cMenu§8] §cEste Objeto técnico en el se puede generar directamente.");
+        player.sendMessage("§8[§cMenú§8] §cEste objeto técnico no se puede generar directamente.");
       }
     });
   });
@@ -1653,15 +1653,15 @@ function openSurvivalBuffsMenu(player) {
 
   const form = new ActionFormData()
     .title("§l§2Poderes de supervivencia")
-    .body("§7Ative poderes especiales en el Modo Supervivencia sin Desactivar as logros:")
-    .button("§l§dAlquimista de bolsillo (14 Pociones permanentes)\n§r§8Visão nocturna, resistencia ao Fuego, Regeneración, prisa y combos", "textures/items/potion_bottle_regeneration")
+    .body("§7Activa poderes especiales en modo Supervivencia sin desactivar los logros:")
+    .button("§l§dAlquimista de bolsillo (14 pociones permanentes)\n§r§8Visión nocturna, resistencia al fuego, regeneración, prisa y combinaciones", "textures/items/potion_bottle_regeneration")
     .button("§l§aInmortalidad completa (God Mode)\n§r§8Resistência 255, Regeneración, resistencia ao Fuego y saturación", "textures/items/apple_golden")
-    .button("§l§cGolpe mortal (Hit-Kill)\n§r§8Fuerza 255 para derrotar cualquier chefe con un golpe", "textures/items/netherite_sword")
+    .button("§l§cGolpe mortal (Hit-Kill)\n§r§8Fuerza 255 para derrotar a cualquier jefe de un golpe", "textures/items/netherite_sword")
     .button(`§l${veinActive ? "§cDesativar" : "§aAtivar"} VeinMiner y TreeCapitator\n§r§8Rompe vetas completas de minerales y árboles de una sola vez`, "textures/items/diamond_pickaxe")
     .button(`§l${magnetActive ? "§cDesativar" : "§aAtivar"} Imán automático de Objetos y XP (16m)\n§r§8Atrae automáticamente los Objetos, Minerales y Experiencia até Tú`, "textures/items/hopper")
-    .button("§l§eMinería rápida y supervelocidad\n§r§8Ativa prisa X, Velocidad IV y Super Pulo III", "textures/items/gold_pickaxe")
-    .button("§l§bAgregar Niveles de experiencia (XP)\n§r§8Escolha quantos Niveles de XP deseja Recibir", "textures/items/experience_bottle")
-    .button("§l§7Eliminar todos los efectos activos\n§r§8Limpa todos los efectos y retorna ao estado predeterminado", "textures/items/bucket_milk")
+    .button("§l§eMinería rápida y supervelocidad\n§r§8Activa Prisa X, Velocidad IV y Salto mejorado III", "textures/items/gold_pickaxe")
+    .button("§l§bAgregar niveles de experiencia (XP)\n§r§8Elige cuántos niveles de XP deseas recibir", "textures/items/experience_bottle")
+    .button("§l§7Eliminar todos los efectos activos\n§r§8Elimina todos los efectos y vuelve al estado predeterminado", "textures/items/bucket_milk")
     .button("§8« Volver al menú principal");
 
   showFormSafely(player, form, (res) => {
@@ -1693,7 +1693,7 @@ function openSurvivalBuffsMenu(player) {
     } else if (res.selection === 6) {
       const xpModal = new ModalFormData()
         .title("Administrador de experiencia (XP)")
-        .slider("Niveles de XP para lagregar", 10, 1000, 10, 100);
+        .slider("Niveles de XP para agregar", 10, 1000, 10, 100);
       showFormSafely(player, xpModal, (xRes) => {
         const lvls = Number(xRes.formValues[0]) || 50;
         player.addLevels(lvls);
@@ -1715,11 +1715,11 @@ function openMovementMenu(player) {
   const flyActive = player.getDynamicProperty("survivalmenu:fly_enabled") === true;
   const form = new ActionFormData()
     .title("§l§ePuntos de referencia, dimensiones y vuelo")
-    .body("§7Guarda lugares importantes, viaje entre Dimensiones o ative o vuelo en el Modo Supervivencia:")
-    .button("§l§aGerenciar Waypoints (5 espacios guardados)\n§r§8guardadar o teleportar para base, granja, portal o Mina", "textures/items/compass_item")
-    .button("§l§eVolver ao ubicación de la última muerte\n§r§8Regresa al instante para recuperar tus Objetos", "textures/items/recovery_compass_item")
+    .body("§7Guarda lugares importantes, viaja entre dimensiones o activa el vuelo en modo Supervivencia:")
+    .button("§l§aAdministrar puntos de referencia (5 espacios guardados)\n§r§8Guarda o teletranspórtate a tu base, granja, portal o mina", "textures/items/compass_item")
+    .button("§l§eVolver al lugar de la última muerte\n§r§8Regresa al instante para recuperar tus objetos", "textures/items/recovery_compass_item")
     .button(`§l${flyActive ? "§cDesativar" : "§aAtivar"} Vuelo en supervivencia\n§r§8agáchate y salta para subir en el ar sin sofrer daño de queda`, "textures/items/feather")
-    .button("§l§dViaje entre dimensiones y Nether Hub\n§r§8Ir ao Overworld, Nether, The End o Construir o Nether Hub", "textures/items/ender_eye")
+    .button("§l§dViaje entre dimensiones y Nether Hub\n§r§8Ve al mundo normal, Nether o End, o construye el Nether Hub", "textures/items/ender_eye")
     .button("§l§bTeleportar para coordenadas (X, Y, Z)\n§r§8Informe cualquier coordenada exata manualmente", "textures/items/map_filled")
     .button("§8« Volver al menú principal");
 
@@ -1729,13 +1729,13 @@ function openMovementMenu(player) {
     } else if (res.selection === 1) {
       const rawDeath = player.getDynamicProperty("survivalmenu:last_death");
       if (!rawDeath) {
-        player.sendMessage("§8[§cMenu§8] §cNo se encontró ningún registro de muerte reciente.");
+        player.sendMessage("§8[§cMenú§8] §cNo se encontró ningún registro reciente de muerte.");
         return;
       }
       const data = JSON.parse(String(rawDeath));
       const targetDim = world.getDimension(data.dimension);
       player.teleport({ x: data.x + 0.5, y: data.y, z: data.z + 0.5 }, { dimension: targetDim });
-      player.sendMessage("§8[§aMenu§8] §eTeletransportado al lugar de la última muerte!");
+      player.sendMessage("§8[§aMenú§8] §e¡Te teletransportaste al lugar de tu última muerte!");
     } else if (res.selection === 2) {
       const nextState = !flyActive;
       player.setDynamicProperty("survivalmenu:fly_enabled", nextState);
@@ -1780,7 +1780,7 @@ function openMultiWaypointsMenu(player) {
       const data = JSON.parse(String(raw));
       form.button(`§a[Slot ${s}] ${data.name}\n§r§8XYZ: ${data.x}, ${data.y}, ${data.z} (${data.dimension.replace("minecraft:", "")})`);
     } else {
-      form.button(`§7[Slot ${s}] vacío — Haz clic para Guardar posición actual`);
+      form.button(`§7[Espacio ${s}] vacío — Haz clic para guardar tu posición actual`);
     }
   }
   form.button("§8« Volver");
@@ -9260,7 +9260,7 @@ function openArchitecturalThemeSelector(player, returnFn) {
   const keys = Object.keys(ARCHITECTURAL_THEMES);
   const current = getPlayerArchTheme(player);
   const form = new ActionFormData()
-    .title("§l§6Estilos Arquitetônicos (25 Modelos)")
+    .title("§l§6Estilos arquitectónicos (25 modelos)")
     .body("§7Estilo actual: §a" + current.name + "\n§7Elige cualquiera de los 25 modelos arquitectónicos para tus Salas de Cofres, Salas especiales, Encantamientos y Pociones:");
 
   for (const k of keys) {
@@ -9399,7 +9399,7 @@ function giveSuperToolsAndMultiplierKit(player, count = 1) {
     gravetoId.setLore([
       "§eHaz clic o Golpea en el Cofre: §fIdentifica o Objeto guardado lá dentro",
       "§bAutomático: §fColoca un Glow Frame en la frente del Cofre con el Objeto identificado!",
-      "§aFunciona até en Cofres llenos de cajas de shulker (identifica o Objeto de dentro)!"
+      "§a¡Funciona incluso con cofres llenos de cajas de shulker (identifica el objeto que contienen)!"
     ]);
     inv.addItem(gravetoId);
   } catch (y) {}
@@ -9559,7 +9559,7 @@ function spawnLegendaryArsenalDoubleChestInFront(player) {
         try { contL.clearAll(); } catch (y) {}
         let slot = 0;
         const baseIds = [
-          { id: "survivalmenu:martelo_50x50", name: "§6§l🔨 Martelo Titã 50x50" },
+          { id: "survivalmenu:martelo_50x50", name: "§6§l🔨 Martillo Titán 50 × 50" },
           { id: "survivalmenu:destruidor_chunk", name: "§c§l💣 Destruidor de Chunk 16x16" },
           { id: "survivalmenu:quebrador_bedrock", name: "§d§l🟣 Quebrador de Bedrock" },
           { id: "survivalmenu:graveto_identificador", name: "§b§l🪄 Vara identificadora de Cofre (Glow Frame)" }
@@ -10338,7 +10338,7 @@ function startMartelo50x50Excavation(player, centerPos, depthLayers = null) {
       }
 
       const pct = Math.min(100, Math.round((cursor / totalBlocks) * 100));
-      player.onScreenDisplay.setActionBar(`§6§l🔨 Martelo Titã 50x50 §8| §eQuebrando: §a${pct}%... §7(${cursor}/${totalBlocks} Bloques | 60 FPS)`);
+      player.onScreenDisplay.setActionBar(`§6§l🔨 Martillo Titán 50 × 50 §8| §eQuebrando: §a${pct}%... §7(${cursor}/${totalBlocks} Bloques | 60 FPS)`);
 
       if (cursor >= totalBlocks) {
         system.clearRun(job);
