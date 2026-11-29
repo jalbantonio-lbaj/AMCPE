@@ -1,0 +1,1387 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "amethyst"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "blast_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costela • Cor Ametista]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §dAmetista",
+                "§7Build Tática: §aAnti-Creeper & Wither (Proteção Explosões IV + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "amethyst"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "blast_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costela • Cor Ametista]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §dAmetista",
+                "§7Build Tática: §aAnti-Creeper & Wither (Proteção Explosões IV + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "amethyst"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "blast_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costela • Cor Ametista]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §dAmetista",
+                "§7Build Tática: §aAnti-Creeper & Wither (Proteção Explosões IV + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "amethyst"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "blast_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costela • Cor Ametista]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §dAmetista",
+                "§7Build Tática: §aAnti-Creeper & Wither (Proteção Explosões IV + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "diamond"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "blast_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costela • Cor Diamante]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §bDiamante",
+                "§7Build Tática: §aAnti-Cristal End PvP (Proteção Explosões IV — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "diamond"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "blast_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costela • Cor Diamante]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §bDiamante",
+                "§7Build Tática: §aAnti-Cristal End PvP (Proteção Explosões IV — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "diamond"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "blast_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costela • Cor Diamante]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §bDiamante",
+                "§7Build Tática: §aAnti-Cristal End PvP (Proteção Explosões IV — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "diamond"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "blast_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costela • Cor Diamante]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §bDiamante",
+                "§7Build Tática: §aAnti-Cristal End PvP (Proteção Explosões IV — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "gold"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costela • Cor Ouro]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §6Ouro",
+                "§7Build Tática: §aAnti-Esqueleto & Pillager (Proteção Projéteis IV + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "gold"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costela • Cor Ouro]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §6Ouro",
+                "§7Build Tática: §aAnti-Esqueleto & Pillager (Proteção Projéteis IV + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "gold"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costela • Cor Ouro]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §6Ouro",
+                "§7Build Tática: §aAnti-Esqueleto & Pillager (Proteção Projéteis IV + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "gold"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costela • Cor Ouro]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §6Ouro",
+                "§7Build Tática: §aAnti-Esqueleto & Pillager (Proteção Projéteis IV + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "emerald"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costela • Cor Esmeralda]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §aEsmeralda",
+                "§7Build Tática: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "emerald"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costela • Cor Esmeralda]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §aEsmeralda",
+                "§7Build Tática: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "emerald"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costela • Cor Esmeralda]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §aEsmeralda",
+                "§7Build Tática: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "emerald"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costela • Cor Esmeralda]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §aEsmeralda",
+                "§7Build Tática: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costela • Cor Redstone]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §cRedstone",
+                "§7Build Tática: §aExplorador Deep Dark Anti-Warden (Proteção IV + Passos Rápidos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costela • Cor Redstone]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §cRedstone",
+                "§7Build Tática: §aExplorador Deep Dark Anti-Warden (Proteção IV + Passos Rápidos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costela • Cor Redstone]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §cRedstone",
+                "§7Build Tática: §aExplorador Deep Dark Anti-Warden (Proteção IV + Passos Rápidos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costela • Cor Redstone]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §cRedstone",
+                "§7Build Tática: §aExplorador Deep Dark Anti-Warden (Proteção IV + Passos Rápidos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costela • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §9Lápis-Lazúli",
+                "§7Build Tática: §aConquistador dos Oceanos (Proteção IV + Respiração III + Passos Profundos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costela • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §9Lápis-Lazúli",
+                "§7Build Tática: §aConquistador dos Oceanos (Proteção IV + Respiração III + Passos Profundos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costela • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §9Lápis-Lazúli",
+                "§7Build Tática: §aConquistador dos Oceanos (Proteção IV + Respiração III + Passos Profundos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "rib",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costela • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCostela §7| Cor Mineral: §9Lápis-Lazúli",
+                "§7Build Tática: §aConquistador dos Oceanos (Proteção IV + Respiração III + Passos Profundos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:rib_armor_trim_smithing_template",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 64,
+                "max": 64
+              }
+            },
+            {
+              "function": "set_name",
+              "name": "§d§l64x Molde de Ferraria: Costela"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Pack com 64 Moldes Oficiais (rib)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_upgrade_smithing_template",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 64,
+                "max": 64
+              }
+            },
+            {
+              "function": "set_name",
+              "name": "§6§l64x Molde de Melhoria de Netherita"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Pack com 64 Moldes de Melhoria de Netherita"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:redstone",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 64,
+                "max": 64
+              }
+            },
+            {
+              "function": "set_name",
+              "name": "§b§l64x Mineral de Cor Principal (Redstone)"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Mineral oficial para tingir moldes na Mesa de Ferraria"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

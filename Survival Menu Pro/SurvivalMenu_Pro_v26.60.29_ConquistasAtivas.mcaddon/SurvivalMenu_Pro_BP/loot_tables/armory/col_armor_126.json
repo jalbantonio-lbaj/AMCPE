@@ -1,0 +1,1354 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "sentry",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§f§lPeitoral de Ferro Blindado [Molde Sentinela • Quartzo | Tanque Espinhos]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dSentinela §7(Cor: §bQuartzo§7)",
+                "§7Encantamento Exclusivo: §aTanque Reflector Blindado (Proteção IV + Espinhos III + Inquebrável III)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

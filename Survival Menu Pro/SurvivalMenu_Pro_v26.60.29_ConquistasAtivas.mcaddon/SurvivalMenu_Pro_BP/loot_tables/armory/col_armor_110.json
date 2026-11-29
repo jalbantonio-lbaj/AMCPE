@@ -1,0 +1,1327 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Lisa Sem Molde | Prot.IV+Esp.III]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Armadura de Diamante Lisa (Sem Molde Aplicado)",
+                "§7Encantamento Exclusivo: §aDeus Geral (Proteção IV + Espinhos III + Inquebrável III + Remendo)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

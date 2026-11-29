@@ -1,0 +1,1246 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "raiser",
+              "material": "redstone"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lPeitoral de Netherita [Molde Elevador • Redstone | Fogo IV+Gelo S/E]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dElevador §7(Cor: §bRedstone§7)",
+                "§7Encantamento Exclusivo: §aCaçador de Bastiões Piglin (Proteção Fogo IV + Gelo II Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

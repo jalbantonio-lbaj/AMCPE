@@ -1,0 +1,1354 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "tide",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "projectile_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Netherita [Molde Maré • Lápis-Lazúli | Projet.IV S/Esp.]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Exclusivo da Coluna: §dMaré §7(Cor: §bLápis-Lazúli§7)",
+                "§7Encantamento Exclusivo: §aTrial Chambers 1.21 Anti-Breeze (Proteção Projéteis IV Sem Espinhos)",
+                "§e54/54 Unidades 100% Idênticas (Sem Mistura)"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

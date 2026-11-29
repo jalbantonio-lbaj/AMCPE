@@ -1,0 +1,1406 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costa • Cor Quartzo]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §fQuartzo",
+                "§7Build Tática: §aDeus PvP/Survival (Proteção IV + Passos Profundos III + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costa • Cor Quartzo]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §fQuartzo",
+                "§7Build Tática: §aDeus PvP/Survival (Proteção IV + Passos Profundos III + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costa • Cor Quartzo]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §fQuartzo",
+                "§7Build Tática: §aDeus PvP/Survival (Proteção IV + Passos Profundos III + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "quartz"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costa • Cor Quartzo]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §fQuartzo",
+                "§7Build Tática: §aDeus PvP/Survival (Proteção IV + Passos Profundos III + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "netherite"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costa • Cor Netherita]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §8Netherita",
+                "§7Build Tática: §aPvP Stealth Limpo (Proteção IV + Passos Profundos III — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "netherite"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costa • Cor Netherita]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §8Netherita",
+                "§7Build Tática: §aPvP Stealth Limpo (Proteção IV + Passos Profundos III — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "netherite"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costa • Cor Netherita]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §8Netherita",
+                "§7Build Tática: §aPvP Stealth Limpo (Proteção IV + Passos Profundos III — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "netherite"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costa • Cor Netherita]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §8Netherita",
+                "§7Build Tática: §aPvP Stealth Limpo (Proteção IV + Passos Profundos III — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "copper"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costa • Cor Cobre]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §6Cobre",
+                "§7Build Tática: §aCaminhante do Gelo (Proteção IV + Passos Gélidos II + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "copper"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costa • Cor Cobre]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §6Cobre",
+                "§7Build Tática: §aCaminhante do Gelo (Proteção IV + Passos Gélidos II + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "copper"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costa • Cor Cobre]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §6Cobre",
+                "§7Build Tática: §aCaminhante do Gelo (Proteção IV + Passos Gélidos II + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "copper"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "frost_walker",
+                  "level": 2
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costa • Cor Cobre]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §6Cobre",
+                "§7Build Tática: §aCaminhante do Gelo (Proteção IV + Passos Gélidos II + Espinhos III)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "iron"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Costa • Cor Ferro]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §7Ferro",
+                "§7Build Tática: §aExplorador Polar (Proteção IV + Passos Gélidos II — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "iron"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Costa • Cor Ferro]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §7Ferro",
+                "§7Build Tática: §aExplorador Polar (Proteção IV + Passos Gélidos II — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "iron"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Costa • Cor Ferro]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §7Ferro",
+                "§7Build Tática: §aExplorador Polar (Proteção IV + Passos Gélidos II — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "iron"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "frost_walker",
+                  "level": 2
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Costa • Cor Ferro]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §eCosta §7| Cor Mineral: §7Ferro",
+                "§7Build Tática: §aExplorador Polar (Proteção IV + Passos Gélidos II — Sem Espinhos)",
+                "§bGaleria Real dos 18 Moldes × 10 Cores"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lElmo de Diamante [Molde Costa • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Set de Diamante c/ Molde §eCosta §7(Lápis-Lazúli) Aplicado",
+                "§7Forma Tática: §aCorredor do Vale das Almas (Proteção Fogo IV + Velocidade das Almas III)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lPeitoral de Diamante [Molde Costa • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Set de Diamante c/ Molde §eCosta §7(Lápis-Lazúli) Aplicado",
+                "§7Forma Tática: §aCorredor do Vale das Almas (Proteção Fogo IV + Velocidade das Almas III)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lCalças de Diamante [Molde Costa • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Set de Diamante c/ Molde §eCosta §7(Lápis-Lazúli) Aplicado",
+                "§7Forma Tática: §aCorredor do Vale das Almas (Proteção Fogo IV + Velocidade das Almas III)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:diamond_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "frost_walker",
+                  "level": 2
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§b§lBotas de Diamante [Molde Costa • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Set de Diamante c/ Molde §eCosta §7(Lápis-Lazúli) Aplicado",
+                "§7Forma Tática: §aCorredor do Vale das Almas (Proteção Fogo IV + Velocidade das Almas III)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:golden_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§6§lElmo de Ouro Imperial [Molde Costa • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Set de Ouro Anti-Piglin c/ Molde §eCosta §7(Lápis-Lazúli) Aplicado",
+                "§7Forma Tática: §aCaçador de End City & Elytra (Proteção IV + Peso Pena IV)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:golden_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§6§lPeitoral de Ouro Imperial [Molde Costa • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Set de Ouro Anti-Piglin c/ Molde §eCosta §7(Lápis-Lazúli) Aplicado",
+                "§7Forma Tática: §aCaçador de End City & Elytra (Proteção IV + Peso Pena IV)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:golden_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§6§lCalças de Ouro Imperial [Molde Costa • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Set de Ouro Anti-Piglin c/ Molde §eCosta §7(Lápis-Lazúli) Aplicado",
+                "§7Forma Tática: §aCaçador de End City & Elytra (Proteção IV + Peso Pena IV)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:golden_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§6§lBotas de Ouro Imperial [Molde Costa • Cor Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Set de Ouro Anti-Piglin c/ Molde §eCosta §7(Lápis-Lazúli) Aplicado",
+                "§7Forma Tática: §aCaçador de End City & Elytra (Proteção IV + Peso Pena IV)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:turtle_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "coast",
+              "material": "lapis"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "fire_protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§a§lCasco de Tartaruga MAX [Molde Costa • Lápis-Lazúli]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Casco de Tartaruga c/ Molde §eCosta §7Aplicado + Respiração Aquática"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:elytra",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lÉlitros Real [Costa] (Inquebrável III + Remendo)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:shield",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§6§lEscudo Real [Costa] (Inquebrável III + Remendo)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

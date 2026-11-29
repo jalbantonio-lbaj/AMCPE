@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:item": {
+    "description": {
+      "identifier": "survivalmenu:amuleto",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:icon": {
+        "texture": "survival_menu_icon"
+      },
+      "minecraft:display_name": {
+        "value": "§a§lTeclado & Menu Survival 26.60.29 §r§7(Aperte para Abrir)"
+      },
+      "minecraft:glint": true,
+      "minecraft:hand_equipped": false,
+      "minecraft:allow_off_hand": true
+    }
+  }
+}

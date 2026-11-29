@@ -1,0 +1,224 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_helmet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "vex",
+              "material": "netherite"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "respiration",
+                  "level": 3
+                },
+                {
+                  "id": "aqua_affinity",
+                  "level": 1
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lElmo de Netherita [Molde Vex • Netherita]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §dVex §7(Netherita)",
+                "§7Forma: §aProteção IV + Passos Profundos III + Espinhos III"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_chestplate",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "vex",
+              "material": "netherite"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lPeitoral de Netherita [Molde Vex • Netherita]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §dVex §7(Netherita)",
+                "§7Forma: §aProteção IV + Passos Profundos III + Espinhos III"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_leggings",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "vex",
+              "material": "netherite"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "swift_sneak",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lCalças de Netherita [Molde Vex • Netherita]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §dVex §7(Netherita)",
+                "§7Forma: §aProteção IV + Passos Profundos III + Espinhos III"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:netherite_boots",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "set_armor_trim",
+              "pattern": "vex",
+              "material": "netherite"
+            },
+            {
+              "function": "specific_enchants",
+              "enchants": [
+                {
+                  "id": "protection",
+                  "level": 4
+                },
+                {
+                  "id": "unbreaking",
+                  "level": 3
+                },
+                {
+                  "id": "mending",
+                  "level": 1
+                },
+                {
+                  "id": "thorns",
+                  "level": 3
+                },
+                {
+                  "id": "feather_falling",
+                  "level": 4
+                },
+                {
+                  "id": "soul_speed",
+                  "level": 3
+                },
+                {
+                  "id": "depth_strider",
+                  "level": 3
+                }
+              ]
+            },
+            {
+              "function": "set_name",
+              "name": "§d§lBotas de Netherita [Molde Vex • Netherita]"
+            },
+            {
+              "function": "set_lore",
+              "lore": [
+                "§7Molde Aplicado: §dVex §7(Netherita)",
+                "§7Forma: §aProteção IV + Passos Profundos III + Espinhos III"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

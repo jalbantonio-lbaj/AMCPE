@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "survivalmenu:graveto_identificador_recipe"
+    },
+    "tags": [
+      "crafting_table",
+      "inventory"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:stick",
+        "count": 1
+      },
+      {
+        "item": "minecraft:dirt",
+        "count": 1
+      }
+    ],
+    "result": {
+      "item": "survivalmenu:graveto_identificador",
+      "count": 1
+    }
+  }
+}

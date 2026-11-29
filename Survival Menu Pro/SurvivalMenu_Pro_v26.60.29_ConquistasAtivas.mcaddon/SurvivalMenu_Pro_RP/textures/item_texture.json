@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "SurvivalMenu_Pro",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "survival_menu_icon": {
+      "textures": "textures/items/book_enchanted"
+    },
+    "graveto_identificador_icon": {
+      "textures": "textures/items/graveto_identificador"
+    }
+  }
+}

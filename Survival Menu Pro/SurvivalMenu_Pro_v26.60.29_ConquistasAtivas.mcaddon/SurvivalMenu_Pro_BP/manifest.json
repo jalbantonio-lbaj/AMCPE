@@ -1,0 +1,66 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SurvivalMenu Pro v26.60.29 [BP - Conquistas Ativas]",
+    "description": "Menu Cheats, Grimório do Menu na Mão, Teclado de Armaduras/Ferramentas Encantadas, VeinMiner e Multiplicador com Conquistas 100% Ativas | Otimizado para Minecraft Bedrock 26.60.29 sem desativar Conquistas",
+    "uuid": "d25386d4-dbfb-4a7e-8847-c86099eeb4d2",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Módulo de Dados e Receitas Survival (26.60.29)",
+      "type": "data",
+      "uuid": "ae682fe1-cf93-463f-9c45-0796b53f74af",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "description": "Motor Script API (@minecraft/server-ui) para Menu sem Cheats de Mundo",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "011fbcf0-788f-495a-b329-b068fd5f9e0a",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.14.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.3.0"
+    },
+    {
+      "uuid": "a95ec8c5-11a4-43fc-b314-50498a639ff5",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "BedrockForge"
+    ],
+    "product_type": "addon"
+  }
+}
