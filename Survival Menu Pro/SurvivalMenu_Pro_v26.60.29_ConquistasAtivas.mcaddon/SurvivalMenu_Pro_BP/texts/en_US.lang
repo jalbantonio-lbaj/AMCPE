@@ -1,4 +1,4 @@
-pack.name=SurvivalMenu Pro v26.60.29 [BP - Logros activos]
-pack.description=Menú de trucos, grimorio del menú en la mano, teclado de armaduras y herramientas encantadas, VeinMiner y multiplicador con logros 100 % activos | Optimizado para Minecraft Bedrock 26.60.29 sin desactivar los logros
+pack.name=SurvivalMenu Pro v26.60.29 [BP - Datos y scripts]
+pack.description=Menú de supervivencia, forja de armaduras y herramientas, catálogo de objetos, multiplicador, granjas y poderes. Mantiene los logros activos en Minecraft Bedrock 26.60.29.
 item.survivalmenu:amuleto.name=§a§lTeclado y menú de supervivencia 26.60.29
 item.survivalmenu:graveto_identificador.name=§b§lVarita identificadora de cofres (coloca un marco luminoso con el objeto)
