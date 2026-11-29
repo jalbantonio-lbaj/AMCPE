@@ -42,15 +42,15 @@ world.afterEvents.playerSpawn.subscribe((event) => {
   if (initialSpawn) {
     system.runTimeout(() => {
       try {
-        player.sendMessage("§8[§aSurvivalMenu Pro v26.60.29§8] §fSuper Menú, Arsenal 244 Columnas Vanilla & Multiplicador Cargados! §aLogros activos.");
-        player.sendMessage("§7Atajos sin Objeto: §emira hacia abajo + Shift 2x (Armaduras) §7o §bmira hacia arriba + Shift 2x (Menú)");
+        player.sendMessage("§8[§aSurvivalMenu Pro v26.60.29§8] §f¡Supermenú, arsenal vanilla de 244 columnas y multiplicador cargados! §aLogros activos.");
+        player.sendMessage("§7Atajos sin objeto: §emira hacia abajo y agáchate 2 veces (armaduras) §7o §bmira hacia arriba y agáchate 2 veces (menú)");
         if (!player.getDynamicProperty("survivalmenu:received_book")) {
           const inv = player.getComponent("minecraft:inventory")?.container;
           if (inv) {
             const book = new ItemStack("survivalmenu:amuleto", 1);
             book.nameTag = "§a§lTeclado & Menú Survival v26.60.29";
             book.setLore([
-              "§7Presiona Usar para Abrir el menú principal",
+              "§7Presiona Usar para abrir el menú principal",
               "§eAgáchate + Usar: abre directamente armaduras y encantamientos",
               "§aCompatible con Bedrock 26.60.29 (logros activos)"
             ]);
@@ -406,17 +406,17 @@ function openMainMenu(player) {
     .button("§l§6Arsenal de armaduras y herramientas\n§r§8244 columnas puras sin mezclas y galería de las 18 plantillas", "textures/items/netherite_chestplate")
     .button("§l§6Panel de forja y encantamientos\n§r§8Forja armaduras, armas y herramientas; 5 cajas de shulker", "textures/items/diamond_chestplate")
     .button("§l§6Centro de 20 kits y granjas\n§r§8Kit de granja de oro y XP, más otros 19 kits en cofres dobles o cajas de shulker", "textures/items/trident")
-    .button("§l§bOrganizador inteligente y Reparación\n§r§8Quick-Stack en Cofres cercanos, ordenar Cofre, compactador 9x y reparación", "textures/items/hopper")
-    .button("§l§bVara identificadora y Multiplicador\n§r§8Moldura brillante Automática en los Cofres y estación multiplicadora", "textures/items/stick")
+    .button("§l§bOrganizador inteligente y reparación\n§r§8Quick-Stack en Cofres cercanos, ordenar Cofre, compactador 9x y reparación", "textures/items/hopper")
+    .button("§l§bVara identificadora y multiplicador\n§r§8Moldura brillante Automática en los Cofres y estación multiplicadora", "textures/items/stick")
     .button("§l§dMultiplicador de Objetos y yunque\n§r§8Clona Objetos, genera cajas de shulker llenas y renombra con colores", "textures/items/shulker_shell")
-    .button("§l§bCatálogo universal de Objetos\n§r§8Pesquisar más de 1.600 Objetos del jogo o Obtener por ID", "textures/items/diamond")
+    .button("§l§bCatálogo universal de objetos\n§r§8Pesquisar más de 1.600 Objetos del jogo o Obtener por ID", "textures/items/diamond")
     .button("§l§5Mega almacén y salas de cofres\n§r§825 estilos arquitectónicos, 20 nuevas salas de cofres, sectores y Pociones", "textures/items/chest_minecart")
     .button("§l§dSala de encantamientos y 42 aldeanos\n§r§842 libros al nivel máximo, materiales y trueques por 1 Esmeralda", "textures/items/book_enchanted")
-    .button("§l§bMobTrap Ultimate (18 Andares)\n§r§8construir a estructura en el céu y Generar o Cofre con Los materiales exactos", "textures/items/bucket_water")
-    .button("§l§aGranjas automáticas, Pets y Jukebox\n§r§8Cana y Bambú, Lana 16 Colores, generador de Piedra, caballo real y discos", "textures/items/reeds")
-    .button("§l§cConstructor de Salas y horno 64x\n§r§820 Salas especiales, Horno 64x, Cofre 360 graus, Nether Hub y abrigo", "textures/items/blast_furnace")
+    .button("§l§bMobTrap Ultimate (18 pisos)\n§r§8construir a estructura en el céu y Generar o Cofre con Los materiales exactos", "textures/items/bucket_water")
+    .button("§l§aGranjas automáticas, mascotas y Jukebox\n§r§8Cana y Bambú, Lana 16 Colores, generador de Piedra, caballo real y discos", "textures/items/reeds")
+    .button("§l§cConstructor de salas y horno 64x\n§r§820 Salas especiales, Horno 64x, Cofre 360 graus, Nether Hub y abrigo", "textures/items/blast_furnace")
     .button("§l§ePuntos de referencia, dimensiones y vuelo\n§r§85 puntos guardados, viaja al Nether o al End y vuelve al lugar de tu muerte", "textures/items/ender_pearl")
-    .button("§l§3Mundo, Clima, Terreno y Radar\n§r§8Horário, Clima, drenar agua o lava, iluminar área, Escudo y HUD", "textures/items/spyglass");
+    .button("§l§3Mundo, clima, terreno y radar\n§r§8Horário, Clima, drenar agua o lava, iluminar área, Escudo y HUD", "textures/items/spyglass");
 
   showFormSafely(player, form, (res) => {
     switch (res.selection) {
@@ -486,12 +486,12 @@ function openArmorToolKeypadMenu(player) {
       "§7Elige una opción para construir el §6arsenal de 244 columnas puras§7, la §dgalería de 18 plantillas§7 o forjar equipo Personalizado:"
     )
     .button("§l§6Mega Sala: Arsenal de 244 Columnas Puras\n§r§8152 Columnas de Armaduras y 92 Columnas de armas, Herramientas y Plantillas", "textures/items/netherite_chestplate")
-    .button("§l§dGalería real de los 18 Plantillas en 10 Colores\n§r§818 Cofres Dobles con Conjuntos completos en las 10 Colores minerais", "textures/items/amethyst_shard")
+    .button("§l§dGalería real de las 18 plantillas en 10 colores\n§r§818 Cofres Dobles con Conjuntos completos en las 10 Colores minerais", "textures/items/amethyst_shard")
     .button("§l§55 Cajas de shulker: Armaduras y Plantillas\n§r§8Gera 5 Cajas de shulker lotadas con 18 Conjuntos completos y todos los Plantillas", "textures/items/shulker_shell")
-    .button("§l§bForja de Armaduras Personalizadas\n§r§8Elige el material, una de las 18 plantillas, 10 colores minerales y combinaciones tácticas", "textures/items/diamond_chestplate")
+    .button("§l§bForja de armaduras personalizadas\n§r§8Elige el material, una de las 18 plantillas, 10 colores minerales y combinaciones tácticas", "textures/items/diamond_chestplate")
     .button("§l§3Forja de herramientas encantadas\n§r§8Pico, hacha, pala, azada, tijeras, caña de pescar y mechero", "textures/items/netherite_pickaxe")
-    .button("§l§cForja de armas al Nivel máximo\n§r§8Espadas, maza 1.21, tridente, arco, ballesta y hacha de combate", "textures/items/netherite_sword")
-    .button("§l§aEncantar el Objeto de la mano principal\n§r§8Aplica cualquier encantamiento al Objeto que tienes en la mano", "textures/items/book_enchanted")
+    .button("§l§cForja de armas al nivel máximo\n§r§8Espadas, maza 1.21, tridente, arco, ballesta y hacha de combate", "textures/items/netherite_sword")
+    .button("§l§aEncantar el objeto de la mano principal\n§r§8Aplica cualquier encantamiento al Objeto que tienes en la mano", "textures/items/book_enchanted")
     .button("§l§eEquipar conjunto Supremo al instante\n§r§8Equipa netherita con la plantilla del Silencio, espada, pico y maza", "textures/items/totem")
     .button("§8« Volver al menú principal");
 
@@ -1289,7 +1289,7 @@ function openDuplicatorMenu(player) {
   const handName = handItem ? `${handItem.typeId.replace("minecraft:", "")} (${handItem.amount}x)` : "en el tienes ningún Objeto en la mano";
 
   const form = new ActionFormData()
-    .title("§l§dMultiplicador de Objetos y Yunque")
+    .title("§l§dMultiplicador de objetos y yunque")
     .body(
       `§7Objeto actual en la mano: §e${handName}\n` +
       "§7Bloque multiplicador: haz clic para agregar paquetes o golpéalo para generar una caja de shulker llena."
@@ -1469,7 +1469,7 @@ function openInventorySlotPicker(player) {
 // ============================================================================
 function openAllItemsMenu(player) {
   const form = new ActionFormData()
-    .title("§l§bCatálogo universal de Objetos")
+    .title("§l§bCatálogo universal de objetos")
     .body("§7Accede a más de 1,600 Objetos de Minecraft Bedrock o abre el centro de 20 kits:")
     .button("§l§6Centro de 20 kits y granjas\n§r§8Kit de granja de Oro y XP más 19 kits completos", "textures/items/trident")
     .button("§l§aBuscar en el catálogo Completo\n§r§8Busca por nombre entre todos los Objetos del juego", "textures/items/compass_item")
@@ -1847,7 +1847,7 @@ function openDimensionTravelMenu(player) {
     .title("§l§dViaje entre dimensiones y Nether Hub")
     .body("§7Viaja directamente a cualquier dimensión o construa o Mega Nether Hub de 4 direções:")
     .button("§l§cConstrutor de Nether Hub (4 Direções)\n§r§8Salón central anti-Ghast, 4 carreteras de Hielo Azul, 5 portales y 64 Cofres", "textures/items/ender_pearl")
-    .button("§l§aIr al Mundo normal\n§r§8Mundo normal en las coordenadas 0, 70, 0 con protección al llegar")
+    .button("§l§aIr al mundo normal\n§r§8Mundo normal en las coordenadas 0, 70, 0 con protección al llegar")
     .button("§l§cIr al Nether\n§r§8Submundo en las coordenadas 0, 70, 0 con protección al llegar")
     .button("§l§dIr al End\n§r§8Ilha central en las coordenadas 0, 70, 0 con protección al llegar")
     .button("§8« Volver");
@@ -3999,7 +3999,7 @@ function openMegaChestHallMenu(player) {
     .button("§l§aMinhas 10 Columnas Personalizadas\n§r§8Constrói suas 10 Columnas configuradas o edita Los Objetos en el jogo", "textures/items/comparator")
     .button(`§l§6Trocar estilo arquitectónico (25 Modelos)\n§r§8actual: ${arch.shortTitle} (Cuarzo, Medieval, Cobre, Pirâmide, Olimpo)`, "textures/items/painting")
     .button("§l§cSalas especiales, Horno 64x y Nether Hub\n§r§8Fornalha 64x, Cofre circular 360 graus, Redstone, comidas y Trofeos", "textures/items/blast_furnace")
-    .button("§l§6Arsenal de Armaduras y herramientas (244 Columnas)\n§r§8Cada Cofre con solo 1 molde y 1 Encantamiento máximo sin mistura", "textures/items/netherite_chestplate")
+    .button("§l§6Arsenal de armaduras y herramientas (244 Columnas)\n§r§8Cada Cofre con solo 1 molde y 1 Encantamiento máximo sin mistura", "textures/items/netherite_chestplate")
     .button("§l§dSala de Cajas de shulker: 10 Cofres por Columna\n§r§81 Columna de 10 Cofres por Objeto o 3 Columnas seguidas con passarelas", "textures/items/shulker_shell")
     .button("§l§6Sala Galeria con todos los 20 Kits\n§r§8Constrói saLanao con Los 20 kits en Cofres Dobles conectados y Carteles", "textures/items/trident")
     .button("§l§dSala de encantamientos y 42 aldeanos\n§r§8Libros en el Nivel máximo, insumos y 42 aldeanos por 1 Esmeralda", "textures/items/book_enchanted")
@@ -6522,12 +6522,12 @@ function spawnDoubleChestOfHandItem(player) {
 function openBuilderAndSpawnerMenu(player) {
   const basis = getLookBasis(player);
   const form = new ActionFormData()
-    .title("§l§cConstructor de Salas y horno 64x")
+    .title("§l§cConstructor de salas y horno 64x")
     .body(
       `§7Dirección de la mirada: §b${basis.dirLabelPt}\n` +
       "§7Todas las estruturas abaixo serão Construidas exatamente en la Dirección para donde Tú está olhando:"
     )
-    .button("§l§bMobTrap Ultimate (18 Andares)\n§r§8Constrói a estructura Completa en el céu o gera o Cofre de materiales", "textures/items/bucket_water")
+    .button("§l§bMobTrap Ultimate (18 pisos)\n§r§8Constrói a estructura Completa en el céu o gera o Cofre de materiales", "textures/items/bucket_water")
     .button("§l§cSalas especiales, Horno 64x y Nether Hub\n§r§8Fornalha 64x, Cofre circular 360 graus, Redstone, comidas y Trofeos", "textures/items/blast_furnace")
     .button("§l§6Central de 20 Kits y Galeria\n§r§8Kit de granja de Oro y XP más galeria Completa de los 20 kits", "textures/items/trident")
     .button("§l§dSala de encantamientos y 42 aldeanos\n§r§842 Cofres de Libros en el Nivel máximo, insumos y 42 aldeanos", "textures/items/book_enchanted")
@@ -6631,7 +6631,7 @@ function openBuilderAndSpawnerMenu(player) {
 function openMobTrapUltimateMenu(player) {
   const basis = getLookBasis(player);
   const form = new ActionFormData()
-    .title("§l§bMobTrap Ultimate (18 Andares)")
+    .title("§l§bMobTrap Ultimate (18 pisos)")
     .body(
       `§7Dirección de la mirada: §b${basis.dirLabelPt}\n` +
       "§fEspecificações completas de la MobTrap Ultimate:\n" +
@@ -8228,7 +8228,7 @@ function openWorldAndVisualCombinedMenu(player) {
   const shieldActive = player.getDynamicProperty("survivalmenu:shield_aura") === true;
 
   const form = new ActionFormData()
-    .title("§l§3Mundo, Clima, Terreno y Radar")
+    .title("§l§3Mundo, clima, terreno y radar")
     .body("§7Controle de Horario, Clima, Terreno, Escudo contra monstruos y Radar de Minerales:")
     .button("§l§dAlquimista de bolsillo (14 Pociones Permanentes)\n§r§8Visão nocturna, resistencia ao Fuego, Regeneración y combos", "textures/items/potion_bottle_regeneration")
     .button("§l§3Terreno, drenaje e iluminación\n§r§8Drenar agua o lava en 14m, iluminar área y aplainar 15x15", "textures/items/sponge")
@@ -11794,7 +11794,7 @@ function openMegaEnchantmentHallMenu(player) {
 function openSuperToolsMenu(player) {
   const basis = getLookBasis(player);
   const form = new ActionFormData()
-    .title("§l§bVara identificadora y Multiplicador")
+    .title("§l§bVara identificadora y multiplicador")
     .body(
       "§7Dirección de la mirada: §b" + basis.dirLabelPt + "\n" +
       "§b• Vara identificadora: §7Haz clic en cualquier Cofre para colocar un Glow Frame ya con el Objeto guardado lá dentro automáticamente.\n" +
@@ -15098,7 +15098,7 @@ function openPocketAlchemistPresetsMenu(player) {
 // ============================================================================
 function openSmartSTroncogeUtilityMenu(player) {
   const form = new ActionFormData()
-    .title("§l§bOrganizador inteligente y Reparación")
+    .title("§l§bOrganizador inteligente y reparación")
     .body(
       "§7Ferramentas de organização para Guardar Objetos en los Cofres cercanos, compactar Minerales en Bloques y manter tu equipamento reparado:"
     )
@@ -15545,7 +15545,7 @@ function runFlattenArea(player, halfSize, floorBlockId) {
 function openAutoFarmsAndStablesMenu(player) {
   const basis = getLookBasis(player);
   const form = new ActionFormData()
-    .title("§l§aGranjas automáticas, Pets y Jukebox")
+    .title("§l§aGranjas automáticas, mascotas y Jukebox")
     .body(`§7Dirección de la mirada: §b${basis.dirLabelPt}\n§7Escolha una granja pronta, montaria o Sala de música para Generar frente a ti:`)
     .button("§l§aFarm de caña-de-Azúcar y Bambú (12 Módulos)\n§r§8Observadores, Pistones, agua y Cofres Dobles de coleta", "textures/items/reeds")
     .button("§l§eFarm de Lana en las 16 Colores\n§r§816 baias iluminadas con ovelhas de cada cor y Cofre de Tijeras", "textures/items/shears")
