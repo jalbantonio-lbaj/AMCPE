@@ -13,7 +13,7 @@
         "texture": "survival_menu_icon"
       },
       "minecraft:display_name": {
-        "value": "§a§lTeclado & Menu Survival 26.60.29 §r§7(Aperte para Abrir)"
+        "value": "§a§lTeclado y menú de supervivencia 26.60.29 §r§7(Toca para abrir)"
       },
       "minecraft:glint": true,
       "minecraft:hand_equipped": false,
