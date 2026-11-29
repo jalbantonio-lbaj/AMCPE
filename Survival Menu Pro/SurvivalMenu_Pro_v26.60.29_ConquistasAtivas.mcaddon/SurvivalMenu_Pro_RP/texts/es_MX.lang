@@ -1,4 +1,4 @@
-pack.name=SurvivalMenu Pro v26.60.29 [RP]
-pack.description=Interfaz y recursos para SurvivalMenu Pro v26.60.29 (logros activos)
+pack.name=SurvivalMenu Pro v26.60.29 [RP - Interfaz y HUD]
+pack.description=Texturas e interfaz para SurvivalMenu Pro (Bedrock 26.60.29). Mantiene activos el 100 % de los logros y la progresión.
 item.survivalmenu:amuleto.name=§a§lTeclado y menú de supervivencia 26.60.29
-item.survivalmenu:graveto_identificador.name=§b§l🪄 Varita identificadora de cofres (coloca un marco luminoso con el objeto)
+item.survivalmenu:graveto_identificador.name=§b§lVarita identificadora de cofres (coloca un marco luminoso con el objeto)
