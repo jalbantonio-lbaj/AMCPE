@@ -765,7 +765,7 @@ function openArmorSelectorModal(player) {
       try { inv.addItem(new ItemStack("minecraft:firework_rocket", 64)); } catch (e) {}
     }
 
-    player.sendMessage(`§8[§aForja Real§8] §aArmadura personalizada creada já con §y${chosenTrim.name} §7(Cor: §d${chosenColor.name}§7) y Build §b${chosenBuild.name}§a!`);
+    player.sendMessage(`§8[§aForja Real§8] §aArmadura personalizada creada já con §e${chosenTrim.name} §7(Cor: §d${chosenColor.name}§7) y Build §b${chosenBuild.name}§a!`);
   });
 }
 
@@ -1108,7 +1108,7 @@ function spawnMaxArmorTrimShulkerBoxes(player) {
         { pattern: "ward", id: "minecraft:ward_armor_trim_smithing_template", name: "Molde Guardián (Ward)", color: "§b" },
         { pattern: "spire", id: "minecraft:spire_armor_trim_smithing_template", name: "Molde Espiral (End City)", color: "§d" },
         { pattern: "vex", id: "minecraft:vex_armor_trim_smithing_template", name: "Molde Vex (Mansión)", color: "§5" },
-        { pattern: "eye", id: "minecraft:eye_armor_trim_smithing_template", name: "Molde Ojo (Stronghold)", color: "§y" }
+        { pattern: "eye", id: "minecraft:eye_armor_trim_smithing_template", name: "Molde Ojo (Stronghold)", color: "§e" }
       ],
       materials: ["minecraft:amethyst_shard", "minecraft:diamond"]
     },
@@ -1132,7 +1132,7 @@ function spawnMaxArmorTrimShulkerBoxes(player) {
       trims: [
         { pattern: "wild", id: "minecraft:wild_armor_trim_smithing_template", name: "Molde Jungla (Wild)", color: "§a" },
         { pattern: "sentry", id: "minecraft:sentry_armor_trim_smithing_template", name: "Molde Centinela (Sentry)", color: "§c" },
-        { pattern: "dune", id: "minecraft:dune_armor_trim_smithing_template", name: "Molde Duna (Pirâmide)", color: "§y" },
+        { pattern: "dune", id: "minecraft:dune_armor_trim_smithing_template", name: "Molde Duna (Pirâmide)", color: "§e" },
         { pattern: "coast", id: "minecraft:coast_armor_trim_smithing_template", name: "Molde Costa (Naufrágio)", color: "§b" },
         { pattern: "wayfinder", id: "minecraft:wayfinder_armor_trim_smithing_template", name: "Molde Descubridor (Ruínas)", color: "§6" }
       ],
@@ -1291,7 +1291,7 @@ function openDuplicatorMenu(player) {
   const form = new ActionFormData()
     .title("§l§dMultiplicador de Objetos y Yunque")
     .body(
-      `§7Objeto actual en la mano: §y${handName}\n` +
+      `§7Objeto actual en la mano: §e${handName}\n` +
       "§7Bloque Multiplicador: haz clic para agregar paquetes o golpéalo para Generar una Shulker lotada."
     )
     .button("§l§dEstação do Bloque Multiplicador y Cofre doble\n§r§8Instala o Bloque multiplicador frente a ti pronto para Usar", "textures/items/compass_item")
@@ -1429,7 +1429,7 @@ function openQuantityMultiplierModal(player, targetItemStack, label) {
 
     const totalGiven = giveCustomQuantity(player, targetItemStack, finalQty);
     player.sendMessage(
-      `§8[§aMultiplicador§8] §aClonado +${totalGiven}x §y${targetItemStack.typeId.replace("minecraft:", "")} §acom éxito!`
+      `§8[§aMultiplicador§8] §aClonado +${totalGiven}x §e${targetItemStack.typeId.replace("minecraft:", "")} §acom éxito!`
     );
   });
 }
@@ -1591,7 +1591,7 @@ function openCuratedItemCategory(player, title, itemIds) {
     .body("§7Selecione o Objeto desejado para Elegir a Cantidad:");
 
   for (const id of itemIds) {
-    form.button(`§y${id.replace("minecraft:", "")}\n§r§8Haz clic para Elegir a Cantidad`);
+    form.button(`§e${id.replace("minecraft:", "")}\n§r§8Haz clic para Elegir a Cantidad`);
   }
   form.button("§8« Volver");
 
@@ -1612,7 +1612,7 @@ function openCuratedItemCategory(player, title, itemIds) {
       const finalCount = !isNaN(parsed) && parsed > 0 ? parsed : Number(sQty);
       try {
         const given = giveCustomQuantity(player, chosenId.toLowerCase(), finalCount);
-        player.sendMessage(`§8[§aMenu§8] §aRecebido +${given}x §y${chosenId}§a!`);
+        player.sendMessage(`§8[§aMenu§8] §aRecebido +${given}x §e${chosenId}§a!`);
       } catch (e) {
         player.sendMessage("§8[§cMenu§8] §cErro ao entregar o Objeto.");
       }
@@ -3382,10 +3382,10 @@ function fillDoubleChestWithSingleItem(dim, posA, posB, baseItemOrId, cardinalDi
     const maxStackSize = identifierItem.maxAmount || 64;
     identifierItem.amount = maxStackSize;
     try {
-      identifierItem.nameTag = "§y§l[BAÚ] §f" + ptName;
+      identifierItem.nameTag = "§e§l[BAÚ] §f" + ptName;
       identifierItem.setLore([
         "§6§lBaú Survival Organizado",
-        "§fObjeto de este Cofre: §y" + ptName,
+        "§fObjeto de este Cofre: §e" + ptName,
         "§7ID: §8" + identifierItem.typeId,
         "§a54/54 espacios Lotados deste Objeto"
       ]);
@@ -3429,8 +3429,8 @@ function fillDoubleChestWithSingleItem(dim, posA, posB, baseItemOrId, cardinalDi
     const qtyLine = maxStackSize === 1 ? "§a54 Unidades" : "§a54 Paquetes (64x)";
 
     const signLines = signName2
-      ? ["§l§y[Cofre doble]", "§l§f" + signName1, "§l§b" + signName2, qtyLine]
-      : ["§l§y[Cofre doble]", "§l§f" + signName1, qtyLine, "§6[100% Lotado]"];
+      ? ["§l§e[Cofre doble]", "§l§f" + signName1, "§l§b" + signName2, qtyLine]
+      : ["§l§e[Cofre doble]", "§l§f" + signName1, qtyLine, "§6[100% Lotado]"];
 
     const applyFrontSign = () => {
       try {
@@ -3990,9 +3990,9 @@ function openMegaChestHallMenu(player) {
   const form = new ActionFormData()
     .title("§l§5Mega almacén y Salas de Cofres")
     .body(
-      `§7Estilo arquitectónico ativo: §y${arch.name}\n` +
+      `§7Estilo arquitectónico ativo: §e${arch.name}\n` +
       `§7Dirección de la mirada: §b${basis.dirLabelPt}\n` +
-      `§7Catálogo completo: §y${totalItemsCount} Bloques y Objetos §7em §b${allSectors.length} setores§7.`
+      `§7Catálogo completo: §e${totalItemsCount} Bloques y Objetos §7em §b${allSectors.length} setores§7.`
     )
     .button("§l§620 Novas Salas de Cofres Temáticas (10 Cofres por Columna)\n§r§8Minérios, Cobre 1.21, Maderas, Concretos, Lanas, Cristals, Redstone y Plantillas", "textures/blocks/chest_front")
     .button("§l§d20 Novas Salas especiales y Layouts de Base\n§r§8SaLanao do trono, catedral, Laboratorio, museu, estação, panteão y cidadela", "textures/items/totem")
@@ -4136,7 +4136,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
       shortTrim: "Hocico",
       mat: "gold",
       matPt: "Oro",
-      color: "§y",
+      color: "§e",
       prot: "fire_protection",
       thorns: false,
       frost: false,
@@ -4271,7 +4271,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
       shortTrim: "Descubridor",
       mat: "copper",
       matPt: "Cobre",
-      color: "§y",
+      color: "§e",
       prot: "protection",
       thorns: false,
       frost: false,
@@ -4493,11 +4493,11 @@ function getMegaArmoryAndTools40ChestSpecs() {
   // 117 a 140: Oro ANTI-PIGLIN (8 Columnas), Hierro IMPERIAL (8 Columnas), Cota de malla RARA (4 Columnas) y COro ANTI-Nieve FOFA (4 Columnas) — 24 Columnas Exclusivas!
   const classicTiers = [
     { prefix: "golden", label: "Oro Anti-Piglin", short: "Oro Fuego", color: "§6", build: armorBuilds18[5] },  // Molde Hocico • Protección Fuego IV
-    { prefix: "golden", label: "Oro Imperial", short: "Oro PROT4", color: "§y", build: armorBuilds18[0] },   // Plantilla del Silencio • Protección IV + Espinas III
+    { prefix: "golden", label: "Oro Imperial", short: "Oro PROT4", color: "§e", build: armorBuilds18[0] },   // Plantilla del Silencio • Protección IV + Espinas III
     { prefix: "iron", label: "Hierro Blindado", short: "Hierro ESP.", color: "§f", build: armorBuilds18[13] },   // Molde Centinela • Protección IV + Espinas III
     { prefix: "iron", label: "Hierro despejado PvP", short: "Hierro despejado", color: "§7", build: armorBuilds18[1] },  // Molde Guardián • Protección IV sin Espinas
     { prefix: "chainmail", label: "Cota de malla Rara", short: "Cota de malla RARA", color: "§7", build: armorBuilds18[8] },   // Molde Vex • Protección Projéteis IV
-    { prefix: "leather", label: "COro Anti-Nieve", short: "COro Nieve", color: "§y", build: armorBuilds18[3] } // Molde Fluxo • Protección IV + Gelo II
+    { prefix: "leather", label: "COro Anti-Nieve", short: "COro Nieve", color: "§e", build: armorBuilds18[3] } // Molde Fluxo • Protección IV + Gelo II
   ];
 
   for (const tier of classicTiers) {
@@ -4575,7 +4575,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
     { itemId: "minecraft:elytra", subCat: "chestplates", ptLabel: "Élitros (Elytra) [3. Reflector: Irrompibilidad III + Espinas III + Reparación I]", shortPt: "ELITRO Espinas", shortEnch: "Inq.III+Espinas3", color: "§5", ench: [["unbreaking", 3], ["mending", 1], ["thorns", 3]] },
     { itemId: "minecraft:elytra", subCat: "chestplates", ptLabel: "Élitros (Elytra) [4. granja XP sin Reparación: Irrompibilidad III Puro]", shortPt: "ELITRO S/Reparación", shortEnch: "Inqueb.III S/Mend", color: "§b", ench: [["unbreaking", 3]] },
     { itemId: "minecraft:shield", subCat: "chestplates", ptLabel: "Escudo (Shield) [1. Blindado: Irrompibilidad III + Reparación I + Protección IV]", shortPt: "ESCUDO PROT.IV", shortEnch: "Inq.III+Mend+Prot4", color: "§6", ench: [["unbreaking", 3], ["mending", 1], ["protection", 4]] },
-    { itemId: "minecraft:shield", subCat: "chestplates", ptLabel: "Escudo (Shield) [2. Puro Survival: Irrompibilidad III + Reparación I]", shortPt: "ESCUDO Puro MAX", shortEnch: "Inqueb.III+Reparación", color: "§y", ench: [["unbreaking", 3], ["mending", 1]] },
+    { itemId: "minecraft:shield", subCat: "chestplates", ptLabel: "Escudo (Shield) [2. Puro Survival: Irrompibilidad III + Reparación I]", shortPt: "ESCUDO Puro MAX", shortEnch: "Inqueb.III+Reparación", color: "§e", ench: [["unbreaking", 3], ["mending", 1]] },
     { itemId: "minecraft:shield", subCat: "chestplates", ptLabel: "Escudo (Shield) [3. Reflector: Irrompibilidad III + Espinas III + Reparación I]", shortPt: "ESCUDO Espinas", shortEnch: "Inq.III+Espinas3", color: "§c", ench: [["unbreaking", 3], ["mending", 1], ["thorns", 3]] },
     { itemId: "minecraft:shield", subCat: "chestplates", ptLabel: "Escudo (Shield) [4. granja XP sin Reparación: Irrompibilidad III Puro]", shortPt: "ESCUDO S/Reparación", shortEnch: "Inqueb.III S/Mend", color: "§a", ench: [["unbreaking", 3]] }
   ];
@@ -4608,7 +4608,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
     { subCat: "swords", itemId: "minecraft:netherite_sword", ptLabel: "Espada Netherita [1. Deus Geral: Filo V + Saque III + Fuego II + Empuje II]", shortPt: "ESPADA NETH #01", shortEnch: "Afi.5+Fogo2+Rep.2", color: "§6", ench: [["sharpness", 5], ["looting", 3], ["fire_aspect", 2], ["knockback", 2], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "swords", itemId: "minecraft:netherite_sword", ptLabel: "Espada Netherita [2. Combo PvP: Filo V + Saque III + Fuego II sin Empuje]", shortPt: "ESPADA NETH #02", shortEnch: "Afi.5+Fogo2 S/Rep", color: "§c", ench: [["sharpness", 5], ["looting", 3], ["fire_aspect", 2], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "swords", itemId: "minecraft:netherite_sword", ptLabel: "Espada Netherita [3. granja Enderman/Creeper: Filo V + Saque III sin Fuego/Empuje]", shortPt: "ESPADA NETH #03", shortEnch: "Afi.5+Saque3 Pura", color: "§d", ench: [["sharpness", 5], ["looting", 3], ["unbreaking", 3], ["mending", 1]] },
-    { subCat: "swords", itemId: "minecraft:netherite_sword", ptLabel: "Espada Netherita [4. Controle Horda: Filo V + Empuje II + Saque III sin Fuego]", shortPt: "ESPADA NETH #04", shortEnch: "Afi.5+Rep.2 S/Fuego", color: "§y", ench: [["sharpness", 5], ["looting", 3], ["knockback", 2], ["unbreaking", 3], ["mending", 1]] },
+    { subCat: "swords", itemId: "minecraft:netherite_sword", ptLabel: "Espada Netherita [4. Controle Horda: Filo V + Empuje II + Saque III sin Fuego]", shortPt: "ESPADA NETH #04", shortEnch: "Afi.5+Rep.2 S/Fuego", color: "§e", ench: [["sharpness", 5], ["looting", 3], ["knockback", 2], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "swords", itemId: "minecraft:netherite_sword", ptLabel: "Espada Netherita [5. Caça-Wither Total: Castigo V + Saque III + Fuego II + Empuje II]", shortPt: "ESPADA NETH #05", shortEnch: "Julg.5+Fogo2+Rep2", color: "§b", ench: [["smite", 5], ["looting", 3], ["fire_aspect", 2], ["knockback", 2], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "swords", itemId: "minecraft:netherite_sword", ptLabel: "Espada Netherita [6. Anti-Wither Boss: Castigo V + Saque III + Fuego II sin Empuje]", shortPt: "ESPADA NETH #06", shortEnch: "Julg.5+Fogo2 S/Rep", color: "§3", ench: [["smite", 5], ["looting", 3], ["fire_aspect", 2], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "swords", itemId: "minecraft:netherite_sword", ptLabel: "Espada Netherita [7. granja Oro/Wither Skel: Castigo V + Saque III sin Fuego/Rep.]", shortPt: "ESPADA NETH #07", shortEnch: "Julg.5+Saque3 Pura", color: "§a", ench: [["smite", 5], ["looting", 3], ["unbreaking", 3], ["mending", 1]] },
@@ -4625,13 +4625,13 @@ function getMegaArmoryAndTools40ChestSpecs() {
     { subCat: "pickaxes", itemId: "minecraft:netherite_pickaxe", ptLabel: "Pico Netherita [2. ColeTronco Cristais/Cristal: Toque de seda I + Eficiencia V + Reparación]", shortPt: "Pico NETH #2", shortEnch: "Toque de seda + Efic.5", color: "§b", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "pickaxes", itemId: "minecraft:netherite_pickaxe", ptLabel: "Pico Netherita [3. Cirúrgica Nether: Eficiencia III + Toque de seda I + Reparación]", shortPt: "Pico NETH #3", shortEnch: "Efic.3 Cirurg.+Silk", color: "§d", ench: [["efficiency", 3], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "pickaxes", itemId: "minecraft:netherite_pickaxe", ptLabel: "Pico Netherita [4. Cirúrgica Minerales: Eficiencia III + Fortuna III + Reparación]", shortPt: "Pico NETH #4", shortEnch: "Efic.3 Cirurg.+Fort3", color: "§a", ench: [["efficiency", 3], ["fortune", 3], ["unbreaking", 3], ["mending", 1]] },
-    { subCat: "pickaxes", itemId: "minecraft:netherite_pickaxe", ptLabel: "Pico Netherita [5. Escavadora Pura: Eficiencia V + Irrompibilidad III + Reparación]", shortPt: "Pico NETH #5", shortEnch: "Efic.5 Pura S/Fort.", color: "§y", ench: [["efficiency", 5], ["unbreaking", 3], ["mending", 1]] },
+    { subCat: "pickaxes", itemId: "minecraft:netherite_pickaxe", ptLabel: "Pico Netherita [5. Escavadora Pura: Eficiencia V + Irrompibilidad III + Reparación]", shortPt: "Pico NETH #5", shortEnch: "Efic.5 Pura S/Fort.", color: "§e", ench: [["efficiency", 5], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "pickaxes", itemId: "minecraft:netherite_pickaxe", ptLabel: "Pico Netherita [6. granja XP sin Reparación: Fortuna III + Eficiencia V + Inqueb. III]", shortPt: "Pico NETH #6", shortEnch: "Fort.3+Efic.5 S/Mend", color: "§c", ench: [["efficiency", 5], ["fortune", 3], ["unbreaking", 3]] },
     { subCat: "pickaxes", itemId: "minecraft:netherite_pickaxe", ptLabel: "Pico Netherita [7. granja XP sin Reparación: Toque de seda I + Eficiencia V + Inqueb. III]", shortPt: "Pico NETH #7", shortEnch: "Silk+Efic.5 S/Mend", color: "§5", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3]] },
     { subCat: "pickaxes", itemId: "minecraft:diamond_pickaxe", ptLabel: "Pico Diamante [8. Multiplicadora: Fortuna III + Eficiencia V + Reparación]", shortPt: "Pico DIAM #8", shortEnch: "Fortuna 3 + Efic. 5", color: "§b", ench: [["efficiency", 5], ["fortune", 3], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "pickaxes", itemId: "minecraft:diamond_pickaxe", ptLabel: "Pico Diamante [9. ColeTronco: Toque de seda I + Eficiencia V + Reparación]", shortPt: "Pico DIAM #9", shortEnch: "Toque de seda + Efic.5", color: "§3", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "pickaxes", itemId: "minecraft:golden_pickaxe", ptLabel: "Pico de Oro [10. Speed-Mine Insta-Break: Eficiencia V + Fortuna III + Reparación]", shortPt: "Pico Oro #10", shortEnch: "Speed Efic.5+Fort.3", color: "§6", ench: [["efficiency", 5], ["fortune", 3], ["unbreaking", 3], ["mending", 1]] },
-    { subCat: "pickaxes", itemId: "minecraft:golden_pickaxe", ptLabel: "Pico de Oro [11. Speed-Mine Insta-Break: Eficiencia V + Toque de seda + Reparación]", shortPt: "Pico Oro #11", shortEnch: "Speed Efic.5+Silk", color: "§y", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
+    { subCat: "pickaxes", itemId: "minecraft:golden_pickaxe", ptLabel: "Pico de Oro [11. Speed-Mine Insta-Break: Eficiencia V + Toque de seda + Reparación]", shortPt: "Pico Oro #11", shortEnch: "Speed Efic.5+Silk", color: "§e", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "pickaxes", itemId: "minecraft:iron_pickaxe", ptLabel: "Pico de Hierro [12. Multiplicadora: Fortuna III + Eficiencia V + Reparación]", shortPt: "Pico Hierro", shortEnch: "Fortuna 3 + Efic. 5", color: "§f", ench: [["efficiency", 5], ["fortune", 3], ["unbreaking", 3], ["mending", 1]] },
 
     // 8 Columnas Separadas de Hachas (#179 a #186)
@@ -4648,7 +4648,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
     { subCat: "axes_shovels_hoes", itemId: "minecraft:netherite_shovel", ptLabel: "Pala Netherita [1. 100% Sílex (Flint): Fortuna III + Eficiencia V + Reparación]", shortPt: "PA NETHERITA #1", shortEnch: "Fortuna 3 + Efic. 5", color: "§6", ench: [["efficiency", 5], ["fortune", 3], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "axes_shovels_hoes", itemId: "minecraft:netherite_shovel", ptLabel: "Pala Netherita [2. ColeTronco Grama/Nieve: Toque de seda I + Eficiencia V + Reparación]", shortPt: "PA NETHERITA #2", shortEnch: "Toque de seda + Efic.5", color: "§b", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "axes_shovels_hoes", itemId: "minecraft:netherite_shovel", ptLabel: "Pala Netherita [3. Escavadora Pura (Não vira Sílex): Eficiencia V + Reparación sin Fortuna]", shortPt: "PA NETHERITA #3", shortEnch: "Efic.5 Pura S/Fort.", color: "§a", ench: [["efficiency", 5], ["unbreaking", 3], ["mending", 1]] },
-    { subCat: "axes_shovels_hoes", itemId: "minecraft:netherite_shovel", ptLabel: "Pala Netherita [4. Cirúrgica Arena (Não quebra extra): Eficiencia III + Toque de seda]", shortPt: "PA NETHERITA #4", shortEnch: "Efic.3 Cirurg.+Silk", color: "§y", ench: [["efficiency", 3], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
+    { subCat: "axes_shovels_hoes", itemId: "minecraft:netherite_shovel", ptLabel: "Pala Netherita [4. Cirúrgica Arena (Não quebra extra): Eficiencia III + Toque de seda]", shortPt: "PA NETHERITA #4", shortEnch: "Efic.3 Cirurg.+Silk", color: "§e", ench: [["efficiency", 3], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "axes_shovels_hoes", itemId: "minecraft:diamond_shovel", ptLabel: "Pala Diamante [5. ColeTronco Grama: Toque de seda I + Eficiencia V + Reparación]", shortPt: "PA Diamante #5", shortEnch: "Toque de seda + Efic.5", color: "§b", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
 
     // 5 Columnas Separadas de Azadas (#192 a #196)
@@ -4669,11 +4669,11 @@ function getMegaArmoryAndTools40ChestSpecs() {
     { subCat: "ranged_mace_trident", itemId: "minecraft:trident", ptLabel: "Tridente [1. Deus dos Raios: Empalamento V + Lealdade III + CondutiVidade I]", shortPt: "TRIDENTE RAIOS", shortEnch: "Leald.3 + Condutiv.", color: "§b", ench: [["impaling", 5], ["loyalty", 3], ["channeling", 1], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "ranged_mace_trident", itemId: "minecraft:trident", ptLabel: "Tridente [2. Retorno Puro sin Raios: Empalamento V + Lealdade III + Reparación]", shortPt: "TRIDENTE LEALD.", shortEnch: "Lealdade 3 sin Raio", color: "§3", ench: [["impaling", 5], ["loyalty", 3], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "ranged_mace_trident", itemId: "minecraft:trident", ptLabel: "Tridente [3. Propulsão & Voo Lluvia: Empalamento V + Correnteza III (Riptide)]", shortPt: "TRIDENTE VOO", shortEnch: "Correnteza 3 + Emp.5", color: "§a", ench: [["impaling", 5], ["riptide", 3], ["unbreaking", 3], ["mending", 1]] },
-    { subCat: "ranged_mace_trident", itemId: "minecraft:trident", ptLabel: "Tridente [4. MatadOro Trident Killer (sin Lealdade): Empalamento V + Reparación]", shortPt: "TRIDENT KILLER", shortEnch: "Empal.5 sin Lealdade", color: "§y", ench: [["impaling", 5], ["unbreaking", 3], ["mending", 1]] },
+    { subCat: "ranged_mace_trident", itemId: "minecraft:trident", ptLabel: "Tridente [4. MatadOro Trident Killer (sin Lealdade): Empalamento V + Reparación]", shortPt: "TRIDENT KILLER", shortEnch: "Empal.5 sin Lealdade", color: "§e", ench: [["impaling", 5], ["unbreaking", 3], ["mending", 1]] },
 
     // 4 Columnas Separadas de Arcos (#206 a #209)
     { subCat: "ranged_mace_trident", itemId: "minecraft:bow", ptLabel: "Arco (Bow) [1. Flechas Infinitas: Infinidade I + Fuerza V + Impacto II + Chama I]", shortPt: "Arco INFINIDADE", shortEnch: "Infinid.1 + Forca 5", color: "§6", ench: [["power", 5], ["punch", 2], ["flame", 1], ["infinity", 1], ["unbreaking", 3]] },
-    { subCat: "ranged_mace_trident", itemId: "minecraft:bow", ptLabel: "Arco (Bow) [2. Regeneración Eterna: Reparación I + Fuerza V + Impacto II + Chama I]", shortPt: "Arco Reparación", shortEnch: "Reparación 1 + Forca 5", color: "§y", ench: [["power", 5], ["punch", 2], ["flame", 1], ["mending", 1], ["unbreaking", 3]] },
+    { subCat: "ranged_mace_trident", itemId: "minecraft:bow", ptLabel: "Arco (Bow) [2. Regeneración Eterna: Reparación I + Fuerza V + Impacto II + Chama I]", shortPt: "Arco Reparación", shortEnch: "Reparación 1 + Forca 5", color: "§e", ench: [["power", 5], ["punch", 2], ["flame", 1], ["mending", 1], ["unbreaking", 3]] },
     { subCat: "ranged_mace_trident", itemId: "minecraft:bow", ptLabel: "Arco (Bow) [3. Sniper sin Impacto: Infinidade I + Fuerza V + Chama I]", shortPt: "Arco SNIPER", shortEnch: "Forca 5 sin Impacto", color: "§c", ench: [["power", 5], ["flame", 1], ["infinity", 1], ["unbreaking", 3]] },
     { subCat: "ranged_mace_trident", itemId: "minecraft:bow", ptLabel: "Arco (Bow) [4. Caça-Frio sin Chama/Impacto: Infinidade I + Fuerza V + Inqueb. III]", shortPt: "Arco S/ CHAMA", shortEnch: "Forca 5 Puro S/Fuego", color: "§b", ench: [["power", 5], ["infinity", 1], ["unbreaking", 3]] },
 
@@ -4684,7 +4684,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
 
     // 6 Columnas Separadas de Utilitarios Encantados (#213 a #218)
     { subCat: "ranged_mace_trident", itemId: "minecraft:fishing_rod", ptLabel: "Vara de Pesca [Sorte do Mar III + Isca III + Irrompibilidad III + Reparación]", shortPt: "VARA Pesca MAX", shortEnch: "Sorte Mar 3 + Isca 3", color: "§3", ench: [["luck_of_the_sea", 3], ["lure", 3], ["unbreaking", 3], ["mending", 1]] },
-    { subCat: "ranged_mace_trident", itemId: "minecraft:shears", ptLabel: "Tesoura [Eficiencia V + Toque de seda I + Irrompibilidad III + Reparación]", shortPt: "TESOURA MAX", shortEnch: "Efic.5 + Toque de seda", color: "§y", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
+    { subCat: "ranged_mace_trident", itemId: "minecraft:shears", ptLabel: "Tesoura [Eficiencia V + Toque de seda I + Irrompibilidad III + Reparación]", shortPt: "TESOURA MAX", shortEnch: "Efic.5 + Toque de seda", color: "§e", ench: [["efficiency", 5], ["silk_touch", 1], ["unbreaking", 3], ["mending", 1]] },
     { subCat: "ranged_mace_trident", itemId: "minecraft:flint_and_steel", ptLabel: "Pederneira [Irrompibilidad III + Reparación I + Eficiencia V]", shortPt: "PEDERNEIRA MAX", shortEnch: "Inqueb.3 + Reparación", color: "§6", ench: [["unbreaking", 3], ["mending", 1], ["efficiency", 5]] },
     { subCat: "ranged_mace_trident", itemId: "minecraft:brush", ptLabel: "Pincel Arqueología [Irrompibilidad III + Reparación I + Fortuna III]", shortPt: "PINCEL MAX", shortEnch: "Inqueb.3 + Fortuna 3", color: "§d", ench: [["unbreaking", 3], ["mending", 1], ["fortune", 3]] },
     { subCat: "ranged_mace_trident", itemId: "minecraft:warped_fungus_on_a_stick", ptLabel: "Fungo Distorcido no Palito (Lavagante) [Irrompibilidad III + Reparación I]", shortPt: "GUIA LAVAGANTE", shortEnch: "Inqueb.3 + Reparación", color: "§b", ench: [["unbreaking", 3], ["mending", 1]] },
@@ -4719,7 +4719,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
     { section: "armors", kind: "single_pet_armor", itemId: "minecraft:diamond_horse_armor", ptLabel: "Armadura Cavalo Diamante [Protección IV + Paso helado II]", shortPt: "CAVALO Diamante", shortEnch: "Prot.IV + Gelo II", color: "§b", ench: [["protection", 4], ["frost_walker", 2], ["feather_falling", 4], ["unbreaking", 3], ["mending", 1]] },
     { section: "armors", kind: "single_pet_armor", itemId: "minecraft:golden_horse_armor", ptLabel: "Armadura Cavalo Oro [Protección Fuego IV + Paso helado II]", shortPt: "CAVALO Oro", shortEnch: "Prot.Fuego IV+Gelo II", color: "§6", ench: [["fire_protection", 4], ["frost_walker", 2], ["unbreaking", 3], ["mending", 1]] },
     { section: "armors", kind: "single_pet_armor", itemId: "minecraft:iron_horse_armor", ptLabel: "Armadura Cavalo Hierro [Protección Explosões IV + Reparación]", shortPt: "CAVALO Hierro", shortEnch: "Prot.Explos.IV+Mend", color: "§f", ench: [["blast_protection", 4], ["unbreaking", 3], ["mending", 1]] },
-    { section: "armors", kind: "single_pet_armor", itemId: "minecraft:leather_horse_armor", ptLabel: "Armadura Cavalo COro [Protección Projéteis IV + Reparación]", shortPt: "CAVALO COro", shortEnch: "Prot.Projet.IV+Mend", color: "§y", ench: [["projectile_protection", 4], ["unbreaking", 3], ["mending", 1]] },
+    { section: "armors", kind: "single_pet_armor", itemId: "minecraft:leather_horse_armor", ptLabel: "Armadura Cavalo COro [Protección Projéteis IV + Reparación]", shortPt: "CAVALO COro", shortEnch: "Prot.Projet.IV+Mend", color: "§e", ench: [["projectile_protection", 4], ["unbreaking", 3], ["mending", 1]] },
     { section: "armors", kind: "single_special_armor", itemId: "minecraft:totem_of_undying", ptLabel: "Totem da Imortalidade [Irrompibilidad III + Reparación]", shortPt: "TOTEM IMORTAL", shortEnch: "54/54 Totens Puros", color: "§6", ench: [["unbreaking", 3], ["mending", 1]] },
     { section: "tools", kind: "single_stack_supply", itemId: "minecraft:wind_charge", ptLabel: "Carga de Vento 1.21 (64x)", shortPt: "CARGA VENTO 64x", shortEnch: "54/54 Paquetes de 64x", color: "§b", stackSize: 64 }
   ];
@@ -4753,7 +4753,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
     { itemId: "minecraft:spire_armor_trim_smithing_template", ptLabel: "Molde Espiral (End City) 64x", shortPt: "MOLDE Espiral", color: "§5" },
     { itemId: "minecraft:flow_armor_trim_smithing_template", ptLabel: "Molde Fluxo 1.21 (Trial Chambers) 64x", shortPt: "MOLDE FLUXO", color: "§b" },
     { itemId: "minecraft:bolt_armor_trim_smithing_template", ptLabel: "Molde Perno 1.21 (Trial Chambers) 64x", shortPt: "MOLDE Perno", color: "§6" },
-    { itemId: "minecraft:snout_armor_trim_smithing_template", ptLabel: "Molde Hocico (Bastión Piglin) 64x", shortPt: "MOLDE Hocico", color: "§y" },
+    { itemId: "minecraft:snout_armor_trim_smithing_template", ptLabel: "Molde Hocico (Bastión Piglin) 64x", shortPt: "MOLDE Hocico", color: "§e" },
     { itemId: "minecraft:rib_armor_trim_smithing_template", ptLabel: "Molde Costilla (Fortaleza Nether) 64x", shortPt: "MOLDE Costilla", color: "§c" },
     { itemId: "minecraft:eye_armor_trim_smithing_template", ptLabel: "Molde Ojo (Stronghold) 64x", shortPt: "MOLDE Ojo", color: "§a" },
     { itemId: "minecraft:vex_armor_trim_smithing_template", ptLabel: "Molde Vex (Mansión Floresta) 64x", shortPt: "MOLDE VEX", color: "§9" },
@@ -4762,7 +4762,7 @@ function getMegaArmoryAndTools40ChestSpecs() {
     { itemId: "minecraft:dune_armor_trim_smithing_template", ptLabel: "Molde Duna (Templo do Deserto) 64x", shortPt: "MOLDE DUNA", color: "§6" },
     { itemId: "minecraft:coast_armor_trim_smithing_template", ptLabel: "Molde Costa (Naufrágio) 64x", shortPt: "MOLDE COSTA", color: "§3" },
     { itemId: "minecraft:sentry_armor_trim_smithing_template", ptLabel: "Molde Centinela (Posto Pillager) 64x", shortPt: "MOLDE Centinela", color: "§c" },
-    { itemId: "minecraft:wayfinder_armor_trim_smithing_template", ptLabel: "Molde Descubridor (Ruínas Trilha) 64x", shortPt: "MOLDE DESCOBRID", color: "§y" },
+    { itemId: "minecraft:wayfinder_armor_trim_smithing_template", ptLabel: "Molde Descubridor (Ruínas Trilha) 64x", shortPt: "MOLDE DESCOBRID", color: "§e" },
     { itemId: "minecraft:shaper_armor_trim_smithing_template", ptLabel: "Molde Moldeador (Ruínas Trilha) 64x", shortPt: "MOLDE Moldeador", color: "§d" },
     { itemId: "minecraft:raiser_armor_trim_smithing_template", ptLabel: "Molde Elevador (Ruínas Trilha) 64x", shortPt: "MOLDE ELEVADOR", color: "§a" },
     { itemId: "minecraft:host_armor_trim_smithing_template", ptLabel: "Molde Anfitrión (Ruínas Trilha) 64x", shortPt: "MOLDE ANFITRIAO", color: "§b" }
@@ -4853,7 +4853,7 @@ function generateItemsForArmoryOrToolSpec(spec) {
   }
 
   if (spec.kind === "single_stack_supply") {
-    const col = spec.color || "§y";
+    const col = spec.color || "§e";
     const count = spec.stackSize || 64;
     for (let s = 0; s < 54; s++) {
       pushStack(
@@ -4980,7 +4980,7 @@ function buildRoyal18ArmorTrimsGalleryHall(player) {
     { idx: 3, pattern: "spire", label: "Espiral (Spire)", origin: "Cidade do End", color: "§5" },
     { idx: 4, pattern: "flow", label: "Fluxo 1.21 (Flow)", origin: "Trial Chambers", color: "§b" },
     { idx: 5, pattern: "bolt", label: "Perno 1.21 (Bolt)", origin: "Trial Chambers", color: "§6" },
-    { idx: 6, pattern: "snout", label: "Hocico (Snout)", origin: "Bastión Piglin", color: "§y" },
+    { idx: 6, pattern: "snout", label: "Hocico (Snout)", origin: "Bastión Piglin", color: "§e" },
     { idx: 7, pattern: "rib", label: "Costilla (Rib)", origin: "Fortaleza Nether", color: "§c" },
     { idx: 8, pattern: "eye", label: "Ojo (Eye)", origin: "Stronghold", color: "§a" },
     { idx: 9, pattern: "vex", label: "Vex (Mansión)", origin: "Mansión Floresta", color: "§9" },
@@ -4989,7 +4989,7 @@ function buildRoyal18ArmorTrimsGalleryHall(player) {
     { idx: 12, pattern: "dune", label: "Duna (Dune)", origin: "Pirâmide Deserto", color: "§6" },
     { idx: 13, pattern: "coast", label: "Costa (Coast)", origin: "Naufrágio", color: "§3" },
     { idx: 14, pattern: "sentry", label: "Centinela (Sentry)", origin: "Posto Pillager", color: "§c" },
-    { idx: 15, pattern: "wayfinder", label: "Descubridor", origin: "Ruínas da Trilha", color: "§y" },
+    { idx: 15, pattern: "wayfinder", label: "Descubridor", origin: "Ruínas da Trilha", color: "§e" },
     { idx: 16, pattern: "shaper", label: "Moldeador (Shaper)", origin: "Ruínas da Trilha", color: "§d" },
     { idx: 17, pattern: "raiser", label: "Elevador (Raiser)", origin: "Ruínas da Trilha", color: "§a" },
     { idx: 18, pattern: "host", label: "Anfitrión (Host)", origin: "Ruínas da Trilha", color: "§b" }
@@ -5075,7 +5075,7 @@ function buildRoyal18ArmorTrimsGalleryHall(player) {
             `§l${leftTrim.color}[MOLDE #${String(leftTrim.idx).padStart(2, "0")}]`,
             `${leftTrim.color}§l${leftTrim.label}`,
             "§a10 Colores Minerais",
-            `§y${leftTrim.origin}`
+            `§e${leftTrim.origin}`
           ],
           arch.wallSignBlock
         );
@@ -5093,7 +5093,7 @@ function buildRoyal18ArmorTrimsGalleryHall(player) {
             `§l${rightTrim.color}[MOLDE #${String(rightTrim.idx).padStart(2, "0")}]`,
             `${rightTrim.color}§l${rightTrim.label}`,
             "§a10 Colores Minerais",
-            `§y${rightTrim.origin}`
+            `§e${rightTrim.origin}`
           ],
           arch.wallSignBlock
         );
@@ -5126,7 +5126,7 @@ function openMegaArmoryAndToolsHallMenu(player) {
   const form = new ActionFormData()
     .title("§l§6Arsenal de 244 Columnas Puras")
     .body(
-      `§7Estilo arquitectónico: §y${arch.name} §8| §7Dirección de la mirada: §b${basis.dirLabelPt}\n\n` +
+      `§7Estilo arquitectónico: §e${arch.name} §8| §7Dirección de la mirada: §b${basis.dirLabelPt}\n\n` +
       "§aCada Columna possui 1 único molde y 1 único Encantamiento máximo, con 54 espacios Idénticos y sin mistura:\n" +
       "§f• §d92 Columnas de Netherita: §772 con Los 18 Plantillas y 20 Sin plantilla.\n" +
       "§f• §b60 Columnas extras: §7Diamante, Oro, Hierro, Cota de malla, COro, Tartaruga, Élitros y Escudos.\n" +
@@ -5235,7 +5235,7 @@ function openSingleArmory10ChestColumnPickerModal(player) {
     placeExternalWallSignOnPillar(dim, basis.rel(3, 10, 0), basis.inwardDir, chosen.signLines, arch.wallSignBlock);
 
     try { player.playSound("random.levelup", { pitch: 1.15, volume: 1.0 }); } catch (y) {}
-    player.sendMessage(`§8[§6Columna Pura de 10 Cofres MAX§8] §a1 Columna Vertical de 10 Cofres Dobles Generada frente a ti contendo SOMENTE §y${chosen.ptLabel} §a(54/54 espacios 100% Idénticos, sin mistura)!`);
+    player.sendMessage(`§8[§6Columna Pura de 10 Cofres MAX§8] §a1 Columna Vertical de 10 Cofres Dobles Generada frente a ti contendo SOMENTE §e${chosen.ptLabel} §a(54/54 espacios 100% Idénticos, sin mistura)!`);
   });
 }
 
@@ -5253,7 +5253,7 @@ function buildMegaArmoryAndToolsHall10ChestsPerColumn(player, filterMode = "all"
   const startF = 4;
 
   player.sendMessage(
-    `§8[§6🛡️⚔️ Mega Sala: 1 Columna Exclusiva por Molde & Encantamiento§8] §eConstruindo §a${filteredSpecs.length} Columnas Puras × 10 Cofres Dobles (${filteredSpecs.length * 10} Cofres Dobles sin mistura) §ena Dirección §b${basis.dirLabelPt}§y...`
+    `§8[§6🛡️⚔️ Mega Sala: 1 Columna Exclusiva por Molde & Encantamiento§8] §eConstruindo §a${filteredSpecs.length} Columnas Puras × 10 Cofres Dobles (${filteredSpecs.length * 10} Cofres Dobles sin mistura) §ena Dirección §b${basis.dirLabelPt}§e...`
   );
 
   // Lobby de Entrada (f = 1..3) con 12 Bloques de altura para acompanhar as Columnas de 10 Cofres Dobles (y = 0..9)
@@ -5303,7 +5303,7 @@ function buildMegaArmoryAndToolsHall10ChestsPerColumn(player, filterMode = "all"
         player.sendMessage(
           `§8[§a🛡️⚔️ Mega Sala de Columnas Puras Completada!§8]\n` +
           `§a• Zero Mistura nos Cofres (54/54 Idénticos): §fCada Columna de 10 Cofres Dobles possui SOMENTE 1 Molde y 1 Encantamiento máximo específico!\n` +
-          `§y• Total generado: §f${filteredSpecs.length} Columnas Exclusivas (${filteredSpecs.length * 10} Cofres Dobles 100% separados por Molde y Encantamiento)!`
+          `§e• Total generado: §f${filteredSpecs.length} Columnas Exclusivas (${filteredSpecs.length * 10} Cofres Dobles 100% separados por Molde y Encantamiento)!`
         );
         return;
       }
@@ -5445,7 +5445,7 @@ function openSingleArmoryChestPickerModal(player) {
     }
 
     try { player.playSound("random.levelup", { pitch: 1.15, volume: 1.0 }); } catch (y) {}
-    player.sendMessage(`§8[§6Mega Arsenal MAX§8] §a3 Columnas × 3 Cofres Dobles (9 Cofres Dobles) Generadas frente a ti contendo SOMENTE §y${chosen.ptLabel} §a(54/54 espacios 100% Idénticos)!`);
+    player.sendMessage(`§8[§6Mega Arsenal MAX§8] §a3 Columnas × 3 Cofres Dobles (9 Cofres Dobles) Generadas frente a ti contendo SOMENTE §e${chosen.ptLabel} §a(54/54 espacios 100% Idénticos)!`);
   });
 }
 
@@ -5463,7 +5463,7 @@ function buildMegaArmoryAndToolsHall40Chests(player, filterMode = "all") {
   const startF = 4;
 
   player.sendMessage(
-    `§8[§6🛡️⚔️ Mega Sala de Armaduras & Herramientas MAX§8] §eConstruindo §a${filteredSpecs.length} Columnas Exclusivas × 3 Columnas de 3 Cofres (${filteredSpecs.length * 9} Cofres Dobles 100% puros) §ena Dirección §b${basis.dirLabelPt}§y...`
+    `§8[§6🛡️⚔️ Mega Sala de Armaduras & Herramientas MAX§8] §eConstruindo §a${filteredSpecs.length} Columnas Exclusivas × 3 Columnas de 3 Cofres (${filteredSpecs.length * 9} Cofres Dobles 100% puros) §ena Dirección §b${basis.dirLabelPt}§e...`
   );
 
   // 1. Constrói o Lobby de Entrada con Mesas de herrería, Yunques, Mesa de Encantamientos y Bloque Multiplicador (f = 1..3)
@@ -5497,7 +5497,7 @@ function buildMegaArmoryAndToolsHall40Chests(player, filterMode = "all") {
         player.sendMessage(
           `§8[§a🛡️⚔️ Mega Sala de Armaduras & Herramientas Completada!§8]\n` +
           `§a• 1 Único Objeto por Baú (54/54 espacios): §fCada baú contém SOMENTE aquele Objeto (ex: só Elmo de Netherita, só PeiTroncol de Netherita, só Pico de Diamante, etc.)!\n` +
-          `§y• 3 Columnas do mismo Objeto: §fCada Objeto possui 3 Columnas seguidas de 3 Cofres Dobles empilhados (9 Cofres dobles idénticos por Objeto), passando para el siguiente Objeto nas próximas 3 Columnas!\n` +
+          `§e• 3 Columnas do mismo Objeto: §fCada Objeto possui 3 Columnas seguidas de 3 Cofres Dobles empilhados (9 Cofres dobles idénticos por Objeto), passando para el siguiente Objeto nas próximas 3 Columnas!\n` +
           `§d• 18 Plantillas Ya aplicadoS: §fTodas las 54 unidades de cada baú de Armadura já vêm con Los 18 Plantillas de herrería aplicados y encantadas no máximo!`
         );
         return;
@@ -5686,7 +5686,7 @@ function build10ChestsPerColumnSectorHall(player, itemIdsList, hallLabel) {
   buildOrganizedHallEntranceUtilities(dim, basis, arch, "10 Cofres / Columna");
 
   player.sendMessage(
-    `§8[§a🏛️ Sala: 1 Columna de 10 Cofres por Objeto Específico§8] §eConstruindo §a${validItems.length} Columnas × 10 Cofres Dobles (${validItems.length * 10} Cofres Dobles — ${hallLabel}) §ena Dirección §b${basis.dirLabelPt}§y...`
+    `§8[§a🏛️ Sala: 1 Columna de 10 Cofres por Objeto Específico§8] §eConstruindo §a${validItems.length} Columnas × 10 Cofres Dobles (${validItems.length * 10} Cofres Dobles — ${hallLabel}) §ena Dirección §b${basis.dirLabelPt}§e...`
   );
 
   let currentBay = 0;
@@ -5707,7 +5707,7 @@ function build10ChestsPerColumnSectorHall(player, itemIdsList, hallLabel) {
         try { player.teleport(basis.relTp(2, 0, 0)); } catch (y) {}
         try { player.playSound("random.levelup", { pitch: 1.1, volume: 1.0 }); } catch (y) {}
         player.sendMessage(
-          `§8[§a🏛️ Sala de 10 Cofres/Columna Completada!§8] §aPronto! §y${validItems.length} Columnas Verticais de 10 Cofres Dobles (${builtChests} Cofres Dobles) §aGeneradas na Dirección §b${basis.dirLabelPt} §aonde CADA Columna DE 10 Cofres tem 1 Objeto Específico (54/54 espacios Iguales)!`
+          `§8[§a🏛️ Sala de 10 Cofres/Columna Completada!§8] §aPronto! §e${validItems.length} Columnas Verticais de 10 Cofres Dobles (${builtChests} Cofres Dobles) §aGeneradas na Dirección §b${basis.dirLabelPt} §aonde CADA Columna DE 10 Cofres tem 1 Objeto Específico (54/54 espacios Iguales)!`
         );
         return;
       }
@@ -5843,7 +5843,7 @@ function buildOrganizedHallEntranceUtilities(dim, basis, arch, titleLine) {
       dim,
       basis.rel(3, 2, -2),
       basis.leftInwardDir,
-      ["§l§b[Sala ORGANIZADA]", `§y${String(titleLine || "").slice(0, 15)}`, "§a54 Paquetes / Baú", `§6mirada: ${basis.dirLabelPt.slice(0, 8)}`],
+      ["§l§b[Sala ORGANIZADA]", `§e${String(titleLine || "").slice(0, 15)}`, "§a54 Paquetes / Baú", `§6mirada: ${basis.dirLabelPt.slice(0, 8)}`],
       arch.wallSignBlock
     );
     placeExternalWallSignOnPillar(
@@ -5894,7 +5894,7 @@ function buildAllSectorsMegaWarehouse(player) {
   } catch (y) {}
 
   player.sendMessage(
-    `§8[§aMega Armazém completo§8] §eConstruindo §a${totalChests} Cofres Dobles (3 Columnas × 3 Cofres por Objeto) §ena Dirección §b${basis.dirLabelPt} §eem §b${wings.length} Salas Conectadas §eno estilo §y${arch.name}§y...`
+    `§8[§aMega Armazém completo§8] §eConstruindo §a${totalChests} Cofres Dobles (3 Columnas × 3 Cofres por Objeto) §ena Dirección §b${basis.dirLabelPt} §eem §b${wings.length} Salas Conectadas §eno estilo §e${arch.name}§e...`
   );
 
   buildOrganizedHallEntranceUtilities(dim, basis, arch, "3 Columnas / Objeto");
@@ -5906,7 +5906,7 @@ function buildAllSectorsMegaWarehouse(player) {
         try { player.teleport(basis.relTp(2, 0, 0)); } catch (y) {}
         try { player.playSound("random.totem", { pitch: 1.0, volume: 1.0 }); } catch (y) {}
         player.sendMessage(
-          `§8[§aMega Armazém Completado!§8] §aForam Construidos §y${builtChestsCount} Cofres Dobles Conectados (3 Columnas de 3 Cofres por Objeto) §ana Dirección §b${basis.dirLabelPt} §aem §b${wings.length} Salas Organizadas (${arch.name})§a!`
+          `§8[§aMega Armazém Completado!§8] §aForam Construidos §e${builtChestsCount} Cofres Dobles Conectados (3 Columnas de 3 Cofres por Objeto) §ana Dirección §b${basis.dirLabelPt} §aem §b${wings.length} Salas Organizadas (${arch.name})§a!`
         );
         return;
       }
@@ -5991,7 +5991,7 @@ function buildAllSectorsMegaWarehouse(player) {
             dim,
             basis.rel(fOrigin + 2, 2, aisleR - 1),
             basis.leftInwardDir,
-            ["§l§6[SETOR ORGANIZADO]", `§y${wing.title.slice(0, 15)}`, "§a3 Columnas / Objeto", "§b54/54 Só 1 Objeto"],
+            ["§l§6[SETOR ORGANIZADO]", `§e${wing.title.slice(0, 15)}`, "§a3 Columnas / Objeto", "§b54/54 Só 1 Objeto"],
             arch.wallSignBlock
           );
         }
@@ -6051,7 +6051,7 @@ function buildAllSectorsMegaWarehouse(player) {
 
       const pct = Math.min(100, Math.round((builtChestsCount / Math.max(1, totalChests)) * 100));
       player.onScreenDisplay.setActionBar(
-        `§aArmazém (${basis.dirLabelPt}): §y${pct}% §7(${builtChestsCount}/${totalChests} Cofres | Sala ${Math.min(wings.length, currentWingIdx + 1)}/${wings.length})`
+        `§aArmazém (${basis.dirLabelPt}): §e${pct}% §7(${builtChestsCount}/${totalChests} Cofres | Sala ${Math.min(wings.length, currentWingIdx + 1)}/${wings.length})`
       );
     } catch (err) {
       currentBayInWing++;
@@ -6107,7 +6107,7 @@ function buildSameItemDoubleChestHall(player, itemIdsList, hallLabel) {
   buildOrganizedHallEntranceUtilities(dim, basis, arch, hallLabel);
 
   player.sendMessage(
-    `§8[§dSala de Cofres Organizada§8] §eConstruindo §a${validItems.length} Objetos × 3 Columnas de 3 Cofres Iguales (${validItems.length * 9} Cofres Dobles — ${hallLabel}) §ena Dirección §b${basis.dirLabelPt} §eno estilo §b${arch.name}§y...`
+    `§8[§dSala de Cofres Organizada§8] §eConstruindo §a${validItems.length} Objetos × 3 Columnas de 3 Cofres Iguales (${validItems.length * 9} Cofres Dobles — ${hallLabel}) §ena Dirección §b${basis.dirLabelPt} §eno estilo §b${arch.name}§e...`
   );
 
   const jobId = system.runInterval(() => {
@@ -6117,7 +6117,7 @@ function buildSameItemDoubleChestHall(player, itemIdsList, hallLabel) {
         try { player.teleport(basis.relTp(2, 0, 0)); } catch (y) {}
         try { player.playSound("random.levelup", { pitch: 1.0, volume: 1.0 }); } catch (y) {}
         player.sendMessage(
-          `§8[§aSala Organizada Completada§8] §aPronto! §y${validItems.length} Objetos × 3 Columnas de 3 Cofres dobles idénticos (${builtCount} Cofres Dobles conectados) §aforam gerados na Dirección §b${basis.dirLabelPt} §adentro da Sala Organizada (${arch.name}) con 1 Único Objeto por Baú (54/54)!`
+          `§8[§aSala Organizada Completada§8] §aPronto! §e${validItems.length} Objetos × 3 Columnas de 3 Cofres dobles idénticos (${builtCount} Cofres Dobles conectados) §aforam gerados na Dirección §b${basis.dirLabelPt} §adentro da Sala Organizada (${arch.name}) con 1 Único Objeto por Baú (54/54)!`
         );
         return;
       }
@@ -6269,7 +6269,7 @@ function buildAllMinecraftItemsInDoubleChests(player) {
   buildOrganizedHallEntranceUtilities(dim, basis, arch, "Catálogo Compacto");
 
   player.sendMessage(
-    `§8[§bSala Compacta Organizada§8] §eCatalogados y ordenados §a${allTypes.length} Bloques, Variantes y Objetos Survival §ena Dirección §b${basis.dirLabelPt} §eno estilo §b${arch.name}§y!`
+    `§8[§bSala Compacta Organizada§8] §eCatalogados y ordenados §a${allTypes.length} Bloques, Variantes y Objetos Survival §ena Dirección §b${basis.dirLabelPt} §eno estilo §b${arch.name}§e!`
   );
 
   const jobId = system.runInterval(() => {
@@ -6386,7 +6386,7 @@ function buildAllMinecraftItemsInDoubleChests(player) {
         const chestNum = chestsBuilt;
         const signLines = [
           `§l§b[BAÚ #${chestNum}]`,
-          `§y${firstNamePt.slice(0, 15)}`,
+          `§e${firstNamePt.slice(0, 15)}`,
           "§f+53 Variantes",
           "§a54 Paquetes (64x)"
         ];
@@ -6511,7 +6511,7 @@ function spawnDoubleChestOfHandItem(player) {
   if (ok) {
     try { player.playSound("random.chestopen", { pitch: 1.1, volume: 0.9 }); } catch (y) {}
     player.sendMessage(
-      `§8[§aMega Cofre doble§8] §aCriado 1 Cofre doble conectado na Dirección §b${basis.dirLabelPt} §acom Placa Identificadora y todos los 54 espacios lotados de §y${handItem.typeId.replace("minecraft:", "")}§a!`
+      `§8[§aMega Cofre doble§8] §aCriado 1 Cofre doble conectado na Dirección §b${basis.dirLabelPt} §acom Placa Identificadora y todos los 54 espacios lotados de §e${handItem.typeId.replace("minecraft:", "")}§a!`
     );
   }
 }
@@ -6658,7 +6658,7 @@ function openMobTrapUltimateMenu(player) {
 function buildMobTrapUltimate(player) {
   const dim = player.dimension;
   const basis = getLookBasis(player);
-  player.sendMessage(`§8[§bMobTrap Ultimate§8] §eIniciando Construcción da MOBTRAP ULTIMATE (18 Andares de Gelo + Trampillas + Piscina Simétrica + Techo Oscuro) na Dirección §b${basis.dirLabelPt}§y...`);
+  player.sendMessage(`§8[§bMobTrap Ultimate§8] §eIniciando Construcción da MOBTRAP ULTIMATE (18 Andares de Gelo + Trampillas + Piscina Simétrica + Techo Oscuro) na Dirección §b${basis.dirLabelPt}§e...`);
 
   // Etapa 1: Base de Coleta, 20 Cofres (10 Dobles), 14 Tolvas, MatadOro automático (4 Pistones/Obs/Dispensers/Botões/Alavanca), Tubo de Cristal Blanco y Piscina Simétrica 22x22
   try {
@@ -7074,7 +7074,7 @@ function openIndustrialFurnaceMenu(player) {
   const form = new ActionFormData()
     .title("§l§6Salas de Fornalhas Industriais")
     .body(
-      `§7Dirección de la mirada: §b${basis.dirLabelPt} §8| §7Estilo: §y${arch.shortTitle}\n` +
+      `§7Dirección de la mirada: §b${basis.dirLabelPt} §8| §7Estilo: §e${arch.shortTitle}\n` +
       "§7Escolha qué complexo de fornalhas industriais deseja Construir frente a ti:"
     )
     .button("§l§61. Mega Horno Industrial 64x y 24 Columnas\n§r§832 alto-fornos, 16 defumadores, 16 fornalhas, Tolvas y 24 Columnas de Cofres", "textures/items/blast_furnace")
@@ -7101,7 +7101,7 @@ function openSpecialChestHallsAndSmeltersMenu(player) {
   const form = new ActionFormData()
     .title("§l§cSalas especiales, Horno 64x y Nether Hub")
     .body(
-      `§7Estilo arquitectónico: §y${arch.name}\n` +
+      `§7Estilo arquitectónico: §e${arch.name}\n` +
       `§7Dirección de la mirada: §b${basis.dirLabelPt}\n` +
       "§7Escolha qué Sala temática ou estrutura especial deseja Construir:"
     )
@@ -7190,7 +7190,7 @@ function buildMegaIndustrialSmelter64Hall(player) {
   ];
 
   player.sendMessage(
-    `§8[§6Fornalha Industrial 64x§8] §eConstruindo §6§lMEGA Sala DE FORNALHAS INDUSTRIAL 64x + 24 ColumnaS DE Cofres §r§ena Dirección §b${basis.dirLabelPt} §y(estilo: §f${arch.shortTitle}§y)...`
+    `§8[§6Fornalha Industrial 64x§8] §eConstruindo §6§lMEGA Sala DE FORNALHAS INDUSTRIAL 64x + 24 ColumnaS DE Cofres §r§ena Dirección §b${basis.dirLabelPt} §e(estilo: §f${arch.shortTitle}§e)...`
   );
 
   // Etapa 1: Hall de Entrada + Mesa Metalúrgica + Ala das 64 Fornalhas Industriais (f = 2..36, r = -6..6)
@@ -7366,7 +7366,7 @@ function buildMegaIndustrialSmelter64Hall(player) {
             basis.leftInwardDir,
             [
               `§l§6[Columna #${String(pairIdx * 2 + 1).padStart(2, "0")}]`,
-              `§y§l${leftSpec.label.slice(0, 15)}`,
+              `§e§l${leftSpec.label.slice(0, 15)}`,
               "§a4 Cofres Dobles",
               "§f54/54 Só Este Objeto"
             ],
@@ -7393,7 +7393,7 @@ function buildMegaIndustrialSmelter64Hall(player) {
             basis.rightInwardDir,
             [
               `§l§6[Columna #${String(pairIdx * 2 + 2).padStart(2, "0")}]`,
-              `§y§l${rightSpec.label.slice(0, 15)}`,
+              `§e§l${rightSpec.label.slice(0, 15)}`,
               "§a4 Cofres Dobles",
               "§f54/54 Só Este Objeto"
             ],
@@ -7460,7 +7460,7 @@ function buildCircularVaultDomeChestHall(player) {
   ];
 
   player.sendMessage(
-    `§8[§bCofre Circular 360°§8] §eConstruindo §b§lSala Cofre CIRCULAR 360° (Cúpula + Pirâmide de Beacon + 24 Columnas de TesOros = 96 Cofres Dobles) §r§ena Dirección §b${basis.dirLabelPt}§y...`
+    `§8[§bCofre Circular 360°§8] §eConstruindo §b§lSala Cofre CIRCULAR 360° (Cúpula + Pirâmide de Beacon + 24 Columnas de TesOros = 96 Cofres Dobles) §r§ena Dirección §b${basis.dirLabelPt}§e...`
   );
 
   try {
@@ -7532,7 +7532,7 @@ function buildCircularVaultDomeChestHall(player) {
       for (let lvl = 0; lvl < 4; lvl++) {
         fillDoubleChestWithSingleItem(dim, basis.rel(f, lvl, -9), basis.rel(f + 1, lvl, -9), spec.id, basis.leftInwardDir, spec.label, arch.wallSignBlock);
       }
-      placeExternalWallSignOnPillar(dim, basis.rel(f, 0, -8), basis.leftInwardDir, [`§l§b[Cofre #${String(itemIdx).padStart(2, "0")}]`, `§y§l${spec.label.slice(0, 15)}`, "§a4 Cofres Dobles", "§f54/54 Só Este Objeto"], arch.wallSignBlock);
+      placeExternalWallSignOnPillar(dim, basis.rel(f, 0, -8), basis.leftInwardDir, [`§l§b[Cofre #${String(itemIdx).padStart(2, "0")}]`, `§e§l${spec.label.slice(0, 15)}`, "§a4 Cofres Dobles", "§f54/54 Só Este Objeto"], arch.wallSignBlock);
     }
 
     // Quadrante 2: 6 Columnas na Ala derecha (r = +9, f = 8, 11, 14, 17, 20, 23)
@@ -7542,7 +7542,7 @@ function buildCircularVaultDomeChestHall(player) {
       for (let lvl = 0; lvl < 4; lvl++) {
         fillDoubleChestWithSingleItem(dim, basis.rel(f, lvl, 9), basis.rel(f + 1, lvl, 9), spec.id, basis.rightInwardDir, spec.label, arch.wallSignBlock);
       }
-      placeExternalWallSignOnPillar(dim, basis.rel(f, 0, 8), basis.rightInwardDir, [`§l§b[Cofre #${String(itemIdx).padStart(2, "0")}]`, `§y§l${spec.label.slice(0, 15)}`, "§a4 Cofres Dobles", "§f54/54 Só Este Objeto"], arch.wallSignBlock);
+      placeExternalWallSignOnPillar(dim, basis.rel(f, 0, 8), basis.rightInwardDir, [`§l§b[Cofre #${String(itemIdx).padStart(2, "0")}]`, `§e§l${spec.label.slice(0, 15)}`, "§a4 Cofres Dobles", "§f54/54 Só Este Objeto"], arch.wallSignBlock);
     }
 
     // Quadrante 3: 6 Columnas na Ala do Fundo (f = 25, r = -7, -4, -1, 2, 5, 7)
@@ -7553,7 +7553,7 @@ function buildCircularVaultDomeChestHall(player) {
       for (let lvl = 0; lvl < 4; lvl++) {
         fillDoubleChestWithSingleItem(dim, basis.rel(25, lvl, r), basis.rel(25, lvl, r + 1), spec.id, basis.backDir, spec.label, arch.wallSignBlock);
       }
-      placeExternalWallSignOnPillar(dim, basis.rel(24, 0, r), basis.backDir, [`§l§b[Cofre #${String(itemIdx).padStart(2, "0")}]`, `§y§l${spec.label.slice(0, 15)}`, "§a4 Cofres Dobles", "§f54/54 Só Este Objeto"], arch.wallSignBlock);
+      placeExternalWallSignOnPillar(dim, basis.rel(24, 0, r), basis.backDir, [`§l§b[Cofre #${String(itemIdx).padStart(2, "0")}]`, `§e§l${spec.label.slice(0, 15)}`, "§a4 Cofres Dobles", "§f54/54 Só Este Objeto"], arch.wallSignBlock);
     }
 
     // Quadrante 4: 6 Columnas nos Arcos Internos (f = 7, r = -7, -5, -3 y r = 2, 4, 6)
@@ -7564,7 +7564,7 @@ function buildCircularVaultDomeChestHall(player) {
       for (let lvl = 0; lvl < 4; lvl++) {
         fillDoubleChestWithSingleItem(dim, basis.rel(6, lvl, r), basis.rel(6, lvl, r + 1), spec.id, basis.forwardDir, spec.label, arch.wallSignBlock);
       }
-      placeExternalWallSignOnPillar(dim, basis.rel(7, 0, r), basis.forwardDir, [`§l§b[Cofre #${String(itemIdx).padStart(2, "0")}]`, `§y§l${spec.label.slice(0, 15)}`, "§a4 Cofres Dobles", "§f54/54 Só Este Objeto"], arch.wallSignBlock);
+      placeExternalWallSignOnPillar(dim, basis.rel(7, 0, r), basis.forwardDir, [`§l§b[Cofre #${String(itemIdx).padStart(2, "0")}]`, `§e§l${spec.label.slice(0, 15)}`, "§a4 Cofres Dobles", "§f54/54 Só Este Objeto"], arch.wallSignBlock);
     }
 
     try { player.playSound("random.levelup", { pitch: 1.0, volume: 1.0 }); } catch (y) {}
@@ -7790,7 +7790,7 @@ function openNetherHubBuilderMenu(player) {
   const form = new ActionFormData()
     .title("§l§cConstrutor de Nether Hub")
     .body(
-      `§7Dirección de la mirada: §b${basis.dirLabelPt} §8| §7Estilo: §y${arch.shortTitle}\n` +
+      `§7Dirección de la mirada: §b${basis.dirLabelPt} §8| §7Estilo: §e${arch.shortTitle}\n` +
       "§7Escolha qué estrutura de Nether Hub deseja Generar ahora:"
     )
     .button("§l§c1. Mega Nether Hub completo (4 Direções)\n§r§8SaLanao central anti-Ghast, 5 portais, 4 rodovias de Hielo Azul y 64 Cofres", "textures/items/ender_pearl")
@@ -7865,7 +7865,7 @@ function buildMegaNetherHub4Way(player) {
   ];
 
   player.sendMessage(
-    `§8[§cMega Nether Hub§8] §eConstruindo §c§lMEGA NETHER HUB 4 DIREÇÕES (SaLanao Octogonal Anti-Ghast + 5 Portais do Nether + 4 Rodovias de Hielo Azul p/ Bote + 16 Columnas de Cofres = 64 Cofres Dobles) §r§ena Dirección §b${basis.dirLabelPt}§y...`
+    `§8[§cMega Nether Hub§8] §eConstruindo §c§lMEGA NETHER HUB 4 DIREÇÕES (SaLanao Octogonal Anti-Ghast + 5 Portais do Nether + 4 Rodovias de Hielo Azul p/ Bote + 16 Columnas de Cofres = 64 Cofres Dobles) §r§ena Dirección §b${basis.dirLabelPt}§e...`
   );
 
   try {
@@ -8094,7 +8094,7 @@ function buildNetherBlueIceHighwayExtension(player) {
   const basis = getLookBasis(player);
 
   player.sendMessage(
-    `§8[§bRodovia Hielo Azul§8] §eConstruindo §b§l60 Bloques de Rodovia Blindada de Hielo Azul + Rieles Elétricos + Portal no Fim §r§ena Dirección §b${basis.dirLabelPt}§y...`
+    `§8[§bRodovia Hielo Azul§8] §eConstruindo §b§l60 Bloques de Rodovia Blindada de Hielo Azul + Rieles Elétricos + Portal no Fim §r§ena Dirección §b${basis.dirLabelPt}§e...`
   );
 
   try {
@@ -8195,7 +8195,7 @@ function openMobSpawnerCategory(player, isJefes) {
     .body("§7Selecione a criatura para invocar a 3 Bloques frente a ti:");
 
   for (const m of list) {
-    form.button(`§y${m.name}\n§r§8${m.id}`);
+    form.button(`§e${m.name}\n§r§8${m.id}`);
   }
   form.button("§8« Volver");
 
@@ -8390,7 +8390,7 @@ function openCustom10ColumnSTroncogeBuilderMenu(player) {
   const form = new ActionFormData()
     .title("§l§bSala de 10 Columnas Personalizadas")
     .body(
-      `§7Estilo arquitectónico: §y${arch.name} §8| §7Dirección de la mirada: §b${basis.dirLabelPt}\n\n` +
+      `§7Estilo arquitectónico: §e${arch.name} §8| §7Dirección de la mirada: §b${basis.dirLabelPt}\n\n` +
       summaryLines
     )
     .button(`§l§aConstruir Sala de 10 Columnas ahora\n§r§810 Columnas con ${chestsPerCol} Cofres Dobles cada (${10 * chestsPerCol} Cofres lotados)`, "textures/items/chest_minecart")
@@ -8438,7 +8438,7 @@ function applyQuickPresetToPlayer10Cols(player, itemIds, presetLabel) {
   try {
     player.setDynamicProperty("survivalmenu:custom_10_cols_v1", JSON.stringify(updated));
   } catch (y) {}
-  player.sendMessage(`§8[§b10 Columnas§8] §aPreset §y${presetLabel} §aaplicado nas 10 Columnas! Construindo Sala...`);
+  player.sendMessage(`§8[§b10 Columnas§8] §aPreset §e${presetLabel} §aaplicado nas 10 Columnas! Construindo Sala...`);
   buildUserCustom10ColumnSTroncogeHall(player, updated);
 }
 
@@ -8695,7 +8695,7 @@ const ARCHITECTURAL_THEMES = {
     accent: "minecraft:glowstone",
     sign: "minecraft:spruce_wall_sign",
     wallSignBlock: "minecraft:spruce_wall_sign",
-    color: "§y§l"
+    color: "§e§l"
   },
   bunker_subterraneo: {
     id: "bunker_subterraneo",
@@ -9075,7 +9075,7 @@ const ARCHITECTURAL_THEMES = {
     accent: "minecraft:chiseled_quartz_block",
     sign: "minecraft:birch_wall_sign",
     wallSignBlock: "minecraft:birch_wall_sign",
-    color: "§y§l"
+    color: "§e§l"
   },
   mina_industrial_Hierro: {
     id: "mina_industrial_Hierro",
@@ -9265,7 +9265,7 @@ function openArchitecturalThemeSelector(player, returnFn) {
 
   for (const k of keys) {
     const t = ARCHITECTURAL_THEMES[k];
-    form.button((t.id === current.id ? "§l§a[Ativo] " : "§l§y") + t.name + "\n§r§8Piso: " + t.floor.replace("minecraft:", "") + " | Placa: " + t.sign.replace("minecraft:", ""));
+    form.button((t.id === current.id ? "§l§a[Ativo] " : "§l§e") + t.name + "\n§r§8Piso: " + t.floor.replace("minecraft:", "") + " | Placa: " + t.sign.replace("minecraft:", ""));
   }
   form.button("§8« Volver");
 
@@ -9274,7 +9274,7 @@ function openArchitecturalThemeSelector(player, returnFn) {
       const selectedKey = keys[res.selection];
       player.setDynamicProperty("survivalmenu:arch_theme", selectedKey);
       const chosen = ARCHITECTURAL_THEMES[selectedKey];
-      player.sendMessage("§8[§aEstilos§8] §aModelo arquitetônico alterado para: §y" + chosen.name + "§a!");
+      player.sendMessage("§8[§aEstilos§8] §aModelo arquitetônico alterado para: §e" + chosen.name + "§a!");
     }
     if (returnFn) {
       returnFn(player);
@@ -9312,7 +9312,7 @@ function placeExternalWallSignOnPillar(dim, signPos, cardinalFacing, line1OrArra
       }
     } else {
       lines = [
-        String(line1OrArray || "§l§y[Cofre doble]"),
+        String(line1OrArray || "§l§e[Cofre doble]"),
         String(line2OrSignBlock || ""),
         String(line3 || "§a54 Paquetes 64x")
       ];
@@ -9420,7 +9420,7 @@ const EXTRA_LEGENDARY_RUNTIME_SPECS = [
   {
     id: "survivalmenu:cajado_trovao",
     fallbackVanillaId: "minecraft:trident",
-    nameTag: "§y§l⚡ Cajado do Trovão de Zeus",
+    nameTag: "§e§l⚡ Cajado do Trovão de Zeus",
     lore: [
       "§eHaz clic ou Usar: §fInvoca Rayos reales nos monstros en 24 Bloques + No mirada!",
       "§bProtección Divina: §fConcede Resistência ao Fuego + Resistência V ao Usar",
@@ -9629,11 +9629,11 @@ function useCajadoTrovaoZeus(player, isSneaking) {
       if (isStorm) {
         dim.runCommand("weather clear");
         player.setDynamicProperty("survivalmenu:storm_mode", false);
-        player.sendMessage("§8[§y⚡ Cajado de Zeus§8] §aCielo despejado restaurado!");
+        player.sendMessage("§8[§e⚡ Cajado de Zeus§8] §aCielo despejado restaurado!");
       } else {
         dim.runCommand("weather thunder");
         player.setDynamicProperty("survivalmenu:storm_mode", true);
-        player.sendMessage("§8[§y⚡ Cajado de Zeus§8] §bTempestade de Trovões invocada!");
+        player.sendMessage("§8[§e⚡ Cajado de Zeus§8] §bTempestade de Trovões invocada!");
       }
     } catch (y) {}
     return;
@@ -9670,8 +9670,8 @@ function useCajadoTrovaoZeus(player, isSneaking) {
   }
 
   try { player.playSound("ambient.weather.thunder", { pitch: 1.0, volume: 1.0 }); } catch (y) {}
-  player.onScreenDisplay.setActionBar("§y§l⚡ Trovão de Zeus: §b" + struckCount + " Raios Invocados!");
-  player.sendMessage("§8[§y⚡ Cajado do Trovão§8] §aBarragem de §y" + struckCount + " Rayos reales §adsparada con Protección Divina activa!");
+  player.onScreenDisplay.setActionBar("§e§l⚡ Trovão de Zeus: §b" + struckCount + " Raios Invocados!");
+  player.sendMessage("§8[§e⚡ Cajado do Trovão§8] §aBarragem de §e" + struckCount + " Rayos reales §adsparada con Protección Divina activa!");
 }
 
 // 2. 🔥 Pico Horno Solar 3x3 (Auto-Smelt + Fortuna X + Auto-Tocha)
@@ -9754,7 +9754,7 @@ function usePicoAutoSmelt3x3(player, centerLocation) {
   } catch (y) {}
 
   player.onScreenDisplay.setActionBar(
-    "§6§l🔥 Pico Auto-Smelt 3x3: §y" + brokenBlocks + " Bloques fundidos c/ Fortuna X + Auto-Tocha!"
+    "§6§l🔥 Pico Auto-Smelt 3x3: §e" + brokenBlocks + " Bloques fundidos c/ Fortuna X + Auto-Tocha!"
   );
 }
 
@@ -9813,7 +9813,7 @@ function useHachaLeviataFlorestal(player, originPos) {
     "§2§l🪓 Hacha Leviatã: §a" + logsCut + " Troncos Coletadas (Dobro) + " + replanted + " retoños replantados!"
   );
   player.sendMessage(
-    "§8[§2🪓 Hacha Leviatã 30x30§8] §aFloresta colhida! §y" + logsCut + " Troncos §aEntregados al doble + §e16x Manzanas Douradas §a+ §b" + replanted + " retoños replantados automáticamente!"
+    "§8[§2🪓 Hacha Leviatã 30x30§8] §aFloresta colhida! §e" + logsCut + " Troncos §aEntregados al doble + §e16x Manzanas Douradas §a+ §b" + replanted + " retoños replantados automáticamente!"
   );
 }
 
@@ -9857,7 +9857,7 @@ function useExcaliburVampiricaBlade(player) {
     "§4§l🗡️ Excalibur Vampírica: §c" + slain + " abatidos §8| §dVida 100% + 10 Corazones Dourados + Saqueo X!"
   );
   player.sendMessage(
-    "§8[§4🗡️ LâMina Vampírica Excalibur§8] §cGolpe Vampírico executado! §y" + slain + " enemigos eliminados§a, Vida restaurada en 100% + Absorción V + Diamantes y Esmeraldas de Saqueo X!"
+    "§8[§4🗡️ LâMina Vampírica Excalibur§8] §cGolpe Vampírico executado! §e" + slain + " enemigos eliminados§a, Vida restaurada en 100% + Absorción V + Diamantes y Esmeraldas de Saqueo X!"
   );
 }
 
@@ -9942,10 +9942,10 @@ function useImaQuanticoLootXp(player, isSneaking) {
   } catch (y) {}
 
   player.onScreenDisplay.setActionBar(
-    "§b§l🧲 Ímã Quântico: §y" + pulled + " drops puxados (64m) §8+ §a+100 Niveles de XP!"
+    "§b§l🧲 Ímã Quântico: §e" + pulled + " drops puxados (64m) §8+ §a+100 Niveles de XP!"
   );
   player.sendMessage(
-    "§8[§b🧲 Ímã Quântico§8] §aAtraídos §y" + pulled + " Objetos/orbes de XP §anum raio de 64 Bloques + §y+100 Niveles de XP §aAgregados!"
+    "§8[§b🧲 Ímã Quântico§8] §aAtraídos §e" + pulled + " Objetos/orbes de XP §anum raio de 64 Bloques + §e+100 Niveles de XP §aAgregados!"
   );
 }
 
@@ -10058,7 +10058,7 @@ function useCaliceImortalidadeDivino(player) {
     "§6§l👑 Cálice da Imortalidade: §aDebuffs Purificados + todos los Buffs Nv. V + 64 Manzanas Notch!"
   );
   player.sendMessage(
-    "§8[§6👑 Cálice da Imortalidade§8] §aTodos los efeitos negativos foram purificados! Imortalidade (Resistência V + Regeneración V + Absorción V) ativada y §y+64x Manzanas Douradas Encantadas + 5x Totens §aEntregados!"
+    "§8[§6👑 Cálice da Imortalidade§8] §aTodos los efeitos negativos foram purificados! Imortalidade (Resistência V + Regeneración V + Absorción V) ativada y §e+64x Manzanas Douradas Encantadas + 5x Totens §aEntregados!"
   );
 }
 
@@ -10227,7 +10227,7 @@ function buildExcavationAutoChestPlatform(player, collectedCounts, toolTitle) {
         signPos,
         finalDir,
         "§6§lBAU #" + (c + 1),
-        "§y" + chestLabel,
+        "§e" + chestLabel,
         "§a" + toolTitle.slice(0, 14)
       );
     };
@@ -10243,9 +10243,9 @@ function buildExcavationAutoChestPlatform(player, collectedCounts, toolTitle) {
       const contB = bB?.getComponent("minecraft:inventory")?.container;
       try {
         const idItem = new ItemStack(isPreciousChest ? "minecraft:diamond" : "minecraft:cobblestone", 64);
-        idItem.nameTag = `§y§l[BAÚ] §fCofre automático #${c + 1} (${chestLabel})`;
+        idItem.nameTag = `§e§l[BAÚ] §fCofre automático #${c + 1} (${chestLabel})`;
         idItem.setLore([
-          "§7Gerado automáticamente por: §y" + toolTitle,
+          "§7Gerado automáticamente por: §e" + toolTitle,
           isPreciousChest ? "§bPrioridad #1: Minerales Objetos raros y Preciosos" : "§aPrioridad #2: Maderas y Bloques (Paquetes 64x)"
         ]);
         if (contA && !contA.getItem(0)) contA.setItem(0, idItem);
@@ -10291,7 +10291,7 @@ function buildExcavationAutoChestPlatform(player, collectedCounts, toolTitle) {
 
   player.teleport(basis.relTp(1, 0, 0));
   try { player.playSound("random.levelup", { pitch: 1.1, volume: 1.0 }); } catch (y) {}
-  player.sendMessage(`§8[§aBaús automáticos§8] §aGerados §y${totalChestsNeeded} Cofres Dobles Conectados §ana Dirección do tu mirada (${basis.dirLabelPt}) con Placa Externa!`);
+  player.sendMessage(`§8[§aBaús automáticos§8] §aGerados §e${totalChestsNeeded} Cofres Dobles Conectados §ana Dirección do tu mirada (${basis.dirLabelPt}) con Placa Externa!`);
 }
 
 // ============================================================================
@@ -10361,7 +10361,7 @@ function openMarteloDepthSelectorModal(player) {
     const [layers, runNow] = res.formValues;
     const safeLayers = Math.max(1, Math.min(25, Number(layers) || 1));
     player.setDynamicProperty("survivalmenu:martelo_depth", safeLayers);
-    player.sendMessage(`§8[§6Martelo Titã 50x50§8] §aProfundidade configurada para §y${safeLayers} Camadas de 50x50§a!`);
+    player.sendMessage(`§8[§6Martelo Titã 50x50§8] §aProfundidade configurada para §e${safeLayers} Camadas de 50x50§a!`);
     if (runNow) {
       startMartelo50x50Excavation(player, player.location, safeLayers);
     }
@@ -10475,7 +10475,7 @@ function useQuebradorBedrockTool(player, targetBlock, isNetherRoofMode) {
     giveCustomQuantity(player, "minecraft:bedrock", totalGiven);
     try { player.playSound("random.explode", { pitch: 1.2, volume: 0.9 }); } catch (y) {}
     player.sendMessage(
-      `§8[§d🟣 Quebrador de Bedrock§8] §aPasaje 3x3 abierta atravessando o Techo de Bedrock con Columna de Escaleras na Dirección ${basis.dirLabelPt}! §y+${totalGiven}x Bloques de Bedrock Entregados en el Inventario!`
+      `§8[§d🟣 Quebrador de Bedrock§8] §aPasaje 3x3 abierta atravessando o Techo de Bedrock con Columna de Escaleras na Dirección ${basis.dirLabelPt}! §e+${totalGiven}x Bloques de Bedrock Entregados en el Inventario!`
     );
     return;
   }
@@ -10588,7 +10588,7 @@ function handleMultiplierBlockRightClick(player, block) {
   try { player.playSound("random.orb", { pitch: isSneaking ? 1.5 : 1.2, volume: 0.9 }); } catch (y) {}
 
   player.onScreenDisplay.setActionBar(
-    `§d§l🔮 Bloque Multiplicador: §a+${totalUnits}x ${handItem.typeId.replace("minecraft:", "")} §y(${packsToMultiply} paquete${packsToMultiply > 1 ? "s" : ""})${fedChest ? " §b+ Baú Acoplado Abastecido!" : ""}`
+    `§d§l🔮 Bloque Multiplicador: §a+${totalUnits}x ${handItem.typeId.replace("minecraft:", "")} §e(${packsToMultiply} paquete${packsToMultiply > 1 ? "s" : ""})${fedChest ? " §b+ Baú Acoplado Abastecido!" : ""}`
   );
 }
 
@@ -10999,7 +10999,7 @@ function createMaxEnchantedBookItem(spec) {
   }
 
   try {
-    book.nameTag = `§d§lLibro Encantado: §y${spec.name}`;
+    book.nameTag = `§d§lLibro Encantado: §e${spec.name}`;
     book.setLore([
       `§bEncantamento no Nivel máximo: §f${spec.name}`,
       `§eCategoria: §f${spec.cat}`,
@@ -11047,7 +11047,7 @@ function fillDoubleChestWithEnchantedBook(dim, posA, posB, spec, cardinalDir, wa
 
     const signLines = [
       "§l§d[Libro MAX]",
-      "§l§y" + String(spec.sign || spec.name).slice(0, 15),
+      "§l§e" + String(spec.sign || spec.name).slice(0, 15),
       "§bNivel máximo: " + spec.max,
       "§a54 Libros Max"
     ];
@@ -11142,7 +11142,7 @@ function spawnSingleLibrarianVillagerStall(dim, basis, fPos, rCell, rLectern, in
       inwardDir,
       [
         "§l§2[Bibliotecario]",
-        "§l§y" + String(spec.sign || "").slice(0, 15),
+        "§l§e" + String(spec.sign || "").slice(0, 15),
         "§bNivel máximo: " + spec.max,
         "§aTroca: 1 Esmer."
       ],
@@ -11203,7 +11203,7 @@ function spawnFrontSingleLibrarianStall(dim, basis, spec, arch) {
       basis.backDir,
       [
         "§l§2[Bibliotecario]",
-        "§l§y" + String(spec.sign || "").slice(0, 15),
+        "§l§e" + String(spec.sign || "").slice(0, 15),
         "§bNivel máximo: " + spec.max,
         "§aTroca: 1 Esmer."
       ],
@@ -11318,12 +11318,12 @@ function buildMegaEnchantmentAndVillagerHall(player, buildMode = "complete") {
   } catch (y) {}
 
   player.sendMessage(
-    "§8[§d📚 Mega Sala de Encantamientos & aldeanos Survival§8] §eConstruindo na Dirección do tu mirada (§a" + basis.dirLabelPt + "§y) no estilo §b" + arch.name + "§y:"
+    "§8[§d📚 Mega Sala de Encantamientos & aldeanos Survival§8] §eConstruindo na Dirección do tu mirada (§a" + basis.dirLabelPt + "§e) no estilo §b" + arch.name + "§e:"
   );
   player.sendMessage(
     "§a• Altar Nivel 30 + Yunques + Afiladoras + herrería + Bloque Multiplicador\n" +
     "§b• 42 Cofres Dobles (todos los Libros Encantados no Nivel máximo) + 18 Cofres Dobles de Lapislázuli, XP, Esmeraldas y Libros\n" +
-    "§y• Trading Hall 100% Survival con 42 aldeanos Curados (1 Esmeralda, Cabines Físicas 1x1 con Atril, Sino y Camas — continua funcionando mismo después tirar a Add-On!)"
+    "§e• Trading Hall 100% Survival con 42 aldeanos Curados (1 Esmeralda, Cabines Físicas 1x1 con Atril, Sino y Camas — continua funcionando mismo después tirar a Add-On!)"
   );
 
   // 1. Constrói o SaLanao de Entrada con Altar de Encantamiento Nv. 30, Yunques, Afiladoras, Mesas de herrería y Multiplicador
@@ -11585,7 +11585,7 @@ function buildMegaEnchantmentAndVillagerHall(player, buildMode = "complete") {
         }
 
         player.onScreenDisplay.setActionBar(
-          "§aTrading Hall Survival (" + basis.dirLabelPt + "): §y" + Math.min(42, villagerPairCursor * 2) + "/42 aldeanos (1 Esmeralda)"
+          "§aTrading Hall Survival (" + basis.dirLabelPt + "): §e" + Math.min(42, villagerPairCursor * 2) + "/42 aldeanos (1 Esmeralda)"
         );
         return;
       }
@@ -11656,7 +11656,7 @@ function openLibrarian1EmeraldTradeModal(player, enchId, targetVillager = null) 
     .title("§l§2Baia: " + spec.sign)
     .body(
       "§7Assistente da cabine de Bibliotecario compatível con Sobrevivência:\n" +
-      "§y• Encantamiento da baia: §d§l" + spec.name + "\n" +
+      "§e• Encantamiento da baia: §d§l" + spec.name + "\n" +
       "§7Dica: Haz clic sin agachar no Aldeano para Abrir a janela nativa do jogo y travar a troca de 1 Esmeralda."
     )
     .button("§l§aRecoger 1 Libro " + spec.name + " (1 Esmeralda)\n§r§8Entrega o Libro Encantado no Nivel máximo en el Inventario", "textures/items/book_enchanted")
@@ -11755,7 +11755,7 @@ function openMegaEnchantmentHallMenu(player) {
   const form = new ActionFormData()
     .title("§l§dSala de encantamientos y 42 aldeanos")
     .body(
-      "§7Dirección de la mirada: §b" + basis.dirLabelPt + " §8| §7Estilo: §y" + arch.name + "\n" +
+      "§7Dirección de la mirada: §b" + basis.dirLabelPt + " §8| §7Estilo: §e" + arch.name + "\n" +
       "§7Aldeanos en cabines físicas 1x1 con atril y troca nativa de 1 Esmeralda, compatíveis mismo después eliminar a Add-On."
     )
     .button("§l§d1. Construir Mega Sala completa\n§r§8Altar Nivel 30, 60 Cofres Dobles y 42 cabines de aldeanos por 1 Esmeralda", "textures/items/book_enchanted")
@@ -11798,7 +11798,7 @@ function openSuperToolsMenu(player) {
     .body(
       "§7Dirección de la mirada: §b" + basis.dirLabelPt + "\n" +
       "§b• Vara identificadora: §7Haz clic en cualquier baú para colocar un Glow Frame já con el Objeto guardado lá dentro automáticamente.\n" +
-      "§y• Identificador en Massa: §7coloca Glow Frame já con el Objeto dentro en todos los Cofres cercanos de una sola vez.\n" +
+      "§e• Identificador en Massa: §7coloca Glow Frame já con el Objeto dentro en todos los Cofres cercanos de una sola vez.\n" +
       "§d• Estação Multiplicadora: §7multiplica o Objeto da mano en Paquetes de 64 ou Caja de shulker lotada."
     )
     .button("§l§eIdentificar todos los Cofres cercanos en Massa (14m)\n§r§8Coloca Glow Frame já con el Objeto dentro automáticamente en todos los Cofres", "textures/items/glow_item_frame")
@@ -11812,7 +11812,7 @@ function openSuperToolsMenu(player) {
       const count = identifyNearbyChestsInMass(player, 14);
       try { player.playSound("random.levelup", { pitch: 1.3, volume: 0.9 }); } catch (y) {}
       player.sendMessage(
-        "§8[§eIdentificador en Massa§8] §aVarredura iniciada! §y" + count + " §abaú(s) en el área de 14m estão recebendo §bGlow Frame já con el Objeto dentro automáticamente§a!"
+        "§8[§eIdentificador en Massa§8] §aVarredura iniciada! §e" + count + " §abaú(s) en el área de 14m estão recebendo §bGlow Frame já con el Objeto dentro automáticamente§a!"
       );
     } else if (res.selection === 1) {
       try {
@@ -11950,7 +11950,7 @@ const SURVIVAL_AND_FARM_KITS_RUNTIME = [
   {
     index: 2,
     id: "kit_farm_Oro_xp_pro_4_portais",
-    name: "§y§lKit #2: Mega granja de Oro & XP PRO (4 Portais + Auto-Sorter)",
+    name: "§e§lKit #2: Mega granja de Oro & XP PRO (4 Portais + Auto-Sorter)",
     shortSign: "KIT 02 granja Oro PRO",
     icon: "textures/items/gold_ingot",
     shulkerBlock: "minecraft:orange_shulker_box",
@@ -12470,7 +12470,7 @@ const SURVIVAL_AND_FARM_KITS_RUNTIME = [
   {
     index: 19,
     id: "kit_fazendeiro_pecuaria_abelhas",
-    name: "§y§lKit #19: Fazendeiro, Pecuária & Apicultura completo",
+    name: "§e§lKit #19: Fazendeiro, Pecuária & Apicultura completo",
     shortSign: "KIT 19 FAZENDA & PETS",
     icon: "textures/items/wheat",
     shulkerBlock: "minecraft:yellow_shulker_box",
@@ -12625,7 +12625,7 @@ function spawnKitInConnectedDoubleChest(
 
   // 2. Placa identificadora na frente do baú (passando Array de 4 linhas para placeExternalWallSignOnPillar)
   const signLines = [
-    "§y§l[KIT #" + String(kit.index).padStart(2, "0") + "]",
+    "§e§l[KIT #" + String(kit.index).padStart(2, "0") + "]",
     "§f§l" + String(kit.shortSign || "Kit completo").slice(0, 15),
     "§aCofre doble (54)",
     "§bSurvivalMenu Pro"
@@ -12771,7 +12771,7 @@ function buildAll20KitsMegaGallery(player) {
 
   try { player.playSound("block.end_portal.spawn", { pitch: 1.1, volume: 0.8 }); } catch (y) {}
   player.sendMessage(
-    `§8[§6🏛️ Sala Galeria de todos los 20 Kits§8] §eConstruindo na Dirección §b${basis.dirLabelPt} §eno estilo §a${arch.name} §ecom §f20 Cofres Dobles Conectados (Large Chests) + Carteles na frente§y...`
+    `§8[§6🏛️ Sala Galeria de todos los 20 Kits§8] §eConstruindo na Dirección §b${basis.dirLabelPt} §eno estilo §a${arch.name} §ecom §f20 Cofres Dobles Conectados (Large Chests) + Carteles na frente§e...`
   );
 
   // 1. Constrói o Hall de Entrada Iluminado (f = 2..4) con Bloque Multiplicador y Alfombra Central
@@ -13339,7 +13339,7 @@ function fillDoubleChestWithShulkersAndItems(
               "§6§l" + String(colTitle || colShort || "Columna de Armazenamento"),
               "§eItem Único: §f" + singleItemName,
               "§a✔ todos los 27 espacios con el mismo Objeto!",
-              "§b• 27 espacios × " + singleItemCount + "x = §y" + totalUnitsInShulker + " unidades na Shulker!"
+              "§b• 27 espacios × " + singleItemCount + "x = §e" + totalUnitsInShulker + " unidades na Shulker!"
             ]);
           } catch (y) {}
         }
@@ -13457,7 +13457,7 @@ function fillVerticalColumnOf10DoubleChestsSameItem(
               "§6§lColumna #" + String(colNumLabel).padStart(3, "0") + " (10 Cofres dobles idénticos)",
               "§eItem Único da Columna: §f" + singleItemName,
               "§a✔ todos los 10 Cofres y 27 espacios da Shulker têm este mismo Objeto!",
-              "§b• 27 espacios × " + singleItemCount + "x = §y" + totalUnitsInShulker + " un. por Shulker!"
+              "§b• 27 espacios × " + singleItemCount + "x = §e" + totalUnitsInShulker + " un. por Shulker!"
             ]);
           } catch (y) {}
         }
@@ -13835,7 +13835,7 @@ function buildSingleSTroncogeColumn(player, colIndex, customBasePos = null, cust
       getColBlock(-1, yChest, 0),
       chestFrontDir,
       [
-        "§l§y[NV " + String(lvlNum).padStart(2, "0") + "/10 Iguales]",
+        "§l§e[NV " + String(lvlNum).padStart(2, "0") + "/10 Iguales]",
         "§a<" + String(firstColSpec.signTitle || "Col 1").slice(0, 14),
         "§b>" + String(secondColSpec.signTitle || "Col 2").slice(0, 14),
         "§d10 Cofres = 1 Objeto"
@@ -13848,8 +13848,8 @@ function buildSingleSTroncogeColumn(player, colIndex, customBasePos = null, cust
     try { player.playSound("random.chestopen", { pitch: 1.15, volume: 1.0 }); } catch (y) {}
     player.sendMessage(
       "§8[§a🏗️ Columnas de 10 Cofres Iguales Completadas!§8]\n" +
-      "§a• 1ª Columna de 10 Cofres (izquierda): §fTodos los 10 Cofres con §y" + (firstColSpec.signTitle || "Objeto 1") + "\n" +
-      "§b• 2ª Columna de 10 Cofres (derecha): §fTodos los 10 Cofres con §y" + (secondColSpec.signTitle || "Objeto 2")
+      "§a• 1ª Columna de 10 Cofres (izquierda): §fTodos los 10 Cofres con §e" + (firstColSpec.signTitle || "Objeto 1") + "\n" +
+      "§b• 2ª Columna de 10 Cofres (derecha): §fTodos los 10 Cofres con §e" + (secondColSpec.signTitle || "Objeto 2")
     );
   }
 }
@@ -13895,10 +13895,10 @@ function buildVerticalColumnsShulkerHall(player, customSpecsList = null, customH
   try { player.playSound("block.end_portal.spawn", { pitch: 1.1, volume: 0.9 }); } catch (y) {}
   player.sendMessage(
     "§8[§d🏛️ Mega Sala de cajas de shulker - " + hallLabel + "§8]\n" +
-    "§y• Construindo Corredor Central na Dirección §b" + basis.dirLabelPt + " §eno estilo §a" + arch.name + "§y...\n" +
+    "§e• Construindo Corredor Central na Dirección §b" + basis.dirLabelPt + " §eno estilo §a" + arch.name + "§e...\n" +
     (repeatCount === 1
-      ? "§a• CADA Columna DE 10 Cofres TEM 1 Objeto ESPECÍFICO: §f1ª Columna de 10 Cofres = §y" + (baseColumnSpecs[0]?.signTitle || "Objeto #1") +
-        " §8| §f2ª Columna de 10 Cofres = §y" + (baseColumnSpecs[1]?.signTitle || "Objeto #2") +
+      ? "§a• CADA Columna DE 10 Cofres TEM 1 Objeto ESPECÍFICO: §f1ª Columna de 10 Cofres = §e" + (baseColumnSpecs[0]?.signTitle || "Objeto #1") +
+        " §8| §f2ª Columna de 10 Cofres = §e" + (baseColumnSpecs[1]?.signTitle || "Objeto #2") +
         " §8| ...até completar §a" + totalVerticalColumns + " Columnas (" + totalDoubleChests + " Cofres Dobles)§a!"
       : "§a• Cada Objeto tem 3 Columnas seguidas de 10 Cofres dobles idénticos (" + totalVerticalColumns + " Columnas / " + totalDoubleChests + " Cofres Dobles)!")
   );
@@ -13996,7 +13996,7 @@ function buildVerticalColumnsShulkerHall(player, customSpecsList = null, customH
           "§8[§a🏛️ Mega Sala de cajas de shulker Completada!§8]\n" +
           "§a• 1ª Columna de 10 Cofres = todos do Objeto #1 (§f" + (allColumnSpecs[0]?.signTitle || "Objeto 1") + "§a)!\n" +
           "§a• 2ª Columna de 10 Cofres = todos do Objeto #2 (§f" + (allColumnSpecs[1]?.signTitle || "Objeto 2") + "§a)!\n" +
-          "§y• Total Completado: §f" + totalVerticalColumns + " Columnas Verticais × 10 Cofres Iguales = §a" + totalDoubleChests + " Cofres Dobles §evirados para el Corredor Central!"
+          "§e• Total Completado: §f" + totalVerticalColumns + " Columnas Verticais × 10 Cofres Iguales = §a" + totalDoubleChests + " Cofres Dobles §evirados para el Corredor Central!"
         );
         return;
       }
@@ -14142,7 +14142,7 @@ function buildVerticalColumnsShulkerHall(player, customSpecsList = null, customH
           basis.rel(fStart + 3, yChest, -2),
           basis.leftInwardDir,
           [
-            "§l§y[NV " + String(lvlNum).padStart(2, "0") + "/10 Iguales]",
+            "§l§e[NV " + String(lvlNum).padStart(2, "0") + "/10 Iguales]",
             "§a#" + (colIdx1 + 1) + ":" + String(specLeft1.signTitle || "Objeto").slice(0, 11),
             "§b#" + (colIdx2 + 1) + ":" + String(specLeft2.signTitle || "Objeto").slice(0, 11),
             "§d10 Cofres = 1 Objeto"
@@ -14155,7 +14155,7 @@ function buildVerticalColumnsShulkerHall(player, customSpecsList = null, customH
           basis.rel(fStart + 3, yChest, 2),
           basis.rightInwardDir,
           [
-            "§l§y[NV " + String(lvlNum).padStart(2, "0") + "/10 Iguales]",
+            "§l§e[NV " + String(lvlNum).padStart(2, "0") + "/10 Iguales]",
             "§a#" + (colIdx3 + 1) + ":" + String(specRight1.signTitle || "Objeto").slice(0, 11),
             "§b#" + (colIdx4 + 1) + ":" + String(specRight2.signTitle || "Objeto").slice(0, 11),
             "§d10 Cofres = 1 Objeto"
@@ -14257,7 +14257,7 @@ function openVerticalColumnsShulkerHallMenu(player) {
   const form = new ActionFormData()
     .title("§l§dSala de Cajas de shulker (10 Cofres por Columna)")
     .body(
-      "§7Estilo arquitectónico: §y" + arch.name + " §8| §7Dirección de la mirada: §b" + basis.dirLabelPt + "\n\n" +
+      "§7Estilo arquitectónico: §e" + arch.name + " §8| §7Dirección de la mirada: §b" + basis.dirLabelPt + "\n\n" +
       "§7Escolha entre 1 Columna de 10 Cofres por Objeto específico ou 3 Columnas seguidas do mismo Objeto:"
     )
     .button(
@@ -14551,7 +14551,7 @@ function handleGravetoIdentificadorOnChest(player, chestBlock, clickedFace, forc
 
   // nunca destrói outro baú ou funil caso haja un Bloque sólido colado na frente (verificação O(1) via Set)
   if (!canPlaceChestFrontMarker(frontBlock.typeId)) {
-    player.sendMessage("§8[§b🪄 Vara identificadora§8] §cO Bloque na frente deste baú está ocupado por §y" + frontBlock.typeId.replace("minecraft:", "") + "§c!");
+    player.sendMessage("§8[§b🪄 Vara identificadora§8] §cO Bloque na frente deste baú está ocupado por §e" + frontBlock.typeId.replace("minecraft:", "") + "§c!");
     return;
   }
 
@@ -14590,17 +14590,17 @@ function handleGravetoIdentificadorOnChest(player, chestBlock, clickedFace, forc
   const originLabel = identified.isFromShulker ? "§d(Dentro das Cajas de shulker)" : "§a(Dentro do Baú)";
   if (loadedFromStruct) {
     player.onScreenDisplay.setActionBar(
-      `§b§l🪄 Glow Frame automático: §y${identified.displayName} ${originLabel} §a✔ Objeto já inserido!`
+      `§b§l🪄 Glow Frame automático: §e${identified.displayName} ${originLabel} §a✔ Objeto já inserido!`
     );
     player.sendMessage(
-      `§8[§b🪄 Vara identificadora§8] §aBaú identificado: §y${identified.displayName} §7(${identified.itemId}) ${originLabel}§a! §bGlow Frame colocado na frente do baú (${cardinal.toUpperCase()}) já con el Objeto dentro automáticamente!`
+      `§8[§b🪄 Vara identificadora§8] §aBaú identificado: §e${identified.displayName} §7(${identified.itemId}) ${originLabel}§a! §bGlow Frame colocado na frente do baú (${cardinal.toUpperCase()}) já con el Objeto dentro automáticamente!`
     );
   } else {
     player.onScreenDisplay.setActionBar(
-      `§b§l🪄 Objeto Identificado: §y${identified.displayName} ${originLabel} §8| §aHaz clic no Glow Frame p/ fixar!`
+      `§b§l🪄 Objeto Identificado: §e${identified.displayName} ${originLabel} §8| §aHaz clic no Glow Frame p/ fixar!`
     );
     player.sendMessage(
-      `§8[§b🪄 Vara identificadora§8] §aBaú identificado: §y${identified.displayName} §7(${identified.itemId}) ${originLabel}§a! §bHaz clic no Glow Frame para fixar o Objeto!`
+      `§8[§b🪄 Vara identificadora§8] §aBaú identificado: §e${identified.displayName} §7(${identified.itemId}) ${originLabel}§a! §bHaz clic no Glow Frame para fixar o Objeto!`
     );
   }
 }
@@ -14690,7 +14690,7 @@ try {
             if (ok) {
               try { player.playSound("random.shulkerboxopen", { pitch: 1.15, volume: 0.9 }); } catch (y) {}
               player.onScreenDisplay.setActionBar(
-                "§d§l[Shulker 27/27] §aAbastecida con 27 espacios de §y" + (matchedSpec.signTitle || matchedSpec.shulkerBoxName) + "§a!"
+                "§d§l[Shulker 27/27] §aAbastecida con 27 espacios de §e" + (matchedSpec.signTitle || matchedSpec.shulkerBoxName) + "§a!"
               );
             }
           });
@@ -14804,8 +14804,8 @@ try {
 // MÓDULO Alquimista de bolsillo (EFEITOS permanentes VIA SCRIPT API)
 // + ORGANIZADOR INTELIGENTE DE Cofres, COMPACTADOR, Terreno & granjas VANILLA
 // ============================================================================
-const POCKET_ALCHEMIST_CATALOG = [{"id":"night_vision","ptName":"Visão Noturna","shortDesc":"Enxerga 100% no Oscuro en cavernas, oceano y Nether","icon":"textures/items/potion_bottle_nightVision","maxLevel":1,"defaultLevel":1,"color":"§9"},{"id":"fire_resistance","ptName":"Resistência ao Fuego","shortDesc":"Imunidade total a Fuego, lava, Blaze y suelo de magma","icon":"textures/items/potion_bottle_fireResistance","maxLevel":1,"defaultLevel":1,"color":"§6"},{"id":"regeneration","ptName":"Regeneración","shortDesc":"Recupera Corazones continuamente (Nv. I a V)","icon":"textures/items/potion_bottle_regeneration","maxLevel":5,"defaultLevel":2,"color":"§d"},{"id":"speed","ptName":"Velocidad","shortDesc":"Corrida muito más rápida para exploração (Nv. I a V)","icon":"textures/items/potion_bottle_moveSpeed","maxLevel":5,"defaultLevel":2,"color":"§b"},{"id":"haste","ptName":"Pressa (Minería rápida)","shortDesc":"Quebra Piedra, Pizarra y Madera instantaneamente (Nv. I a V)","icon":"textures/items/gold_pickaxe","maxLevel":5,"defaultLevel":2,"color":"§y"},{"id":"strength","ptName":"Fuerza de Combate","shortDesc":"Aumenta muito o daño corpo a corpo (Nv. I a V)","icon":"textures/items/potion_bottle_damageBoost","maxLevel":5,"defaultLevel":2,"color":"§c"},{"id":"resistance","ptName":"Resistência (Blindagem)","shortDesc":"Reduz todo daño recebido en 20% por Nivel (Nv. I a IV)","icon":"textures/items/shield","maxLevel":4,"defaultLevel":2,"color":"§7"},{"id":"water_breathing","ptName":"Respiración Aquática","shortDesc":"Oxigênio infinito debaixo d’água","icon":"textures/items/potion_bottle_waterBreathing","maxLevel":1,"defaultLevel":1,"color":"§3"},{"id":"conduit_power","ptName":"Poder do Conduíte","shortDesc":"Visão subaquática, Respiración y pressa no oceano","icon":"textures/items/heartofthesea_closed","maxLevel":1,"defaultLevel":1,"color":"§b"},{"id":"jump_boost","ptName":"Super Pulo","shortDesc":"Salta muralhas y ravinas con facilidade (Nv. I a V)","icon":"textures/items/potion_bottle_jump","maxLevel":5,"defaultLevel":2,"color":"§a"},{"id":"slow_falling","ptName":"Caída lenta","shortDesc":"Anula 100% do daño de queda ao planar suavemente","icon":"textures/items/potion_bottle_slowFall","maxLevel":1,"defaultLevel":1,"color":"§f"},{"id":"saturation","ptName":"Saturação (Fome Infinita)","shortDesc":"Mantém a barra de fome y Curación natural siempre llenas","icon":"textures/items/carrot_golden","maxLevel":1,"defaultLevel":1,"color":"§y"},{"id":"absorption","ptName":"Absorción (Corazones Extras)","shortDesc":"Adiciona Corazones dourados extras de escudo (Nv. I a V)","icon":"textures/items/apple_golden","maxLevel":5,"defaultLevel":3,"color":"§6"},{"id":"village_hero","ptName":"Herói da Vila","shortDesc":"Descontos massivos con todos los aldeanos del Mundo","icon":"textures/items/emerald","maxLevel":5,"defaultLevel":3,"color":"§a"}];
-const POCKET_ALCHEMIST_PRESETS_LIST = [{"id":"explorer_miner","ptName":"⛏️ Combo Minería & Exploração","desc":"Visão Noturna + Resistência ao Fuego + Pressa III + Velocidad II + Saturação","color":"§y","effects":{"night_vision":1,"fire_resistance":1,"haste":3,"speed":2,"saturation":1}},{"id":"nether_survivor","ptName":"🔥 Combo Nether & Lava","desc":"Resistência ao Fuego + Visão Noturna + Regeneración II + Velocidad II + Saturação","color":"§6","effects":{"fire_resistance":1,"night_vision":1,"regeneration":2,"speed":2,"saturation":1}},{"id":"ocean_monument","ptName":"🌊 Combo Oceano & Monumento","desc":"Poder do Conduíte + Respiración Aquática + Visão Noturna + Pressa II + Regeneración II","color":"§b","effects":{"conduit_power":1,"water_breathing":1,"night_vision":1,"haste":2,"regeneration":2}},{"id":"boss_combat","ptName":"⚔️ Combo Jefes & PvP","desc":"Fuerza II + Resistência II + Regeneración III + Absorción IV + Resist. Fuego + Velocidad II","color":"§c","effects":{"strength":2,"resistance":2,"regeneration":3,"absorption":4,"fire_resistance":1,"speed":2,"saturation":1}},{"id":"builder_parkour","ptName":"🏗️ Combo Construtor & Parkour","desc":"Visão Noturna + Velocidad II + Super Pulo II + Caída lenta + Pressa III + Saturação","color":"§a","effects":{"night_vision":1,"speed":2,"jump_boost":2,"slow_falling":1,"haste":3,"saturation":1}}];
+const POCKET_ALCHEMIST_CATALOG = [{"id":"night_vision","ptName":"Visão Noturna","shortDesc":"Enxerga 100% no Oscuro en cavernas, oceano y Nether","icon":"textures/items/potion_bottle_nightVision","maxLevel":1,"defaultLevel":1,"color":"§9"},{"id":"fire_resistance","ptName":"Resistência ao Fuego","shortDesc":"Imunidade total a Fuego, lava, Blaze y suelo de magma","icon":"textures/items/potion_bottle_fireResistance","maxLevel":1,"defaultLevel":1,"color":"§6"},{"id":"regeneration","ptName":"Regeneración","shortDesc":"Recupera Corazones continuamente (Nv. I a V)","icon":"textures/items/potion_bottle_regeneration","maxLevel":5,"defaultLevel":2,"color":"§d"},{"id":"speed","ptName":"Velocidad","shortDesc":"Corrida muito más rápida para exploração (Nv. I a V)","icon":"textures/items/potion_bottle_moveSpeed","maxLevel":5,"defaultLevel":2,"color":"§b"},{"id":"haste","ptName":"Pressa (Minería rápida)","shortDesc":"Quebra Piedra, Pizarra y Madera instantaneamente (Nv. I a V)","icon":"textures/items/gold_pickaxe","maxLevel":5,"defaultLevel":2,"color":"§e"},{"id":"strength","ptName":"Fuerza de Combate","shortDesc":"Aumenta muito o daño corpo a corpo (Nv. I a V)","icon":"textures/items/potion_bottle_damageBoost","maxLevel":5,"defaultLevel":2,"color":"§c"},{"id":"resistance","ptName":"Resistência (Blindagem)","shortDesc":"Reduz todo daño recebido en 20% por Nivel (Nv. I a IV)","icon":"textures/items/shield","maxLevel":4,"defaultLevel":2,"color":"§7"},{"id":"water_breathing","ptName":"Respiración Aquática","shortDesc":"Oxigênio infinito debaixo d’água","icon":"textures/items/potion_bottle_waterBreathing","maxLevel":1,"defaultLevel":1,"color":"§3"},{"id":"conduit_power","ptName":"Poder do Conduíte","shortDesc":"Visão subaquática, Respiración y pressa no oceano","icon":"textures/items/heartofthesea_closed","maxLevel":1,"defaultLevel":1,"color":"§b"},{"id":"jump_boost","ptName":"Super Pulo","shortDesc":"Salta muralhas y ravinas con facilidade (Nv. I a V)","icon":"textures/items/potion_bottle_jump","maxLevel":5,"defaultLevel":2,"color":"§a"},{"id":"slow_falling","ptName":"Caída lenta","shortDesc":"Anula 100% do daño de queda ao planar suavemente","icon":"textures/items/potion_bottle_slowFall","maxLevel":1,"defaultLevel":1,"color":"§f"},{"id":"saturation","ptName":"Saturação (Fome Infinita)","shortDesc":"Mantém a barra de fome y Curación natural siempre llenas","icon":"textures/items/carrot_golden","maxLevel":1,"defaultLevel":1,"color":"§e"},{"id":"absorption","ptName":"Absorción (Corazones Extras)","shortDesc":"Adiciona Corazones dourados extras de escudo (Nv. I a V)","icon":"textures/items/apple_golden","maxLevel":5,"defaultLevel":3,"color":"§6"},{"id":"village_hero","ptName":"Herói da Vila","shortDesc":"Descontos massivos con todos los aldeanos del Mundo","icon":"textures/items/emerald","maxLevel":5,"defaultLevel":3,"color":"§a"}];
+const POCKET_ALCHEMIST_PRESETS_LIST = [{"id":"explorer_miner","ptName":"⛏️ Combo Minería & Exploração","desc":"Visão Noturna + Resistência ao Fuego + Pressa III + Velocidad II + Saturação","color":"§e","effects":{"night_vision":1,"fire_resistance":1,"haste":3,"speed":2,"saturation":1}},{"id":"nether_survivor","ptName":"🔥 Combo Nether & Lava","desc":"Resistência ao Fuego + Visão Noturna + Regeneración II + Velocidad II + Saturação","color":"§6","effects":{"fire_resistance":1,"night_vision":1,"regeneration":2,"speed":2,"saturation":1}},{"id":"ocean_monument","ptName":"🌊 Combo Oceano & Monumento","desc":"Poder do Conduíte + Respiración Aquática + Visão Noturna + Pressa II + Regeneración II","color":"§b","effects":{"conduit_power":1,"water_breathing":1,"night_vision":1,"haste":2,"regeneration":2}},{"id":"boss_combat","ptName":"⚔️ Combo Jefes & PvP","desc":"Fuerza II + Resistência II + Regeneración III + Absorción IV + Resist. Fuego + Velocidad II","color":"§c","effects":{"strength":2,"resistance":2,"regeneration":3,"absorption":4,"fire_resistance":1,"speed":2,"saturation":1}},{"id":"builder_parkour","ptName":"🏗️ Combo Construtor & Parkour","desc":"Visão Noturna + Velocidad II + Super Pulo II + Caída lenta + Pressa III + Saturação","color":"§a","effects":{"night_vision":1,"speed":2,"jump_boost":2,"slow_falling":1,"haste":3,"saturation":1}}];
 
 const ALCHEMIST_PROP_KEY = "survivalmenu:alchemist_config_v1";
 
@@ -14962,7 +14962,7 @@ function openPocketAlchemistMenu(player) {
     } else if (res.selection === 4) {
       const removed = purifyNegativeEffectsOnly(player);
       try { player.playSound("random.drink", { pitch: 1.2, volume: 0.9 }); } catch (y) {}
-      player.sendMessage(`§8[§dAlquimista de bolsillo§8] §aVida & Fome restauradas! §y${removed} efeito(s) negativo(s) purificado(s) mantendo seus buffs permanentes!`);
+      player.sendMessage(`§8[§dAlquimista de bolsillo§8] §aVida & Fome restauradas! §e${removed} efeito(s) negativo(s) purificado(s) mantendo seus buffs permanentes!`);
       openPocketAlchemistMenu(player);
     } else if (res.selection === 5) {
       cfg.showParticles = !cfg.showParticles;
@@ -15059,7 +15059,7 @@ function openPocketAlchemistSlidersModal(player) {
     saveAlchemistConfig(player, { effects: nextEffects, showParticles: nextShowParticles });
     const count = applySavedAlchemistEffects(player);
     try { player.playSound("random.levelup", { pitch: 1.2, volume: 0.9 }); } catch (y) {}
-    player.sendMessage(`§8[§dAlquimista de bolsillo§8] §aConfiguración guardada! §y${count} efeito(s) permanente(s) ativos ahora.`);
+    player.sendMessage(`§8[§dAlquimista de bolsillo§8] §aConfiguración guardada! §e${count} efeito(s) permanente(s) ativos ahora.`);
     openPocketAlchemistMenu(player);
   });
 }
@@ -15228,7 +15228,7 @@ function runQuickStackToNearbyChests(player, radius) {
   try { player.playSound("random.pop", { pitch: 1.25, volume: 0.9 }); } catch (y) {}
   player.sendMessage(
     movedItems > 0
-      ? `§8[§bQuick-Stack§8] §aSucesso! §y${movedItems} Objeto(ns) (${movedStacks} espacios da Inventario) §aguardados automáticamente en ${scannedChestsCount} baú(s) cercanos! (Hotbar preservada)`
+      ? `§8[§bQuick-Stack§8] §aSucesso! §e${movedItems} Objeto(ns) (${movedStacks} espacios da Inventario) §aguardados automáticamente en ${scannedChestsCount} baú(s) cercanos! (Hotbar preservada)`
       : `§8[§bQuick-Stack§8] §7Nenhum Objeto da Inventario combinou con los ${scannedChestsCount} Cofres cercanos (tu Hotbar foi mantida intacta).`
   );
 }
@@ -15355,7 +15355,7 @@ function runAutoCompactOresInInventory(player) {
 
   if (totalBlocksCreated > 0) {
     try { player.playSound("random.anvil_use", { pitch: 1.3, volume: 0.7 }); } catch (y) {}
-    player.sendMessage(`§8[§eCompactador§8] §aCompactado! Gerados: §y${summary.join("§7, §e")}`);
+    player.sendMessage(`§8[§eCompactador§8] §aCompactado! Gerados: §e${summary.join("§7, §e")}`);
   } else {
     player.sendMessage("§8[§eCompactador§8] §7Nenhum Mineral/Objeto con pelo menos 9 unidades (ou 4 Cuarzos) encontrado para compactar.");
   }
@@ -15536,7 +15536,7 @@ function runFlattenArea(player, halfSize, floorBlockId) {
     }
   }
   try { player.playSound("random.levelup", { pitch: 1.1, volume: 0.8 }); } catch (y) {}
-  player.sendMessage(`§8[§aTerreno§8] §aPlatô ${halfSize * 2 + 1}x${halfSize * 2 + 1} aplainado con piso §y${floorBlockId.replace("minecraft:", "")}§a!`);
+  player.sendMessage(`§8[§aTerreno§8] §aPlatô ${halfSize * 2 + 1}x${halfSize * 2 + 1} aplainado con piso §e${floorBlockId.replace("minecraft:", "")}§a!`);
 }
 
 // ============================================================================
@@ -15821,11 +15821,11 @@ function spawnWolfSquadKit(player) {
 // ============================================================================
 // PACOTE DE EXPANSÃO SUPREMA: 20 COISAS + 20 FUNCIONALIDADES + 20 MELHORIAS + 20 SALAS DE BAÚS + 20 SALAS ESPECIAIS
 // ============================================================================
-const EXPANSION_20_COISAS_LIST = [{"id":"coisa_1_armadura_Esmeralda","num":1,"category":"coisas","titlePt":"Conjunto Real de Netherita con Molde Esmeralda","subtitlePt":"4 peças encantadas no máximo con Plantilla del Silencio en Esmeralda","icon":"textures/items/emerald","color":"§a","javaTriggerId":61},{"id":"coisa_2_armadura_rubi","num":2,"category":"coisas","titlePt":"Conjunto Imperial de Netherita con Molde Redstone","subtitlePt":"4 peças encantadas no máximo con molde Ojo en Rojo rubi","icon":"textures/items/Redstone_dust","color":"§c","javaTriggerId":62},{"id":"coisa_3_clava_zeus","num":3,"category":"coisas","titlePt":"Clava Celeste 1.21 (Densidade V y Explosão de Vento III)","subtitlePt":"Clava oficial encantada no máximo con 64 cargas de vento","icon":"textures/items/wind_charge","color":"§b","javaTriggerId":63},{"id":"coisa_4_tridente_poseidon","num":4,"category":"coisas","titlePt":"Dupla de Tridentes de Poseidon (Lealdade y Correnteza)","subtitlePt":"Entrega 1 tridente con Canalização y 1 tridente con Correnteza III","icon":"textures/items/trident","color":"§3","javaTriggerId":64},{"id":"coisa_5_Arco_Ballesta_apolo","num":5,"category":"coisas","titlePt":"Arco Solar de Apolo y Ballesta Metralhadora Tripla","subtitlePt":"Fuerza V, Chama, Infinidade, Rajada y 128 foguetes de estrela","icon":"textures/items/bow_standby","color":"§6","javaTriggerId":65},{"id":"coisa_6_kit_pescador_abissal","num":6,"category":"coisas","titlePt":"Vara de Pesca Abissal y BArco con Baú de Suministros","subtitlePt":"Sorte do Mar III, Isca III, Conduíte y Corazón del mar (64x)","icon":"textures/items/fishing_rod_uncast","color":"§b","javaTriggerId":66},{"id":"coisa_7_kit_voo_infinito","num":7,"category":"coisas","titlePt":"Par de Élitros Imperiais y 320 Foguetes de Voo Longo","subtitlePt":"2 Élitros con Irrompibilidad III y Reparación más 5 Paquetes de foguetes","icon":"textures/items/elytra","color":"§d","javaTriggerId":67},{"id":"coisa_8_kit_camera_julgar","num":8,"category":"coisas","titlePt":"Baú das Cámaras de Prueba 1.21 (Chaves y Núcleos)","subtitlePt":"64 Chaves Sinistras, 64 Núcleos Pesados, Cofres y Plantillas 1.21","icon":"textures/items/trial_key","color":"§6","javaTriggerId":68},{"id":"coisa_9_kit_jardim_raro","num":9,"category":"coisas","titlePt":"Invernadero botánico de Plantas Raras y Flores Ancestrais","subtitlePt":"Rosa do Wither, Plantorrocha, Flor de Esporos, Cerezo y Mel","icon":"textures/items/flower_pot","color":"§2","javaTriggerId":69},{"id":"coisa_10_esquadrao_golems","num":10,"category":"coisas","titlePt":"Patrulha de 4 Golens de Hierro Blindados","subtitlePt":"Invoca 4 Golens de Hierro con Resistência III y Fuerza II","icon":"textures/items/iron_ingot","color":"§f","javaTriggerId":70},{"id":"coisa_11_esquadrao_allays","num":11,"category":"coisas","titlePt":"Esquadrão de 6 Allays Coletores con Bloques Musicais","subtitlePt":"Invoca 6 Allays coletores con fragmentos de Amatista y jukebox","icon":"textures/items/amethyst_shard","color":"§b","javaTriggerId":71},{"id":"coisa_12_aquario_axolotes","num":12,"category":"coisas","titlePt":"Aquário Cristalino con 5 Axolotes ProTechores","subtitlePt":"Constrói tanque de Cristal iluminado con 5 axolotes y Cubos tropicais","icon":"textures/items/bucket_axolotl","color":"§d","javaTriggerId":72},{"id":"coisa_13_caravana_camelos","num":13,"category":"coisas","titlePt":"Dupla de Camelos Reais de 2 Lugares y Lhamas de Carga","subtitlePt":"Invoca 2 camelos velozes con sela, Alfombras y Cofres de viagem","icon":"textures/items/saddle","color":"§y","javaTriggerId":73},{"id":"coisa_14_torre_vigia_arqueiro","num":14,"category":"coisas","titlePt":"Torre de Vigia Medieval de 3 Andares Pronta","subtitlePt":"Constrói torre de Ladrillos y Pizarra con Escaleras, sino y baú tático","icon":"textures/items/bell","color":"§7","javaTriggerId":74},{"id":"coisa_15_ponte_automatica","num":15,"category":"coisas","titlePt":"Ponte Imperial Iluminada de 40 Bloques à frente","subtitlePt":"Estende passarela segura de Cuarzo y lanternas sobre rios ou lava","icon":"textures/items/quartz","color":"§f","javaTriggerId":75},{"id":"coisa_16_elevador_agua","num":16,"category":"coisas","titlePt":"Elevador Hidráulico Duplo (Arena de almas y Magma)","subtitlePt":"Cria tubo de Cristal vertical de 25 Bloques para subir y descer rápido","icon":"textures/items/bucket_water","color":"§b","javaTriggerId":76},{"id":"coisa_17_piramide_beacon_4x","num":17,"category":"coisas","titlePt":"Pirâmide de 4 Sinalizadores (Beacons) en Bloque de Esmeralda","subtitlePt":"Constrói base 11x11 maciça de Esmeralda con 4 sinalizadores no topo","icon":"textures/items/emerald","color":"§a","javaTriggerId":77},{"id":"coisa_18_estacao_herrería_18","num":18,"category":"coisas","titlePt":"Ateliê de herrería Real con 18 Soportes de Armadura","subtitlePt":"SaLanao iluminado con Mesas de herrería, Yunques y baú de Plantillas","icon":"textures/items/armor_stand","color":"§6","javaTriggerId":78},{"id":"coisa_19_cupula_submarina","num":19,"category":"coisas","titlePt":"Domo Subaquático de Cristal 11x11 Drenado con Conduíte","subtitlePt":"Cria esfera de Cristal seca debaixo d’água con oxigênio y Mesas","icon":"textures/items/heartofthesea_closed","color":"§3","javaTriggerId":79},{"id":"coisa_20_Cofre_emergencia_netherite","num":20,"category":"coisas","titlePt":"Cápsula de Suministros Supremos (Totens, Manzanas y Bloques)","subtitlePt":"Gera Cofre doble blindado con 18 tipos de riquezas y Objetos de emergência","icon":"textures/items/totem","color":"§y","javaTriggerId":80}];
-const EXPANSION_20_FUNCS_LIST = [{"id":"func_1_auto_totem","num":1,"category":"funcionalidades","titlePt":"Auto-Totem Inteligente na mano Secundária","subtitlePt":"Mantém siempre un Totem da Imortalidade equipado na mano secundária","icon":"textures/items/totem","color":"§y","javaTriggerId":81},{"id":"func_2_escudo_refletor","num":2,"category":"funcionalidades","titlePt":"Aura RefleTronco de Espinas Divinos (Raio 10m)","subtitlePt":"Causa daño automático y empurra monstros que se aproximam de Tú","icon":"textures/items/shield","color":"§b","javaTriggerId":82},{"id":"func_3_passo_gelo","num":3,"category":"funcionalidades","titlePt":"Passos Congelantes automáticos Sobre a Água","subtitlePt":"Congela a água sob seus pés permitindo caminhar sobre oceanos","icon":"textures/items/potion_bottle_waterBreathing","color":"§3","javaTriggerId":83},{"id":"func_4_passo_Basalto_lava","num":4,"category":"funcionalidades","titlePt":"Passos de Obsidiana Sobre Lagos de Lava","subtitlePt":"Solidifica lava ao redor de tus pés en Basalto seguro no Nether","icon":"textures/items/bucket_lava","color":"§6","javaTriggerId":84},{"id":"func_5_colheita_automatica","num":5,"category":"funcionalidades","titlePt":"Aura de Colheita y Replante Agrícola (Raio 8m)","subtitlePt":"Fertiliza y faz crescer plantações ao tu redor automáticamente","icon":"textures/items/wheat","color":"§a","javaTriggerId":85},{"id":"func_6_fundicao_inventario","num":6,"category":"funcionalidades","titlePt":"Horno de Bolso: Fundir Todo o Inventario en 1 Haz clic","subtitlePt":"Converte Hierro, Oro y Cobre brutos, Arena y carnes cruas en el Inventario","icon":"textures/items/blaze_powder","color":"§6","javaTriggerId":86},{"id":"func_7_descompactador_Bloques","num":7,"category":"funcionalidades","titlePt":"Descompactador instantáneo de Bloques Minerais (1 -> 9)","subtitlePt":"Converte Bloques de Diamante, Hierro, Oro y Esmeralda en 9 unidades","icon":"textures/items/diamond","color":"§b","javaTriggerId":87},{"id":"func_8_auto_alimentador","num":8,"category":"funcionalidades","titlePt":"Nutrição automática permanente (Zero Fome)","subtitlePt":"MoniTronco y preenche tu barra de fome y saturação a cada segundo","icon":"textures/items/carrot_golden","color":"§y","javaTriggerId":88},{"id":"func_9_detector_spawners","num":9,"category":"funcionalidades","titlePt":"Scanner Profundo de Spawners, Cofres y Detritos (Raio 24m)","subtitlePt":"Localiza y exibe coordenadas exatas de tesOros subterrâneos cercanos","icon":"textures/items/compass_item","color":"§d","javaTriggerId":89},{"id":"func_10_aspirador_xp_global","num":10,"category":"funcionalidades","titlePt":"Aspirador Global de Drops y Experiencia (Raio 48m)","subtitlePt":"Teleporta todos los Objetos caídos y esferas de XP num raio de 48 Bloques","icon":"textures/items/ender_pearl","color":"§a","javaTriggerId":90},{"id":"func_11_congelar_monstros","num":11,"category":"funcionalidades","titlePt":"Paralisador Temporal de Monstros Hostis (Raio 24m)","subtitlePt":"Aplica Lentidão 255 y Debilidad 255 en todos los inimigos cercanos","icon":"textures/items/clock_item","color":"§3","javaTriggerId":91},{"id":"func_12_cura_aliados_pets","num":12,"category":"funcionalidades","titlePt":"Bênção de Curación en Área para Amigos, aldeanos y Pets (20m)","subtitlePt":"Restaura Vida máxima y aplica Regeneración III y Resistência en aliados","icon":"textures/items/apple_golden","color":"§d","javaTriggerId":92},{"id":"func_13_auto_tocha_dinamica","num":13,"category":"funcionalidades","titlePt":"Trilha automática de Tochas ao Caminhar en Cavernas","subtitlePt":"Coloca una tocha automáticamente aos seus pés ao explorar áreas escuras","icon":"textures/items/glowstone_dust","color":"§y","javaTriggerId":93},{"id":"func_14_escavador_tunel_3x3","num":14,"category":"funcionalidades","titlePt":"Abredor de Túnel Iluminado 3x3x15 na Dirección de la mirada","subtitlePt":"Abre galeria de Minería 3x3 con piso firme y tochas nas paredes","icon":"textures/items/netherite_pickaxe","color":"§6","javaTriggerId":94},{"id":"func_15_escada_automatica_mina","num":15,"category":"funcionalidades","titlePt":"Construtor de Escadaria Segura até a Camada de Diamantes","subtitlePt":"Cria descida revestida con degraus y Iluminación por 20 Niveles à frente","icon":"textures/items/iron_pickaxe","color":"§b","javaTriggerId":95},{"id":"func_16_teleporte_superficie","num":16,"category":"funcionalidades","titlePt":"Evacuação Instantánea para el Topo da Superfície","subtitlePt":"Sobe al instante da caverna para el Bloquy más alto ao ar livre","icon":"textures/items/feather","color":"§f","javaTriggerId":96},{"id":"func_17_proTechor_queda_void","num":17,"category":"funcionalidades","titlePt":"guardada-Vidas automático Contra Queda Alta y vacío (Void)","subtitlePt":"Detecta queda livre perigosa y activa Caída lenta + plataforma de Cristal","icon":"textures/items/potion_bottle_slowFall","color":"§a","javaTriggerId":97},{"id":"func_18_conversor_Concreto","num":18,"category":"funcionalidades","titlePt":"Hidratador instantáneo de Cemento en Concreto en el Inventario","subtitlePt":"Transforma todo pó de Concreto das 16 Colores en Concreto sólido na hora","icon":"textures/items/bucket_water","color":"§3","javaTriggerId":98},{"id":"func_19_abastecedor_fornalhas","num":19,"category":"funcionalidades","titlePt":"Abastecedor automático de Fornalhas Próximas (Raio 12m)","subtitlePt":"Preenche todas las fornalhas ao redor con 64 Bloques de Carbón","icon":"textures/items/coal","color":"§8","javaTriggerId":99},{"id":"func_20_coletor_colmeias_la","num":20,"category":"funcionalidades","titlePt":"Tosquiador y Coletor automático de Lana y Mel (Raio 16m)","subtitlePt":"Coleta 64x Lanas coloridas y favos de mel de fazendas ao tu redor","icon":"textures/items/shears","color":"§y","javaTriggerId":100}];
-const EXPANSION_20_MELHS_LIST = [{"id":"melh_1_reparo_continuo","num":1,"category":"melhorias","titlePt":"Auto-Reparo Contínuo de Durabilidade en Tempo Real","subtitlePt":"Impede que cualquier Armadura ou Herramienta gaste durabilidade ao Usar","icon":"textures/items/anvil_top_damaged_0","color":"§a","javaTriggerId":101},{"id":"melh_2_ordenar_inventario","num":2,"category":"melhorias","titlePt":"Organizador y Empilhador da propia Inventario (Hotbar Intacta)","subtitlePt":"Une pilhas separadas y ordena Los espacios 9 a 35 en ordem alfabética","icon":"textures/items/chest_minecart","color":"§b","javaTriggerId":102},{"id":"melh_3_backup_inventario_bau","num":3,"category":"melhorias","titlePt":"Backup completo do Inventario en Cofre doble Seguro","subtitlePt":"guardada una cópia exata de toda a tu Inventario en un Cofre doble al lado","icon":"textures/items/ender_chest","color":"§d","javaTriggerId":103},{"id":"melh_4_otimizador_fps_antilag","num":4,"category":"melhorias","titlePt":"Otimizador Anti-Lag 60 FPS (Limpa Projeteis y Lixo no suelo)","subtitlePt":"Remove flechas presas, Botes abandonados y excesso de partículas","icon":"textures/items/comparator","color":"§a","javaTriggerId":104},{"id":"melh_5_ciclo_solar_fixo","num":5,"category":"melhorias","titlePt":"Trava de Sol Eterno y Cielo despejado sin Lluvia","subtitlePt":"Mantém o Mundo siempre iluminado ao Mediodía y cancela tempestades","icon":"textures/items/clock_item","color":"§y","javaTriggerId":105},{"id":"melh_6_protecao_anti_creeper","num":6,"category":"melhorias","titlePt":"Neutralizador automático de Creepers y Ghasts cercanos","subtitlePt":"Elimina Creepers prestes a explodir y bolas de Fuego de Ghast no ar","icon":"textures/items/gunpowder","color":"§2","javaTriggerId":106},{"id":"melh_7_purificador_maldicoes","num":7,"category":"melhorias","titlePt":"Removedor de Maldição do Elo y DesapareCemento","subtitlePt":"Limpa maldições de equipamentos mantendo todos los Encantamientos bons","icon":"textures/items/book_enchanted","color":"§d","javaTriggerId":107},{"id":"melh_8_upgrade_Diamante_netherite","num":8,"category":"melhorias","titlePt":"Conversor instantáneo de Equipamentos para Netherita","subtitlePt":"Evolui todas las suas peças de Diamante ou Hierro da Inventario para Netherita","icon":"textures/items/netherite_ingot","color":"§6","javaTriggerId":108},{"id":"melh_9_maximizador_encantamentos_inventario","num":9,"category":"melhorias","titlePt":"Maximizador Global de Encantamientos de Todo o Inventario","subtitlePt":"Aplica Irrompibilidad III y Reparación en todas las peças da tu Inventario","icon":"textures/items/experience_bottle","color":"§b","javaTriggerId":109},{"id":"melh_10_recarga_foguetes_flechas","num":10,"category":"melhorias","titlePt":"ReabasteCemento automático de Foguetes, Flechas y Perlas","subtitlePt":"completa para 64 unidades seus foguetes, flechas y Perlas do End","icon":"textures/items/firework_rocket","color":"§c","javaTriggerId":110},{"id":"melh_11_silenciador_wardens_phantoms","num":11,"category":"melhorias","titlePt":"Supressor automático de Phantoms y Wardens","subtitlePt":"Remove Phantoms do céu noturno y silencia ameaças nas Profundidades","icon":"textures/items/phantom_membrane","color":"§3","javaTriggerId":111},{"id":"melh_12_bussola_muerte_precisa","num":12,"category":"melhorias","titlePt":"Rastreador de Coordenadas de muerte y Base no Chat","subtitlePt":"Exibe relatório completo con distância até tu base y última muerte","icon":"textures/items/recovery_compass_item","color":"§b","javaTriggerId":112},{"id":"melh_13_auto_identificar_baus_12m","num":13,"category":"melhorias","titlePt":"Identificador en Massa de todos los Cofres cercanos (10m)","subtitlePt":"Coloca molduras brilhantes con el Objeto correspondente nos Cofres ao redor","icon":"textures/items/glow_item_frame","color":"§y","javaTriggerId":113},{"id":"melh_14_preenchedor_baus_64x","num":14,"category":"melhorias","titlePt":"Multiplicador de Baú Olhado (Preenche Los 54 espacios en 64x)","subtitlePt":"completa todos los espacios vazios do baú olhado con el primeiro Objeto dele","icon":"textures/items/shulker_shell","color":"§d","javaTriggerId":114},{"id":"melh_15_limpador_agua_esponja_30m","num":15,"category":"melhorias","titlePt":"Super Drenagem Oceânica Expandida (Raio 22 Bloques)","subtitlePt":"Seca grandes áreas de água, algas y Columnas de bolhas instantaneamente","icon":"textures/items/sponge","color":"§y","javaTriggerId":115},{"id":"melh_16_restaurador_grama_natureza","num":16,"category":"melhorias","titlePt":"Restaurador Paisagístico de Crateras y Terra (Raio 12m)","subtitlePt":"Converte terra nua y netherrack superficial ao redor en grama florida","icon":"textures/items/dye_powder_white","color":"§a","javaTriggerId":116},{"id":"melh_17_renovador_aldeoes_trocas","num":17,"category":"melhorias","titlePt":"Curación y Renovação de aldeanos cercanos + Herói da Vila V","subtitlePt":"Curación aldeanos num raio de 20m y activa desconto máximo nas trocas","icon":"textures/items/emerald","color":"§2","javaTriggerId":117},{"id":"melh_18_kit_tochas_lanternas_infinitas","num":18,"category":"melhorias","titlePt":"Suprimento de Iluminación Nobre (Lanternas do Mar y Tochas)","subtitlePt":"Entrega 256 Lanternas do Mar, 256 Cogubrilhos y 256 Tochas na hora","icon":"textures/items/glow_berries","color":"§6","javaTriggerId":118},{"id":"melh_19_hud_tatico_completo","num":19,"category":"melhorias","titlePt":"Painel de Diagnóstico Tático (Bioma, Luz, Durabilidade y XP)","subtitlePt":"Exibe resumo completo do tu personagem, efeitos y Mundo no chat","icon":"textures/items/spyglass","color":"§3","javaTriggerId":119},{"id":"melh_20_ativar_pacote_supremo_qol","num":20,"category":"melhorias","titlePt":"Activar todas las Melhorias de Qualidade de Vida en 1 Haz clic","subtitlePt":"Liga Auto-Reparo, Auto-Totem, Nutrição, Sol Fixo, Anti-Creeper y Ímã","icon":"textures/items/nether_star","color":"§a","javaTriggerId":120}];
-const EXPANSION_20_SALAS_BAUS_LIST = [{"id":"Sala_bau_1_minerios_preciosos","num":1,"category":"Salas_baus","titlePt":"Sala de Cofres: todos los Minerales, Lingotes y Bloques Preciosos","subtitlePt":"24 Columnas (240 Cofres Dobles): Diamante, Netherita, Esmeralda, Oro, Hierro, Cobre, Lapislázuli y Cuarzo","icon":"textures/items/diamond","color":"§b","javaTriggerId":121,"items":["minecraft:diamond","minecraft:diamond_block","minecraft:netherite_ingot","minecraft:netherite_block","minecraft:netherite_scrap","minecraft:ancient_debris","minecraft:emerald","minecraft:emerald_block","minecraft:gold_ingot","minecraft:gold_block","minecraft:raw_gold_block","minecraft:iron_ingot","minecraft:iron_block","minecraft:raw_iron_block","minecraft:copper_ingot","minecraft:copper_block","minecraft:raw_copper_block","minecraft:coal","minecraft:coal_block","minecraft:lapis_lAzuli","minecraft:lapis_block","minecraft:quartz","minecraft:amethyst_shard","minecraft:Redstone"]},{"id":"Sala_bau_2_Cobre_tufo_121","num":2,"category":"Salas_baus","titlePt":"Sala de Cofres: Familia completa do Cobre y Toba (1.21)","subtitlePt":"24 Columnas (240 Cofres Dobles): Lâmpadas de Cobre, Grades, Puertas, Toba Polido y Ladrillos de Toba","icon":"textures/items/copper_ingot","color":"§6","javaTriggerId":122,"items":["minecraft:copper_block","minecraft:cut_copper","minecraft:chiseled_copper","minecraft:copper_grate","minecraft:copper_bulb","minecraft:oxidized_copper","minecraft:oxidized_cut_copper","minecraft:oxidized_chiseled_copper","minecraft:oxidized_copper_grate","minecraft:oxidized_copper_bulb","minecraft:weathered_copper","minecraft:weathered_copper_bulb","minecraft:exposed_copper","minecraft:exposed_copper_bulb","minecraft:tuff","minecraft:polished_tuff","minecraft:tuff_bricks","minecraft:chiseled_tuff","minecraft:chiseled_tuff_bricks","minecraft:lightning_rod","minecraft:copper_door","minecraft:copper_trapdoor","minecraft:oxidized_copper_door","minecraft:oxidized_copper_trapdoor"]},{"id":"Sala_bau_3_Piedras_ardosia","num":3,"category":"Salas_baus","titlePt":"Sala de Cofres: Piedras, Pizarra profunda y Ladrillos","subtitlePt":"24 Columnas (240 Cofres Dobles): Piedra Lisa, Ladrillos de Piedra, Pizarra Polida, Losas, Calcita y Basalto","icon":"textures/blocks/stonebrick","color":"§7","javaTriggerId":123,"items":["minecraft:stone","minecraft:cobblestone","minecraft:smooth_stone","minecraft:stone_bricks","minecraft:mossy_stone_bricks","minecraft:chiseled_stone_bricks","minecraft:deepslate","minecraft:cobbled_deepslate","minecraft:polished_deepslate","minecraft:deepslate_bricks","minecraft:deepslate_tiles","minecraft:chiseled_deepslate","minecraft:granite","minecraft:polished_granite","minecraft:diorite","minecraft:polished_diorite","minecraft:andesite","minecraft:polished_andesite","minecraft:calcite","minecraft:dripstone_block","minecraft:bricks","minecraft:mud_bricks","minecraft:paqueteed_mud","minecraft:obsidian"]},{"id":"Sala_bau_4_todas_Maderas","num":4,"category":"Salas_baus","titlePt":"Sala de Cofres: todas las Maderas, Troncos y Tablas Nobres","subtitlePt":"22 Columnas (220 Cofres Dobles): Roble, Abeto, Abedul, Jungla, Acácia, Oscuro, Mangue, Cerezo y Bambú","icon":"textures/blocks/log_oak","color":"§6","javaTriggerId":124,"items":["minecraft:oak_log","minecraft:oak_planks","minecraft:spruce_log","minecraft:spruce_planks","minecraft:birch_log","minecraft:birch_planks","minecraft:jungle_log","minecraft:jungle_planks","minecraft:acacia_log","minecraft:acacia_planks","minecraft:dark_oak_log","minecraft:dark_oak_planks","minecraft:mangrove_log","minecraft:mangrove_planks","minecraft:cherry_log","minecraft:cherry_planks","minecraft:bamboo_block","minecraft:bamboo_planks","minecraft:bamboo_mosaic","minecraft:crimson_stem","minecraft:crimson_planks","minecraft:warped_stem","minecraft:warped_planks","minecraft:pale_oak_planks"]},{"id":"Sala_bau_5_Concretos_16_Colores","num":5,"category":"Salas_baus","titlePt":"Sala de Cofres: Concretos y Cementos das 16 Colores","subtitlePt":"24 Columnas (240 Cofres Dobles): todas las 16 Colores de Concreto Sólido más 8 Polvos de Cemento principais","icon":"textures/items/dye_powder_cyan","color":"§3","javaTriggerId":125,"items":["minecraft:white_concrete","minecraft:light_gray_concrete","minecraft:gray_concrete","minecraft:black_concrete","minecraft:brown_concrete","minecraft:red_concrete","minecraft:orange_concrete","minecraft:yellow_concrete","minecraft:lime_concrete","minecraft:green_concrete","minecraft:cyan_concrete","minecraft:light_blue_concrete","minecraft:blue_concrete","minecraft:purple_concrete","minecraft:magenta_concrete","minecraft:pink_concrete","minecraft:white_concrete_powder","minecraft:black_concrete_powder","minecraft:red_concrete_powder","minecraft:yellow_concrete_powder","minecraft:lime_concrete_powder","minecraft:cyan_concrete_powder","minecraft:blue_concrete_powder","minecraft:purple_concrete_powder"]},{"id":"Sala_bau_6_las_Alfombras_16_Colores","num":6,"category":"Salas_baus","titlePt":"Sala de Cofres: Lanas, Alfombras y Tintes das 16 Colores","subtitlePt":"24 Columnas (240 Cofres Dobles): todas las 16 Lanas Coloridas más Alfombras y Tintes para decoração","icon":"textures/items/shears","color":"§d","javaTriggerId":126,"items":["minecraft:white_wool","minecraft:light_gray_wool","minecraft:gray_wool","minecraft:black_wool","minecraft:brown_wool","minecraft:red_wool","minecraft:orange_wool","minecraft:yellow_wool","minecraft:lime_wool","minecraft:green_wool","minecraft:cyan_wool","minecraft:light_blue_wool","minecraft:blue_wool","minecraft:purple_wool","minecraft:magenta_wool","minecraft:pink_wool","minecraft:white_carpet","minecraft:red_carpet","minecraft:black_carpet","minecraft:cyan_carpet","minecraft:white_dye","minecraft:black_dye","minecraft:red_dye","minecraft:blue_dye"]},{"id":"Sala_bau_7_Cristals_Terracotas_16_Colores","num":7,"category":"Salas_baus","titlePt":"Sala de Cofres: Cristals Coloridos, Cristal Fosco y Terracotas","subtitlePt":"24 Columnas (240 Cofres Dobles): Cristal Transparente, Cristal Fosco y todas las 16 Colores de Cristal y Terracota","icon":"textures/blocks/glass","color":"§b","javaTriggerId":127,"items":["minecraft:glass","minecraft:tinted_glass","minecraft:glass_pane","minecraft:white_stained_glass","minecraft:light_gray_stained_glass","minecraft:gray_stained_glass","minecraft:black_stained_glass","minecraft:brown_stained_glass","minecraft:red_stained_glass","minecraft:orange_stained_glass","minecraft:yellow_stained_glass","minecraft:lime_stained_glass","minecraft:green_stained_glass","minecraft:cyan_stained_glass","minecraft:light_blue_stained_glass","minecraft:blue_stained_glass","minecraft:purple_stained_glass","minecraft:magenta_stained_glass","minecraft:pink_stained_glass","minecraft:terracotta","minecraft:white_terracotta","minecraft:red_terracotta","minecraft:yellow_terracotta","minecraft:cyan_terracotta"]},{"id":"Sala_bau_8_iluminacao_suprema","num":8,"category":"Salas_baus","titlePt":"Sala de Cofres: Iluminación Suprema (Lanternas, Luzes de Sapo y Velas)","subtitlePt":"20 Columnas (200 Cofres Dobles): Linterna marina, Piedra Luminosa, Cogubrilho, 3 Luzes de Sapo y Lâmpadas","icon":"textures/blocks/sea_lantern","color":"§y","javaTriggerId":128,"items":["minecraft:sea_lantern","minecraft:glowstone","minecraft:shroomlight","minecraft:ochre_froglight","minecraft:verdant_froglight","minecraft:pearlescent_froglight","minecraft:lantern","minecraft:soul_lantern","minecraft:end_rod","minecraft:Redstone_lamp","minecraft:copper_bulb","minecraft:torch","minecraft:soul_torch","minecraft:campfire","minecraft:soul_campfire","minecraft:jack_o_lantern","minecraft:beacon","minecraft:conduit","minecraft:candle","minecraft:white_candle"]},{"id":"Sala_bau_9_Redstone_crafter_121","num":9,"category":"Salas_baus","titlePt":"Sala de Cofres: Redstone Avançada, Sensores Sculk y Crafter 1.21","subtitlePt":"24 Columnas (240 Cofres Dobles): Crafter 1.21, Pistones, Observadores, Tolvas, Comparadores y Sensores Sculk","icon":"textures/items/Redstone_dust","color":"§c","javaTriggerId":129,"items":["minecraft:Redstone","minecraft:Redstone_block","minecraft:Redstone_torch","minecraft:repeater","minecraft:comparator","minecraft:piston","minecraft:sticky_piston","minecraft:slime","minecraft:honey_block","minecraft:observer","minecraft:hopper","minecraft:dropper","minecraft:dispenser","minecraft:crafter","minecraft:target","minecraft:daylight_detector","minecraft:sculk_sensor","minecraft:calibrated_sculk_sensor","minecraft:lectern","minecraft:Redstone_lamp","minecraft:lever","minecraft:stone_button","minecraft:note_block","minecraft:tnt"]},{"id":"Sala_bau_10_Rieles_logistica","num":10,"category":"Salas_baus","titlePt":"Sala de Cofres: Hierrovia, Rieles Elétricos, Botes y Logística","subtitlePt":"18 Columnas (180 Cofres Dobles): Rieles Elétricos, Detectores, Ativadores, Vagonetas, Tolvas y Hielo Azul","icon":"textures/items/minecart_normal","color":"§6","javaTriggerId":130,"items":["minecraft:powered_rail","minecraft:rail","minecraft:detector_rail","minecraft:activator_rail","minecraft:Redstone_block","minecraft:Redstone_torch","minecraft:lever","minecraft:blue_ice","minecraft:paqueteed_ice","minecraft:hopper","minecraft:chest","minecraft:barrel","minecraft:scaffolding","minecraft:ladder","minecraft:lead","minecraft:name_tag","minecraft:saddle","minecraft:carrot_on_a_stick"]},{"id":"Sala_bau_11_agricultura_botanica","num":11,"category":"Salas_baus","titlePt":"Sala de Cofres: Agricultura, Sementes, Flores Raras y Botânica","subtitlePt":"24 Columnas (240 Cofres Dobles): Farinha de Osso, Sementes, Mudas, Flores Ancestrais, Mel y Bagas","icon":"textures/items/wheat","color":"§a","javaTriggerId":131,"items":["minecraft:bone_meal","minecraft:bone_block","minecraft:wheat","minecraft:wheat_seeds","minecraft:carrot","minecraft:potato","minecraft:beetroot","minecraft:melon_slice","minecraft:pumpkin","minecraft:sugar_cane","minecraft:bamboo","minecraft:cactus","minecraft:cocoa_beans","minecraft:sweet_berries","minecraft:glow_berries","minecraft:nether_wart","minecraft:chorus_fruit","minecraft:torchflower","minecraft:pitcher_plant","minecraft:wither_rose","minecraft:spore_blossom","minecraft:cherry_sapling","minecraft:oak_sapling","minecraft:spruce_sapling"]},{"id":"Sala_bau_12_banquete_culinaria","num":12,"category":"Salas_baus","titlePt":"Sala de Cofres: Banquete Imperial, Manzanas Encantadas y Culinária","subtitlePt":"20 Columnas (200 Cofres Dobles): Manzanas Douradas Encantadas (Notch), Cenouras Douradas, Carnes y Tortas","icon":"textures/items/apple_golden","color":"§6","javaTriggerId":132,"items":["minecraft:enchanted_golden_apple","minecraft:golden_apple","minecraft:golden_carrot","minecraft:cooked_beef","minecraft:cooked_porkchop","minecraft:cooked_mutton","minecraft:cooked_chicken","minecraft:cooked_salmon","minecraft:cooked_cod","minecraft:baked_potato","minecraft:bread","minecraft:pumpkin_pie","minecraft:cookie","minecraft:honey_bottle","minecraft:dried_kelp_block","minecraft:hay_block","minecraft:glistering_melon_slice","minecraft:sugar","minecraft:egg","minecraft:chorus_fruit"]},{"id":"Sala_bau_13_alquimia_pocoes","num":13,"category":"Salas_baus","titlePt":"Sala de Cofres: Alquimia Suprema y Ingredientes de Pociones","subtitlePt":"22 Columnas (220 Cofres Dobles): Polvo de blaze, Fungo do Nether, Lágrima de ghast, Bafo de Dragão y Soportes","icon":"textures/items/brewing_stand","color":"§d","javaTriggerId":133,"items":["minecraft:brewing_stand","minecraft:cauldron","minecraft:glass_bottle","minecraft:blaze_powder","minecraft:blaze_rod","minecraft:nether_wart","minecraft:Redstone","minecraft:glowstone_dust","minecraft:gunpowder","minecraft:dragon_breath","minecraft:fermented_spider_eye","minecraft:spider_eye","minecraft:ghast_tear","minecraft:magma_cream","minecraft:sugar","minecraft:glistering_melon_slice","minecraft:golden_carrot","minecraft:rabbit_foot","minecraft:phantom_membrane","minecraft:pufferfish","minecraft:turtle_scute","minecraft:breeze_rod"]},{"id":"Sala_bau_14_Plantillas_herrería","num":14,"category":"Salas_baus","titlePt":"Sala de Cofres: todos los 19 Plantillas de herrería y Minerais de Cor","subtitlePt":"24 Columnas (240 Cofres Dobles): todos los 18 Plantillas de Armadura + Upgrade Netherita + Minerais de Cor","icon":"textures/items/netherite_upgrade_smithing_template","color":"§5","javaTriggerId":134,"items":["minecraft:netherite_upgrade_smithing_template","minecraft:silence_armor_trim_smithing_template","minecraft:ward_armor_trim_smithing_template","minecraft:spire_armor_trim_smithing_template","minecraft:eye_armor_trim_smithing_template","minecraft:vex_armor_trim_smithing_template","minecraft:snout_armor_trim_smithing_template","minecraft:rib_armor_trim_smithing_template","minecraft:tide_armor_trim_smithing_template","minecraft:wild_armor_trim_smithing_template","minecraft:dune_armor_trim_smithing_template","minecraft:sentry_armor_trim_smithing_template","minecraft:coast_armor_trim_smithing_template","minecraft:wayfinder_armor_trim_smithing_template","minecraft:shaper_armor_trim_smithing_template","minecraft:raiser_armor_trim_smithing_template","minecraft:host_armor_trim_smithing_template","minecraft:flow_armor_trim_smithing_template","minecraft:bolt_armor_trim_smithing_template","minecraft:smithing_table","minecraft:diamond","minecraft:netherite_ingot","minecraft:emerald","minecraft:amethyst_shard"]},{"id":"Sala_bau_15_Camaras_provacao_121","num":15,"category":"Salas_baus","titlePt":"Sala de Cofres: TesOros das Cámaras de Prueba 1.21","subtitlePt":"18 Columnas (180 Cofres Dobles): Chaves Ominosas, Núcleos Pesados, Cargas de Vento, Varas de Breeze y Cofres","icon":"textures/items/wind_charge","color":"§b","javaTriggerId":135,"items":["minecraft:heavy_core","minecraft:breeze_rod","minecraft:wind_charge","minecraft:ominous_trial_key","minecraft:trial_key","minecraft:ominous_bottle","minecraft:flow_armor_trim_smithing_template","minecraft:bolt_armor_trim_smithing_template","minecraft:flow_pottery_sherd","minecraft:guster_pottery_sherd","minecraft:scrape_pottery_sherd","minecraft:crafter","minecraft:copper_bulb","minecraft:chiseled_tuff_bricks","minecraft:enchanted_golden_apple","minecraft:emerald_block","minecraft:diamond_block","minecraft:golden_carrot"]},{"id":"Sala_bau_16_arsenal_nether","num":16,"category":"Salas_baus","titlePt":"Sala de Cofres: Império do Nether (Piedra negra, Basalto y Cuarzo)","subtitlePt":"24 Columnas (240 Cofres Dobles): Piedra negra Dourada, Ladrillos del Nether, Cuarzo Liso, Obsidiana Chorona y Âncoras","icon":"textures/items/nether_star","color":"§4","javaTriggerId":136,"items":["minecraft:blackstone","minecraft:polished_blackstone","minecraft:polished_blackstone_bricks","minecraft:chiseled_polished_blackstone","minecraft:gilded_blackstone","minecraft:basalt","minecraft:polished_basalt","minecraft:smooth_basalt","minecraft:nether_bricks","minecraft:red_nether_bricks","minecraft:chiseled_nether_bricks","minecraft:quartz_block","minecraft:smooth_quartz","minecraft:quartz_bricks","minecraft:chiseled_quartz_block","minecraft:quartz_pillar","minecraft:crying_obsidian","minecraft:obsidian","minecraft:respawn_anchor","minecraft:glowstone","minecraft:shroomlight","minecraft:magma","minecraft:soul_sand","minecraft:soul_soil"]},{"id":"Sala_bau_17_tesOros_the_end","num":17,"category":"Salas_baus","titlePt":"Sala de Cofres: Galáxia The End (Purpur, Perlas, Foguetes y Dragão)","subtitlePt":"18 Columnas (180 Cofres Dobles): Bloques de Purpur, Ladrillos do End, Lâmpadas do End, Perlas, Ojos y Foguetes","icon":"textures/items/ender_eye","color":"§d","javaTriggerId":137,"items":["minecraft:end_stone","minecraft:end_stone_bricks","minecraft:purpur_block","minecraft:purpur_pillar","minecraft:end_rod","minecraft:ender_chest","minecraft:ender_pearl","minecraft:ender_eye","minecraft:shulker_shell","minecraft:dragon_breath","minecraft:dragon_egg","minecraft:dragon_head","minecraft:chorus_fruit","minecraft:popped_chorus_fruit","minecraft:firework_rocket","minecraft:phantom_membrane","minecraft:obsidian","minecraft:end_crystal"]},{"id":"Sala_bau_18_monumento_oceanico","num":18,"category":"Salas_baus","titlePt":"Sala de Cofres: Monumento Oceânico (Prismarina, Corales y Esponjas)","subtitlePt":"20 Columnas (200 Cofres Dobles): Ladrillos de Prismarina, Lanternas do Mar, Esponjas Secas, Conduítes y Corales","icon":"textures/items/heart_of_the_sea","color":"§3","javaTriggerId":138,"items":["minecraft:prismarine","minecraft:prismarine_bricks","minecraft:dark_prismarine","minecraft:sea_lantern","minecraft:sponge","minecraft:conduit","minecraft:heart_of_the_sea","minecraft:nautilus_shell","minecraft:prismarine_shard","minecraft:prismarine_crystals","minecraft:turtle_scute","minecraft:sea_pickle","minecraft:tube_coral_block","minecraft:brain_coral_block","minecraft:bubble_coral_block","minecraft:fire_coral_block","minecraft:horn_coral_block","minecraft:kelp","minecraft:dried_kelp_block","minecraft:ice"]},{"id":"Sala_bau_19_profundezas_sculk","num":19,"category":"Salas_baus","titlePt":"Sala de Cofres: Ciudad antigua (Sculk, Fragmentos de Eco y Amatista)","subtitlePt":"18 Columnas (180 Cofres Dobles): Bloques de Sculk, Catalisadores, Sensores Calibrados, Eco y Amatista","icon":"textures/items/echo_shard","color":"§3","javaTriggerId":139,"items":["minecraft:sculk","minecraft:sculk_catalyst","minecraft:sculk_sensor","minecraft:calibrated_sculk_sensor","minecraft:sculk_shrieker","minecraft:sculk_vein","minecraft:echo_shard","minecraft:recovery_compass","minecraft:disc_fragment_5","minecraft:amethyst_block","minecraft:amethyst_shard","minecraft:amethyst_cluster","minecraft:tinted_glass","minecraft:deepslate_tiles","minecraft:polished_deepslate","minecraft:chiseled_deepslate","minecraft:soul_lantern","minecraft:experience_bottle"]},{"id":"Sala_bau_20_Mesas_aldeoes","num":20,"category":"Salas_baus","titlePt":"Sala de Cofres: todas las Mesas de Profissão y Utilidades de Base","subtitlePt":"22 Columnas (220 Cofres Dobles): todas las 13 Mesas de aldeanos, Yunques, Mesas de Encantamiento y Cofres do Fim","icon":"textures/blocks/crafting_table_top","color":"§y","javaTriggerId":140,"items":["minecraft:crafting_table","minecraft:crafter","minecraft:enchanting_table","minecraft:anvil","minecraft:grindstone","minecraft:smithing_table","minecraft:loom","minecraft:cartography_table","minecraft:fletching_table","minecraft:stonecutter_block","minecraft:lectern","minecraft:composter","minecraft:barrel","minecraft:smoker","minecraft:blast_furnace","minecraft:furnace","minecraft:brewing_stand","minecraft:cauldron","minecraft:bell","minecraft:ender_chest","minecraft:chest","minecraft:bookshelf"]}];
-const EXPANSION_20_SALAS_ESPECIAIS_LIST = [{"id":"Sala_esp_1_Salao_real_trono","num":1,"category":"Salas_especiais","titlePt":"SaLanao Real do Trono Imperial y Cofre da Coroa (19x9x19)","subtitlePt":"Alfombra real, pilares monumentais, trono dourado elevado y 4 Cofres da coroa con tesOros","icon":"textures/items/gold_ingot","color":"§6","javaTriggerId":141,"layoutDimensions":"19x9x19"},{"id":"Sala_esp_2_catedral_encantamentos","num":2,"category":"Salas_especiais","titlePt":"Catedral Imperial de Encantamientos y Yunques (17x9x17)","subtitlePt":"Altar central Nivel 30 con 30 estantes, 8 Yunques, Afiladoras y Cofres de Lapislázuli y XP","icon":"textures/items/book_enchanted","color":"§d","javaTriggerId":142,"layoutDimensions":"17x9x17"},{"id":"Sala_esp_3_laboratorio_alquimia","num":3,"category":"Salas_especiais","titlePt":"Laboratorio Mestre de Alquimia y Pociones (17x8x17)","subtitlePt":"12 Mesas de suporte de Pociones, Calderos de água y Cofres con todos los ingredientes","icon":"textures/items/brewing_stand","color":"§5","javaTriggerId":143,"layoutDimensions":"17x8x17"},{"id":"Sala_esp_4_Sala_comando_mapas","num":4,"category":"Salas_especiais","titlePt":"Sala de Comando Tático, Cartografia y Bússolas (17x8x17)","subtitlePt":"Mesa estratégica central 5x5, Mesas de cartografia, magnetitas y Cofres de exploração","icon":"textures/items/map_filled","color":"§b","javaTriggerId":144,"layoutDimensions":"17x8x17"},{"id":"Sala_esp_5_museu_reliquias","num":5,"category":"Salas_especiais","titlePt":"Museu Real de Relíquias, Trofeos y Fragmentos de cerámica (19x9x19)","subtitlePt":"8 pedestais de Cristal iluminados con Huevo de dragón, Estrela do Nether, Núcleo y Cabeças","icon":"textures/items/nether_star","color":"§y","javaTriggerId":145,"layoutDimensions":"19x9x19"},{"id":"Sala_esp_6_galeria_Armaduras","num":6,"category":"Salas_especiais","titlePt":"Galeria Imperial de Armaduras y Plantillas de herrería (19x8x15)","subtitlePt":"10 pedestais de exposición, Mesas de herrería y Cofres repletos de Plantillas y Netherita","icon":"textures/items/netherite_chestplate","color":"§6","javaTriggerId":146,"layoutDimensions":"19x8x15"},{"id":"Sala_esp_7_Cofre_Obsidiana_netherita","num":7,"category":"Salas_especiais","titlePt":"Cofre Bancário Blindado de Obsidiana y Netherita (15x8x15)","subtitlePt":"Paredes duplas anti-explosão con 12 Cofres Dobles de Lingotes de Netherita, Diamante y Esmeralda","icon":"textures/items/netherite_ingot","color":"§3","javaTriggerId":147,"layoutDimensions":"15x8x15"},{"id":"Sala_esp_8_estacao_Hierroviaria","num":8,"category":"Salas_especiais","titlePt":"Estação Hierroviária Central con 4 Plataformas (21x8x17)","subtitlePt":"4 linhas de embarque con Rieles elétricos ativados y Cofres de Vagonetas y logística","icon":"textures/items/minecart_normal","color":"§6","javaTriggerId":148,"layoutDimensions":"21x8x17"},{"id":"Sala_esp_9_santuario_portais","num":9,"category":"Salas_especiais","titlePt":"Santuario Dimensional de Portal do Nether y Âncoras (17x10x17)","subtitlePt":"Portal monumental 5x6 de Obsidiana, Cofres do fim, âncoras de renasCemento y pederneiras","icon":"textures/items/flint_and_steel","color":"§5","javaTriggerId":149,"layoutDimensions":"17x10x17"},{"id":"Sala_esp_10_estufa_botanica_abelhas","num":10,"category":"Salas_especiais","titlePt":"Invernadero botánico Subterrânea con Lavouras y Colmeias (19x8x19)","subtitlePt":"Canteiros irrigados já plantados, colmeias de abelhas, Flores raras y Cofres agrícolas","icon":"textures/items/wheat","color":"§a","javaTriggerId":150,"layoutDimensions":"19x8x19"},{"id":"Sala_esp_11_panteao_olimpico_beacons","num":11,"category":"Salas_especiais","titlePt":"Panteão Olímpico con Fonte Central y 4 Sinalizadores (19x10x19)","subtitlePt":"4 Altares de Esmeralda con Beacons ativos, fonte luminosa central y Cofres divinos","icon":"textures/items/emerald","color":"§b","javaTriggerId":151,"layoutDimensions":"19x10x19"},{"id":"Sala_esp_12_arena_gladiador_treino","num":12,"category":"Salas_especiais","titlePt":"Arena de Treinamento de Combate y Tiro ao Alvo (21x8x21)","subtitlePt":"Alvos de Redstone con lâmpadas indicadoras, bonecos de treino y Cofres de armas y flechas","icon":"textures/items/bow_standby","color":"§c","javaTriggerId":152,"layoutDimensions":"21x8x21"},{"id":"Sala_esp_13_biblioteca_dois_andares","num":13,"category":"Salas_especiais","titlePt":"Grande Biblioteca Imperial de Dois Andares (17x10x17)","subtitlePt":"Mezanino superior con Escaleras, 160 estantes de Libros, leiTroncois y Cofres de Encantamientos","icon":"textures/items/book_writable","color":"§6","javaTriggerId":153,"layoutDimensions":"17x10x17"},{"id":"Sala_esp_14_oficina_crafter_121","num":14,"category":"Salas_especiais","titlePt":"Oficina Mecânica de Crafters y Automatización 1.21 (17x8x17)","subtitlePt":"Mesas automáticas Crafter 1.21 con Tolvas, lâmpadas de Cobre y Cofres de Redstone","icon":"textures/items/comparator","color":"§c","javaTriggerId":154,"layoutDimensions":"17x8x17"},{"id":"Sala_esp_15_Salao_banquete_imperial","num":15,"category":"Salas_especiais","titlePt":"SaLanao de Banquete Imperial y Cozinha Real (19x8x15)","subtitlePt":"Longa mesa real decorada, bateria de defumadores con Combustible y Cofres de Manzanas Notch","icon":"textures/items/carrot_golden","color":"§y","javaTriggerId":155,"layoutDimensions":"19x8x15"},{"id":"Sala_esp_16_observatorio_astronomico","num":16,"category":"Salas_especiais","titlePt":"Observatório Astronômico con Cúpula de Cristal (17x11x17)","subtitlePt":"Abóbada celeste panorâmica de Cristal, Catalejos de Amatista y Cofres de foguetes y élitros","icon":"textures/items/spyglass","color":"§b","javaTriggerId":156,"layoutDimensions":"17x11x17"},{"id":"Sala_esp_17_santuario_aquatico_conduite","num":17,"category":"Salas_especiais","titlePt":"Santuario Aquático Panorâmico con Conduíte Ativo (17x9x17)","subtitlePt":"Tanque central de Prismarina y Cristal con Conduíte ativo, axolotes y Cofres oceânicos","icon":"textures/items/heart_of_the_sea","color":"§3","javaTriggerId":157,"layoutDimensions":"17x9x17"},{"id":"Sala_esp_18_quartel_guardioes_golems","num":18,"category":"Salas_especiais","titlePt":"Quartel Militar con 6 Golens de Hierro y Arsenal (19x8x17)","subtitlePt":"Guarnição protegida por 6 Golens de Hierro blindados, sinos de alarme y Cofres de defesa","icon":"textures/items/iron_chestplate","color":"§f","javaTriggerId":158,"layoutDimensions":"19x8x17"},{"id":"Sala_esp_19_doca_nautica_pesca","num":19,"category":"Salas_especiais","titlePt":"Pavilhão Náutico de Pesca con Lago Interno (19x8x17)","subtitlePt":"Píer coberto con piscina de Pesca iluminada, barris y Cofres de varas encantadas y tesOros","icon":"textures/items/fishing_rod_uncast","color":"§3","javaTriggerId":159,"layoutDimensions":"19x8x17"},{"id":"Sala_esp_20_complexo_cidadela_4_alas","num":20,"category":"Salas_especiais","titlePt":"Mega Complexo Imperial 4 Alas Conectadas (25x9x25)","subtitlePt":"Rotunda central con Beacon + Ala de Cofres + Ala de Encantamientos + Ala de Fornalhas + Ala de Alquimia","icon":"textures/items/totem","color":"§6","javaTriggerId":160,"layoutDimensions":"25x9x25"}];
+const EXPANSION_20_COISAS_LIST = [{"id":"coisa_1_armadura_Esmeralda","num":1,"category":"coisas","titlePt":"Conjunto Real de Netherita con Molde Esmeralda","subtitlePt":"4 peças encantadas no máximo con Plantilla del Silencio en Esmeralda","icon":"textures/items/emerald","color":"§a","javaTriggerId":61},{"id":"coisa_2_armadura_rubi","num":2,"category":"coisas","titlePt":"Conjunto Imperial de Netherita con Molde Redstone","subtitlePt":"4 peças encantadas no máximo con molde Ojo en Rojo rubi","icon":"textures/items/Redstone_dust","color":"§c","javaTriggerId":62},{"id":"coisa_3_clava_zeus","num":3,"category":"coisas","titlePt":"Clava Celeste 1.21 (Densidade V y Explosão de Vento III)","subtitlePt":"Clava oficial encantada no máximo con 64 cargas de vento","icon":"textures/items/wind_charge","color":"§b","javaTriggerId":63},{"id":"coisa_4_tridente_poseidon","num":4,"category":"coisas","titlePt":"Dupla de Tridentes de Poseidon (Lealdade y Correnteza)","subtitlePt":"Entrega 1 tridente con Canalização y 1 tridente con Correnteza III","icon":"textures/items/trident","color":"§3","javaTriggerId":64},{"id":"coisa_5_Arco_Ballesta_apolo","num":5,"category":"coisas","titlePt":"Arco Solar de Apolo y Ballesta Metralhadora Tripla","subtitlePt":"Fuerza V, Chama, Infinidade, Rajada y 128 foguetes de estrela","icon":"textures/items/bow_standby","color":"§6","javaTriggerId":65},{"id":"coisa_6_kit_pescador_abissal","num":6,"category":"coisas","titlePt":"Vara de Pesca Abissal y BArco con Baú de Suministros","subtitlePt":"Sorte do Mar III, Isca III, Conduíte y Corazón del mar (64x)","icon":"textures/items/fishing_rod_uncast","color":"§b","javaTriggerId":66},{"id":"coisa_7_kit_voo_infinito","num":7,"category":"coisas","titlePt":"Par de Élitros Imperiais y 320 Foguetes de Voo Longo","subtitlePt":"2 Élitros con Irrompibilidad III y Reparación más 5 Paquetes de foguetes","icon":"textures/items/elytra","color":"§d","javaTriggerId":67},{"id":"coisa_8_kit_camera_julgar","num":8,"category":"coisas","titlePt":"Baú das Cámaras de Prueba 1.21 (Chaves y Núcleos)","subtitlePt":"64 Chaves Sinistras, 64 Núcleos Pesados, Cofres y Plantillas 1.21","icon":"textures/items/trial_key","color":"§6","javaTriggerId":68},{"id":"coisa_9_kit_jardim_raro","num":9,"category":"coisas","titlePt":"Invernadero botánico de Plantas Raras y Flores Ancestrais","subtitlePt":"Rosa do Wither, Plantorrocha, Flor de Esporos, Cerezo y Mel","icon":"textures/items/flower_pot","color":"§2","javaTriggerId":69},{"id":"coisa_10_esquadrao_golems","num":10,"category":"coisas","titlePt":"Patrulha de 4 Golens de Hierro Blindados","subtitlePt":"Invoca 4 Golens de Hierro con Resistência III y Fuerza II","icon":"textures/items/iron_ingot","color":"§f","javaTriggerId":70},{"id":"coisa_11_esquadrao_allays","num":11,"category":"coisas","titlePt":"Esquadrão de 6 Allays Coletores con Bloques Musicais","subtitlePt":"Invoca 6 Allays coletores con fragmentos de Amatista y jukebox","icon":"textures/items/amethyst_shard","color":"§b","javaTriggerId":71},{"id":"coisa_12_aquario_axolotes","num":12,"category":"coisas","titlePt":"Aquário Cristalino con 5 Axolotes ProTechores","subtitlePt":"Constrói tanque de Cristal iluminado con 5 axolotes y Cubos tropicais","icon":"textures/items/bucket_axolotl","color":"§d","javaTriggerId":72},{"id":"coisa_13_caravana_camelos","num":13,"category":"coisas","titlePt":"Dupla de Camelos Reais de 2 Lugares y Lhamas de Carga","subtitlePt":"Invoca 2 camelos velozes con sela, Alfombras y Cofres de viagem","icon":"textures/items/saddle","color":"§e","javaTriggerId":73},{"id":"coisa_14_torre_vigia_arqueiro","num":14,"category":"coisas","titlePt":"Torre de Vigia Medieval de 3 Andares Pronta","subtitlePt":"Constrói torre de Ladrillos y Pizarra con Escaleras, sino y baú tático","icon":"textures/items/bell","color":"§7","javaTriggerId":74},{"id":"coisa_15_ponte_automatica","num":15,"category":"coisas","titlePt":"Ponte Imperial Iluminada de 40 Bloques à frente","subtitlePt":"Estende passarela segura de Cuarzo y lanternas sobre rios ou lava","icon":"textures/items/quartz","color":"§f","javaTriggerId":75},{"id":"coisa_16_elevador_agua","num":16,"category":"coisas","titlePt":"Elevador Hidráulico Duplo (Arena de almas y Magma)","subtitlePt":"Cria tubo de Cristal vertical de 25 Bloques para subir y descer rápido","icon":"textures/items/bucket_water","color":"§b","javaTriggerId":76},{"id":"coisa_17_piramide_beacon_4x","num":17,"category":"coisas","titlePt":"Pirâmide de 4 Sinalizadores (Beacons) en Bloque de Esmeralda","subtitlePt":"Constrói base 11x11 maciça de Esmeralda con 4 sinalizadores no topo","icon":"textures/items/emerald","color":"§a","javaTriggerId":77},{"id":"coisa_18_estacao_herrería_18","num":18,"category":"coisas","titlePt":"Ateliê de herrería Real con 18 Soportes de Armadura","subtitlePt":"SaLanao iluminado con Mesas de herrería, Yunques y baú de Plantillas","icon":"textures/items/armor_stand","color":"§6","javaTriggerId":78},{"id":"coisa_19_cupula_submarina","num":19,"category":"coisas","titlePt":"Domo Subaquático de Cristal 11x11 Drenado con Conduíte","subtitlePt":"Cria esfera de Cristal seca debaixo d’água con oxigênio y Mesas","icon":"textures/items/heartofthesea_closed","color":"§3","javaTriggerId":79},{"id":"coisa_20_Cofre_emergencia_netherite","num":20,"category":"coisas","titlePt":"Cápsula de Suministros Supremos (Totens, Manzanas y Bloques)","subtitlePt":"Gera Cofre doble blindado con 18 tipos de riquezas y Objetos de emergência","icon":"textures/items/totem","color":"§e","javaTriggerId":80}];
+const EXPANSION_20_FUNCS_LIST = [{"id":"func_1_auto_totem","num":1,"category":"funcionalidades","titlePt":"Auto-Totem Inteligente na mano Secundária","subtitlePt":"Mantém siempre un Totem da Imortalidade equipado na mano secundária","icon":"textures/items/totem","color":"§e","javaTriggerId":81},{"id":"func_2_escudo_refletor","num":2,"category":"funcionalidades","titlePt":"Aura RefleTronco de Espinas Divinos (Raio 10m)","subtitlePt":"Causa daño automático y empurra monstros que se aproximam de Tú","icon":"textures/items/shield","color":"§b","javaTriggerId":82},{"id":"func_3_passo_gelo","num":3,"category":"funcionalidades","titlePt":"Passos Congelantes automáticos Sobre a Água","subtitlePt":"Congela a água sob seus pés permitindo caminhar sobre oceanos","icon":"textures/items/potion_bottle_waterBreathing","color":"§3","javaTriggerId":83},{"id":"func_4_passo_Basalto_lava","num":4,"category":"funcionalidades","titlePt":"Passos de Obsidiana Sobre Lagos de Lava","subtitlePt":"Solidifica lava ao redor de tus pés en Basalto seguro no Nether","icon":"textures/items/bucket_lava","color":"§6","javaTriggerId":84},{"id":"func_5_colheita_automatica","num":5,"category":"funcionalidades","titlePt":"Aura de Colheita y Replante Agrícola (Raio 8m)","subtitlePt":"Fertiliza y faz crescer plantações ao tu redor automáticamente","icon":"textures/items/wheat","color":"§a","javaTriggerId":85},{"id":"func_6_fundicao_inventario","num":6,"category":"funcionalidades","titlePt":"Horno de Bolso: Fundir Todo o Inventario en 1 Haz clic","subtitlePt":"Converte Hierro, Oro y Cobre brutos, Arena y carnes cruas en el Inventario","icon":"textures/items/blaze_powder","color":"§6","javaTriggerId":86},{"id":"func_7_descompactador_Bloques","num":7,"category":"funcionalidades","titlePt":"Descompactador instantáneo de Bloques Minerais (1 -> 9)","subtitlePt":"Converte Bloques de Diamante, Hierro, Oro y Esmeralda en 9 unidades","icon":"textures/items/diamond","color":"§b","javaTriggerId":87},{"id":"func_8_auto_alimentador","num":8,"category":"funcionalidades","titlePt":"Nutrição automática permanente (Zero Fome)","subtitlePt":"MoniTronco y preenche tu barra de fome y saturação a cada segundo","icon":"textures/items/carrot_golden","color":"§e","javaTriggerId":88},{"id":"func_9_detector_spawners","num":9,"category":"funcionalidades","titlePt":"Scanner Profundo de Spawners, Cofres y Detritos (Raio 24m)","subtitlePt":"Localiza y exibe coordenadas exatas de tesOros subterrâneos cercanos","icon":"textures/items/compass_item","color":"§d","javaTriggerId":89},{"id":"func_10_aspirador_xp_global","num":10,"category":"funcionalidades","titlePt":"Aspirador Global de Drops y Experiencia (Raio 48m)","subtitlePt":"Teleporta todos los Objetos caídos y esferas de XP num raio de 48 Bloques","icon":"textures/items/ender_pearl","color":"§a","javaTriggerId":90},{"id":"func_11_congelar_monstros","num":11,"category":"funcionalidades","titlePt":"Paralisador Temporal de Monstros Hostis (Raio 24m)","subtitlePt":"Aplica Lentidão 255 y Debilidad 255 en todos los inimigos cercanos","icon":"textures/items/clock_item","color":"§3","javaTriggerId":91},{"id":"func_12_cura_aliados_pets","num":12,"category":"funcionalidades","titlePt":"Bênção de Curación en Área para Amigos, aldeanos y Pets (20m)","subtitlePt":"Restaura Vida máxima y aplica Regeneración III y Resistência en aliados","icon":"textures/items/apple_golden","color":"§d","javaTriggerId":92},{"id":"func_13_auto_tocha_dinamica","num":13,"category":"funcionalidades","titlePt":"Trilha automática de Tochas ao Caminhar en Cavernas","subtitlePt":"Coloca una tocha automáticamente aos seus pés ao explorar áreas escuras","icon":"textures/items/glowstone_dust","color":"§e","javaTriggerId":93},{"id":"func_14_escavador_tunel_3x3","num":14,"category":"funcionalidades","titlePt":"Abredor de Túnel Iluminado 3x3x15 na Dirección de la mirada","subtitlePt":"Abre galeria de Minería 3x3 con piso firme y tochas nas paredes","icon":"textures/items/netherite_pickaxe","color":"§6","javaTriggerId":94},{"id":"func_15_escada_automatica_mina","num":15,"category":"funcionalidades","titlePt":"Construtor de Escadaria Segura até a Camada de Diamantes","subtitlePt":"Cria descida revestida con degraus y Iluminación por 20 Niveles à frente","icon":"textures/items/iron_pickaxe","color":"§b","javaTriggerId":95},{"id":"func_16_teleporte_superficie","num":16,"category":"funcionalidades","titlePt":"Evacuação Instantánea para el Topo da Superfície","subtitlePt":"Sobe al instante da caverna para el Bloquy más alto ao ar livre","icon":"textures/items/feather","color":"§f","javaTriggerId":96},{"id":"func_17_proTechor_queda_void","num":17,"category":"funcionalidades","titlePt":"guardada-Vidas automático Contra Queda Alta y vacío (Void)","subtitlePt":"Detecta queda livre perigosa y activa Caída lenta + plataforma de Cristal","icon":"textures/items/potion_bottle_slowFall","color":"§a","javaTriggerId":97},{"id":"func_18_conversor_Concreto","num":18,"category":"funcionalidades","titlePt":"Hidratador instantáneo de Cemento en Concreto en el Inventario","subtitlePt":"Transforma todo pó de Concreto das 16 Colores en Concreto sólido na hora","icon":"textures/items/bucket_water","color":"§3","javaTriggerId":98},{"id":"func_19_abastecedor_fornalhas","num":19,"category":"funcionalidades","titlePt":"Abastecedor automático de Fornalhas Próximas (Raio 12m)","subtitlePt":"Preenche todas las fornalhas ao redor con 64 Bloques de Carbón","icon":"textures/items/coal","color":"§8","javaTriggerId":99},{"id":"func_20_coletor_colmeias_la","num":20,"category":"funcionalidades","titlePt":"Tosquiador y Coletor automático de Lana y Mel (Raio 16m)","subtitlePt":"Coleta 64x Lanas coloridas y favos de mel de fazendas ao tu redor","icon":"textures/items/shears","color":"§e","javaTriggerId":100}];
+const EXPANSION_20_MELHS_LIST = [{"id":"melh_1_reparo_continuo","num":1,"category":"melhorias","titlePt":"Auto-Reparo Contínuo de Durabilidade en Tempo Real","subtitlePt":"Impede que cualquier Armadura ou Herramienta gaste durabilidade ao Usar","icon":"textures/items/anvil_top_damaged_0","color":"§a","javaTriggerId":101},{"id":"melh_2_ordenar_inventario","num":2,"category":"melhorias","titlePt":"Organizador y Empilhador da propia Inventario (Hotbar Intacta)","subtitlePt":"Une pilhas separadas y ordena Los espacios 9 a 35 en ordem alfabética","icon":"textures/items/chest_minecart","color":"§b","javaTriggerId":102},{"id":"melh_3_backup_inventario_bau","num":3,"category":"melhorias","titlePt":"Backup completo do Inventario en Cofre doble Seguro","subtitlePt":"guardada una cópia exata de toda a tu Inventario en un Cofre doble al lado","icon":"textures/items/ender_chest","color":"§d","javaTriggerId":103},{"id":"melh_4_otimizador_fps_antilag","num":4,"category":"melhorias","titlePt":"Otimizador Anti-Lag 60 FPS (Limpa Projeteis y Lixo no suelo)","subtitlePt":"Remove flechas presas, Botes abandonados y excesso de partículas","icon":"textures/items/comparator","color":"§a","javaTriggerId":104},{"id":"melh_5_ciclo_solar_fixo","num":5,"category":"melhorias","titlePt":"Trava de Sol Eterno y Cielo despejado sin Lluvia","subtitlePt":"Mantém o Mundo siempre iluminado ao Mediodía y cancela tempestades","icon":"textures/items/clock_item","color":"§e","javaTriggerId":105},{"id":"melh_6_protecao_anti_creeper","num":6,"category":"melhorias","titlePt":"Neutralizador automático de Creepers y Ghasts cercanos","subtitlePt":"Elimina Creepers prestes a explodir y bolas de Fuego de Ghast no ar","icon":"textures/items/gunpowder","color":"§2","javaTriggerId":106},{"id":"melh_7_purificador_maldicoes","num":7,"category":"melhorias","titlePt":"Removedor de Maldição do Elo y DesapareCemento","subtitlePt":"Limpa maldições de equipamentos mantendo todos los Encantamientos bons","icon":"textures/items/book_enchanted","color":"§d","javaTriggerId":107},{"id":"melh_8_upgrade_Diamante_netherite","num":8,"category":"melhorias","titlePt":"Conversor instantáneo de Equipamentos para Netherita","subtitlePt":"Evolui todas las suas peças de Diamante ou Hierro da Inventario para Netherita","icon":"textures/items/netherite_ingot","color":"§6","javaTriggerId":108},{"id":"melh_9_maximizador_encantamentos_inventario","num":9,"category":"melhorias","titlePt":"Maximizador Global de Encantamientos de Todo o Inventario","subtitlePt":"Aplica Irrompibilidad III y Reparación en todas las peças da tu Inventario","icon":"textures/items/experience_bottle","color":"§b","javaTriggerId":109},{"id":"melh_10_recarga_foguetes_flechas","num":10,"category":"melhorias","titlePt":"ReabasteCemento automático de Foguetes, Flechas y Perlas","subtitlePt":"completa para 64 unidades seus foguetes, flechas y Perlas do End","icon":"textures/items/firework_rocket","color":"§c","javaTriggerId":110},{"id":"melh_11_silenciador_wardens_phantoms","num":11,"category":"melhorias","titlePt":"Supressor automático de Phantoms y Wardens","subtitlePt":"Remove Phantoms do céu noturno y silencia ameaças nas Profundidades","icon":"textures/items/phantom_membrane","color":"§3","javaTriggerId":111},{"id":"melh_12_bussola_muerte_precisa","num":12,"category":"melhorias","titlePt":"Rastreador de Coordenadas de muerte y Base no Chat","subtitlePt":"Exibe relatório completo con distância até tu base y última muerte","icon":"textures/items/recovery_compass_item","color":"§b","javaTriggerId":112},{"id":"melh_13_auto_identificar_baus_12m","num":13,"category":"melhorias","titlePt":"Identificador en Massa de todos los Cofres cercanos (10m)","subtitlePt":"Coloca molduras brilhantes con el Objeto correspondente nos Cofres ao redor","icon":"textures/items/glow_item_frame","color":"§e","javaTriggerId":113},{"id":"melh_14_preenchedor_baus_64x","num":14,"category":"melhorias","titlePt":"Multiplicador de Baú Olhado (Preenche Los 54 espacios en 64x)","subtitlePt":"completa todos los espacios vazios do baú olhado con el primeiro Objeto dele","icon":"textures/items/shulker_shell","color":"§d","javaTriggerId":114},{"id":"melh_15_limpador_agua_esponja_30m","num":15,"category":"melhorias","titlePt":"Super Drenagem Oceânica Expandida (Raio 22 Bloques)","subtitlePt":"Seca grandes áreas de água, algas y Columnas de bolhas instantaneamente","icon":"textures/items/sponge","color":"§e","javaTriggerId":115},{"id":"melh_16_restaurador_grama_natureza","num":16,"category":"melhorias","titlePt":"Restaurador Paisagístico de Crateras y Terra (Raio 12m)","subtitlePt":"Converte terra nua y netherrack superficial ao redor en grama florida","icon":"textures/items/dye_powder_white","color":"§a","javaTriggerId":116},{"id":"melh_17_renovador_aldeoes_trocas","num":17,"category":"melhorias","titlePt":"Curación y Renovação de aldeanos cercanos + Herói da Vila V","subtitlePt":"Curación aldeanos num raio de 20m y activa desconto máximo nas trocas","icon":"textures/items/emerald","color":"§2","javaTriggerId":117},{"id":"melh_18_kit_tochas_lanternas_infinitas","num":18,"category":"melhorias","titlePt":"Suprimento de Iluminación Nobre (Lanternas do Mar y Tochas)","subtitlePt":"Entrega 256 Lanternas do Mar, 256 Cogubrilhos y 256 Tochas na hora","icon":"textures/items/glow_berries","color":"§6","javaTriggerId":118},{"id":"melh_19_hud_tatico_completo","num":19,"category":"melhorias","titlePt":"Painel de Diagnóstico Tático (Bioma, Luz, Durabilidade y XP)","subtitlePt":"Exibe resumo completo do tu personagem, efeitos y Mundo no chat","icon":"textures/items/spyglass","color":"§3","javaTriggerId":119},{"id":"melh_20_ativar_pacote_supremo_qol","num":20,"category":"melhorias","titlePt":"Activar todas las Melhorias de Qualidade de Vida en 1 Haz clic","subtitlePt":"Liga Auto-Reparo, Auto-Totem, Nutrição, Sol Fixo, Anti-Creeper y Ímã","icon":"textures/items/nether_star","color":"§a","javaTriggerId":120}];
+const EXPANSION_20_SALAS_BAUS_LIST = [{"id":"Sala_bau_1_minerios_preciosos","num":1,"category":"Salas_baus","titlePt":"Sala de Cofres: todos los Minerales, Lingotes y Bloques Preciosos","subtitlePt":"24 Columnas (240 Cofres Dobles): Diamante, Netherita, Esmeralda, Oro, Hierro, Cobre, Lapislázuli y Cuarzo","icon":"textures/items/diamond","color":"§b","javaTriggerId":121,"items":["minecraft:diamond","minecraft:diamond_block","minecraft:netherite_ingot","minecraft:netherite_block","minecraft:netherite_scrap","minecraft:ancient_debris","minecraft:emerald","minecraft:emerald_block","minecraft:gold_ingot","minecraft:gold_block","minecraft:raw_gold_block","minecraft:iron_ingot","minecraft:iron_block","minecraft:raw_iron_block","minecraft:copper_ingot","minecraft:copper_block","minecraft:raw_copper_block","minecraft:coal","minecraft:coal_block","minecraft:lapis_lAzuli","minecraft:lapis_block","minecraft:quartz","minecraft:amethyst_shard","minecraft:Redstone"]},{"id":"Sala_bau_2_Cobre_tufo_121","num":2,"category":"Salas_baus","titlePt":"Sala de Cofres: Familia completa do Cobre y Toba (1.21)","subtitlePt":"24 Columnas (240 Cofres Dobles): Lâmpadas de Cobre, Grades, Puertas, Toba Polido y Ladrillos de Toba","icon":"textures/items/copper_ingot","color":"§6","javaTriggerId":122,"items":["minecraft:copper_block","minecraft:cut_copper","minecraft:chiseled_copper","minecraft:copper_grate","minecraft:copper_bulb","minecraft:oxidized_copper","minecraft:oxidized_cut_copper","minecraft:oxidized_chiseled_copper","minecraft:oxidized_copper_grate","minecraft:oxidized_copper_bulb","minecraft:weathered_copper","minecraft:weathered_copper_bulb","minecraft:exposed_copper","minecraft:exposed_copper_bulb","minecraft:tuff","minecraft:polished_tuff","minecraft:tuff_bricks","minecraft:chiseled_tuff","minecraft:chiseled_tuff_bricks","minecraft:lightning_rod","minecraft:copper_door","minecraft:copper_trapdoor","minecraft:oxidized_copper_door","minecraft:oxidized_copper_trapdoor"]},{"id":"Sala_bau_3_Piedras_ardosia","num":3,"category":"Salas_baus","titlePt":"Sala de Cofres: Piedras, Pizarra profunda y Ladrillos","subtitlePt":"24 Columnas (240 Cofres Dobles): Piedra Lisa, Ladrillos de Piedra, Pizarra Polida, Losas, Calcita y Basalto","icon":"textures/blocks/stonebrick","color":"§7","javaTriggerId":123,"items":["minecraft:stone","minecraft:cobblestone","minecraft:smooth_stone","minecraft:stone_bricks","minecraft:mossy_stone_bricks","minecraft:chiseled_stone_bricks","minecraft:deepslate","minecraft:cobbled_deepslate","minecraft:polished_deepslate","minecraft:deepslate_bricks","minecraft:deepslate_tiles","minecraft:chiseled_deepslate","minecraft:granite","minecraft:polished_granite","minecraft:diorite","minecraft:polished_diorite","minecraft:andesite","minecraft:polished_andesite","minecraft:calcite","minecraft:dripstone_block","minecraft:bricks","minecraft:mud_bricks","minecraft:paqueteed_mud","minecraft:obsidian"]},{"id":"Sala_bau_4_todas_Maderas","num":4,"category":"Salas_baus","titlePt":"Sala de Cofres: todas las Maderas, Troncos y Tablas Nobres","subtitlePt":"22 Columnas (220 Cofres Dobles): Roble, Abeto, Abedul, Jungla, Acácia, Oscuro, Mangue, Cerezo y Bambú","icon":"textures/blocks/log_oak","color":"§6","javaTriggerId":124,"items":["minecraft:oak_log","minecraft:oak_planks","minecraft:spruce_log","minecraft:spruce_planks","minecraft:birch_log","minecraft:birch_planks","minecraft:jungle_log","minecraft:jungle_planks","minecraft:acacia_log","minecraft:acacia_planks","minecraft:dark_oak_log","minecraft:dark_oak_planks","minecraft:mangrove_log","minecraft:mangrove_planks","minecraft:cherry_log","minecraft:cherry_planks","minecraft:bamboo_block","minecraft:bamboo_planks","minecraft:bamboo_mosaic","minecraft:crimson_stem","minecraft:crimson_planks","minecraft:warped_stem","minecraft:warped_planks","minecraft:pale_oak_planks"]},{"id":"Sala_bau_5_Concretos_16_Colores","num":5,"category":"Salas_baus","titlePt":"Sala de Cofres: Concretos y Cementos das 16 Colores","subtitlePt":"24 Columnas (240 Cofres Dobles): todas las 16 Colores de Concreto Sólido más 8 Polvos de Cemento principais","icon":"textures/items/dye_powder_cyan","color":"§3","javaTriggerId":125,"items":["minecraft:white_concrete","minecraft:light_gray_concrete","minecraft:gray_concrete","minecraft:black_concrete","minecraft:brown_concrete","minecraft:red_concrete","minecraft:orange_concrete","minecraft:yellow_concrete","minecraft:lime_concrete","minecraft:green_concrete","minecraft:cyan_concrete","minecraft:light_blue_concrete","minecraft:blue_concrete","minecraft:purple_concrete","minecraft:magenta_concrete","minecraft:pink_concrete","minecraft:white_concrete_powder","minecraft:black_concrete_powder","minecraft:red_concrete_powder","minecraft:yellow_concrete_powder","minecraft:lime_concrete_powder","minecraft:cyan_concrete_powder","minecraft:blue_concrete_powder","minecraft:purple_concrete_powder"]},{"id":"Sala_bau_6_las_Alfombras_16_Colores","num":6,"category":"Salas_baus","titlePt":"Sala de Cofres: Lanas, Alfombras y Tintes das 16 Colores","subtitlePt":"24 Columnas (240 Cofres Dobles): todas las 16 Lanas Coloridas más Alfombras y Tintes para decoração","icon":"textures/items/shears","color":"§d","javaTriggerId":126,"items":["minecraft:white_wool","minecraft:light_gray_wool","minecraft:gray_wool","minecraft:black_wool","minecraft:brown_wool","minecraft:red_wool","minecraft:orange_wool","minecraft:yellow_wool","minecraft:lime_wool","minecraft:green_wool","minecraft:cyan_wool","minecraft:light_blue_wool","minecraft:blue_wool","minecraft:purple_wool","minecraft:magenta_wool","minecraft:pink_wool","minecraft:white_carpet","minecraft:red_carpet","minecraft:black_carpet","minecraft:cyan_carpet","minecraft:white_dye","minecraft:black_dye","minecraft:red_dye","minecraft:blue_dye"]},{"id":"Sala_bau_7_Cristals_Terracotas_16_Colores","num":7,"category":"Salas_baus","titlePt":"Sala de Cofres: Cristals Coloridos, Cristal Fosco y Terracotas","subtitlePt":"24 Columnas (240 Cofres Dobles): Cristal Transparente, Cristal Fosco y todas las 16 Colores de Cristal y Terracota","icon":"textures/blocks/glass","color":"§b","javaTriggerId":127,"items":["minecraft:glass","minecraft:tinted_glass","minecraft:glass_pane","minecraft:white_stained_glass","minecraft:light_gray_stained_glass","minecraft:gray_stained_glass","minecraft:black_stained_glass","minecraft:brown_stained_glass","minecraft:red_stained_glass","minecraft:orange_stained_glass","minecraft:yellow_stained_glass","minecraft:lime_stained_glass","minecraft:green_stained_glass","minecraft:cyan_stained_glass","minecraft:light_blue_stained_glass","minecraft:blue_stained_glass","minecraft:purple_stained_glass","minecraft:magenta_stained_glass","minecraft:pink_stained_glass","minecraft:terracotta","minecraft:white_terracotta","minecraft:red_terracotta","minecraft:yellow_terracotta","minecraft:cyan_terracotta"]},{"id":"Sala_bau_8_iluminacao_suprema","num":8,"category":"Salas_baus","titlePt":"Sala de Cofres: Iluminación Suprema (Lanternas, Luzes de Sapo y Velas)","subtitlePt":"20 Columnas (200 Cofres Dobles): Linterna marina, Piedra Luminosa, Cogubrilho, 3 Luzes de Sapo y Lâmpadas","icon":"textures/blocks/sea_lantern","color":"§e","javaTriggerId":128,"items":["minecraft:sea_lantern","minecraft:glowstone","minecraft:shroomlight","minecraft:ochre_froglight","minecraft:verdant_froglight","minecraft:pearlescent_froglight","minecraft:lantern","minecraft:soul_lantern","minecraft:end_rod","minecraft:Redstone_lamp","minecraft:copper_bulb","minecraft:torch","minecraft:soul_torch","minecraft:campfire","minecraft:soul_campfire","minecraft:jack_o_lantern","minecraft:beacon","minecraft:conduit","minecraft:candle","minecraft:white_candle"]},{"id":"Sala_bau_9_Redstone_crafter_121","num":9,"category":"Salas_baus","titlePt":"Sala de Cofres: Redstone Avançada, Sensores Sculk y Crafter 1.21","subtitlePt":"24 Columnas (240 Cofres Dobles): Crafter 1.21, Pistones, Observadores, Tolvas, Comparadores y Sensores Sculk","icon":"textures/items/Redstone_dust","color":"§c","javaTriggerId":129,"items":["minecraft:Redstone","minecraft:Redstone_block","minecraft:Redstone_torch","minecraft:repeater","minecraft:comparator","minecraft:piston","minecraft:sticky_piston","minecraft:slime","minecraft:honey_block","minecraft:observer","minecraft:hopper","minecraft:dropper","minecraft:dispenser","minecraft:crafter","minecraft:target","minecraft:daylight_detector","minecraft:sculk_sensor","minecraft:calibrated_sculk_sensor","minecraft:lectern","minecraft:Redstone_lamp","minecraft:lever","minecraft:stone_button","minecraft:note_block","minecraft:tnt"]},{"id":"Sala_bau_10_Rieles_logistica","num":10,"category":"Salas_baus","titlePt":"Sala de Cofres: Hierrovia, Rieles Elétricos, Botes y Logística","subtitlePt":"18 Columnas (180 Cofres Dobles): Rieles Elétricos, Detectores, Ativadores, Vagonetas, Tolvas y Hielo Azul","icon":"textures/items/minecart_normal","color":"§6","javaTriggerId":130,"items":["minecraft:powered_rail","minecraft:rail","minecraft:detector_rail","minecraft:activator_rail","minecraft:Redstone_block","minecraft:Redstone_torch","minecraft:lever","minecraft:blue_ice","minecraft:paqueteed_ice","minecraft:hopper","minecraft:chest","minecraft:barrel","minecraft:scaffolding","minecraft:ladder","minecraft:lead","minecraft:name_tag","minecraft:saddle","minecraft:carrot_on_a_stick"]},{"id":"Sala_bau_11_agricultura_botanica","num":11,"category":"Salas_baus","titlePt":"Sala de Cofres: Agricultura, Sementes, Flores Raras y Botânica","subtitlePt":"24 Columnas (240 Cofres Dobles): Farinha de Osso, Sementes, Mudas, Flores Ancestrais, Mel y Bagas","icon":"textures/items/wheat","color":"§a","javaTriggerId":131,"items":["minecraft:bone_meal","minecraft:bone_block","minecraft:wheat","minecraft:wheat_seeds","minecraft:carrot","minecraft:potato","minecraft:beetroot","minecraft:melon_slice","minecraft:pumpkin","minecraft:sugar_cane","minecraft:bamboo","minecraft:cactus","minecraft:cocoa_beans","minecraft:sweet_berries","minecraft:glow_berries","minecraft:nether_wart","minecraft:chorus_fruit","minecraft:torchflower","minecraft:pitcher_plant","minecraft:wither_rose","minecraft:spore_blossom","minecraft:cherry_sapling","minecraft:oak_sapling","minecraft:spruce_sapling"]},{"id":"Sala_bau_12_banquete_culinaria","num":12,"category":"Salas_baus","titlePt":"Sala de Cofres: Banquete Imperial, Manzanas Encantadas y Culinária","subtitlePt":"20 Columnas (200 Cofres Dobles): Manzanas Douradas Encantadas (Notch), Cenouras Douradas, Carnes y Tortas","icon":"textures/items/apple_golden","color":"§6","javaTriggerId":132,"items":["minecraft:enchanted_golden_apple","minecraft:golden_apple","minecraft:golden_carrot","minecraft:cooked_beef","minecraft:cooked_porkchop","minecraft:cooked_mutton","minecraft:cooked_chicken","minecraft:cooked_salmon","minecraft:cooked_cod","minecraft:baked_potato","minecraft:bread","minecraft:pumpkin_pie","minecraft:cookie","minecraft:honey_bottle","minecraft:dried_kelp_block","minecraft:hay_block","minecraft:glistering_melon_slice","minecraft:sugar","minecraft:egg","minecraft:chorus_fruit"]},{"id":"Sala_bau_13_alquimia_pocoes","num":13,"category":"Salas_baus","titlePt":"Sala de Cofres: Alquimia Suprema y Ingredientes de Pociones","subtitlePt":"22 Columnas (220 Cofres Dobles): Polvo de blaze, Fungo do Nether, Lágrima de ghast, Bafo de Dragão y Soportes","icon":"textures/items/brewing_stand","color":"§d","javaTriggerId":133,"items":["minecraft:brewing_stand","minecraft:cauldron","minecraft:glass_bottle","minecraft:blaze_powder","minecraft:blaze_rod","minecraft:nether_wart","minecraft:Redstone","minecraft:glowstone_dust","minecraft:gunpowder","minecraft:dragon_breath","minecraft:fermented_spider_eye","minecraft:spider_eye","minecraft:ghast_tear","minecraft:magma_cream","minecraft:sugar","minecraft:glistering_melon_slice","minecraft:golden_carrot","minecraft:rabbit_foot","minecraft:phantom_membrane","minecraft:pufferfish","minecraft:turtle_scute","minecraft:breeze_rod"]},{"id":"Sala_bau_14_Plantillas_herrería","num":14,"category":"Salas_baus","titlePt":"Sala de Cofres: todos los 19 Plantillas de herrería y Minerais de Cor","subtitlePt":"24 Columnas (240 Cofres Dobles): todos los 18 Plantillas de Armadura + Upgrade Netherita + Minerais de Cor","icon":"textures/items/netherite_upgrade_smithing_template","color":"§5","javaTriggerId":134,"items":["minecraft:netherite_upgrade_smithing_template","minecraft:silence_armor_trim_smithing_template","minecraft:ward_armor_trim_smithing_template","minecraft:spire_armor_trim_smithing_template","minecraft:eye_armor_trim_smithing_template","minecraft:vex_armor_trim_smithing_template","minecraft:snout_armor_trim_smithing_template","minecraft:rib_armor_trim_smithing_template","minecraft:tide_armor_trim_smithing_template","minecraft:wild_armor_trim_smithing_template","minecraft:dune_armor_trim_smithing_template","minecraft:sentry_armor_trim_smithing_template","minecraft:coast_armor_trim_smithing_template","minecraft:wayfinder_armor_trim_smithing_template","minecraft:shaper_armor_trim_smithing_template","minecraft:raiser_armor_trim_smithing_template","minecraft:host_armor_trim_smithing_template","minecraft:flow_armor_trim_smithing_template","minecraft:bolt_armor_trim_smithing_template","minecraft:smithing_table","minecraft:diamond","minecraft:netherite_ingot","minecraft:emerald","minecraft:amethyst_shard"]},{"id":"Sala_bau_15_Camaras_provacao_121","num":15,"category":"Salas_baus","titlePt":"Sala de Cofres: TesOros das Cámaras de Prueba 1.21","subtitlePt":"18 Columnas (180 Cofres Dobles): Chaves Ominosas, Núcleos Pesados, Cargas de Vento, Varas de Breeze y Cofres","icon":"textures/items/wind_charge","color":"§b","javaTriggerId":135,"items":["minecraft:heavy_core","minecraft:breeze_rod","minecraft:wind_charge","minecraft:ominous_trial_key","minecraft:trial_key","minecraft:ominous_bottle","minecraft:flow_armor_trim_smithing_template","minecraft:bolt_armor_trim_smithing_template","minecraft:flow_pottery_sherd","minecraft:guster_pottery_sherd","minecraft:scrape_pottery_sherd","minecraft:crafter","minecraft:copper_bulb","minecraft:chiseled_tuff_bricks","minecraft:enchanted_golden_apple","minecraft:emerald_block","minecraft:diamond_block","minecraft:golden_carrot"]},{"id":"Sala_bau_16_arsenal_nether","num":16,"category":"Salas_baus","titlePt":"Sala de Cofres: Império do Nether (Piedra negra, Basalto y Cuarzo)","subtitlePt":"24 Columnas (240 Cofres Dobles): Piedra negra Dourada, Ladrillos del Nether, Cuarzo Liso, Obsidiana Chorona y Âncoras","icon":"textures/items/nether_star","color":"§4","javaTriggerId":136,"items":["minecraft:blackstone","minecraft:polished_blackstone","minecraft:polished_blackstone_bricks","minecraft:chiseled_polished_blackstone","minecraft:gilded_blackstone","minecraft:basalt","minecraft:polished_basalt","minecraft:smooth_basalt","minecraft:nether_bricks","minecraft:red_nether_bricks","minecraft:chiseled_nether_bricks","minecraft:quartz_block","minecraft:smooth_quartz","minecraft:quartz_bricks","minecraft:chiseled_quartz_block","minecraft:quartz_pillar","minecraft:crying_obsidian","minecraft:obsidian","minecraft:respawn_anchor","minecraft:glowstone","minecraft:shroomlight","minecraft:magma","minecraft:soul_sand","minecraft:soul_soil"]},{"id":"Sala_bau_17_tesOros_the_end","num":17,"category":"Salas_baus","titlePt":"Sala de Cofres: Galáxia The End (Purpur, Perlas, Foguetes y Dragão)","subtitlePt":"18 Columnas (180 Cofres Dobles): Bloques de Purpur, Ladrillos do End, Lâmpadas do End, Perlas, Ojos y Foguetes","icon":"textures/items/ender_eye","color":"§d","javaTriggerId":137,"items":["minecraft:end_stone","minecraft:end_stone_bricks","minecraft:purpur_block","minecraft:purpur_pillar","minecraft:end_rod","minecraft:ender_chest","minecraft:ender_pearl","minecraft:ender_eye","minecraft:shulker_shell","minecraft:dragon_breath","minecraft:dragon_egg","minecraft:dragon_head","minecraft:chorus_fruit","minecraft:popped_chorus_fruit","minecraft:firework_rocket","minecraft:phantom_membrane","minecraft:obsidian","minecraft:end_crystal"]},{"id":"Sala_bau_18_monumento_oceanico","num":18,"category":"Salas_baus","titlePt":"Sala de Cofres: Monumento Oceânico (Prismarina, Corales y Esponjas)","subtitlePt":"20 Columnas (200 Cofres Dobles): Ladrillos de Prismarina, Lanternas do Mar, Esponjas Secas, Conduítes y Corales","icon":"textures/items/heart_of_the_sea","color":"§3","javaTriggerId":138,"items":["minecraft:prismarine","minecraft:prismarine_bricks","minecraft:dark_prismarine","minecraft:sea_lantern","minecraft:sponge","minecraft:conduit","minecraft:heart_of_the_sea","minecraft:nautilus_shell","minecraft:prismarine_shard","minecraft:prismarine_crystals","minecraft:turtle_scute","minecraft:sea_pickle","minecraft:tube_coral_block","minecraft:brain_coral_block","minecraft:bubble_coral_block","minecraft:fire_coral_block","minecraft:horn_coral_block","minecraft:kelp","minecraft:dried_kelp_block","minecraft:ice"]},{"id":"Sala_bau_19_profundezas_sculk","num":19,"category":"Salas_baus","titlePt":"Sala de Cofres: Ciudad antigua (Sculk, Fragmentos de Eco y Amatista)","subtitlePt":"18 Columnas (180 Cofres Dobles): Bloques de Sculk, Catalisadores, Sensores Calibrados, Eco y Amatista","icon":"textures/items/echo_shard","color":"§3","javaTriggerId":139,"items":["minecraft:sculk","minecraft:sculk_catalyst","minecraft:sculk_sensor","minecraft:calibrated_sculk_sensor","minecraft:sculk_shrieker","minecraft:sculk_vein","minecraft:echo_shard","minecraft:recovery_compass","minecraft:disc_fragment_5","minecraft:amethyst_block","minecraft:amethyst_shard","minecraft:amethyst_cluster","minecraft:tinted_glass","minecraft:deepslate_tiles","minecraft:polished_deepslate","minecraft:chiseled_deepslate","minecraft:soul_lantern","minecraft:experience_bottle"]},{"id":"Sala_bau_20_Mesas_aldeoes","num":20,"category":"Salas_baus","titlePt":"Sala de Cofres: todas las Mesas de Profissão y Utilidades de Base","subtitlePt":"22 Columnas (220 Cofres Dobles): todas las 13 Mesas de aldeanos, Yunques, Mesas de Encantamiento y Cofres do Fim","icon":"textures/blocks/crafting_table_top","color":"§e","javaTriggerId":140,"items":["minecraft:crafting_table","minecraft:crafter","minecraft:enchanting_table","minecraft:anvil","minecraft:grindstone","minecraft:smithing_table","minecraft:loom","minecraft:cartography_table","minecraft:fletching_table","minecraft:stonecutter_block","minecraft:lectern","minecraft:composter","minecraft:barrel","minecraft:smoker","minecraft:blast_furnace","minecraft:furnace","minecraft:brewing_stand","minecraft:cauldron","minecraft:bell","minecraft:ender_chest","minecraft:chest","minecraft:bookshelf"]}];
+const EXPANSION_20_SALAS_ESPECIAIS_LIST = [{"id":"Sala_esp_1_Salao_real_trono","num":1,"category":"Salas_especiais","titlePt":"SaLanao Real do Trono Imperial y Cofre da Coroa (19x9x19)","subtitlePt":"Alfombra real, pilares monumentais, trono dourado elevado y 4 Cofres da coroa con tesOros","icon":"textures/items/gold_ingot","color":"§6","javaTriggerId":141,"layoutDimensions":"19x9x19"},{"id":"Sala_esp_2_catedral_encantamentos","num":2,"category":"Salas_especiais","titlePt":"Catedral Imperial de Encantamientos y Yunques (17x9x17)","subtitlePt":"Altar central Nivel 30 con 30 estantes, 8 Yunques, Afiladoras y Cofres de Lapislázuli y XP","icon":"textures/items/book_enchanted","color":"§d","javaTriggerId":142,"layoutDimensions":"17x9x17"},{"id":"Sala_esp_3_laboratorio_alquimia","num":3,"category":"Salas_especiais","titlePt":"Laboratorio Mestre de Alquimia y Pociones (17x8x17)","subtitlePt":"12 Mesas de suporte de Pociones, Calderos de água y Cofres con todos los ingredientes","icon":"textures/items/brewing_stand","color":"§5","javaTriggerId":143,"layoutDimensions":"17x8x17"},{"id":"Sala_esp_4_Sala_comando_mapas","num":4,"category":"Salas_especiais","titlePt":"Sala de Comando Tático, Cartografia y Bússolas (17x8x17)","subtitlePt":"Mesa estratégica central 5x5, Mesas de cartografia, magnetitas y Cofres de exploração","icon":"textures/items/map_filled","color":"§b","javaTriggerId":144,"layoutDimensions":"17x8x17"},{"id":"Sala_esp_5_museu_reliquias","num":5,"category":"Salas_especiais","titlePt":"Museu Real de Relíquias, Trofeos y Fragmentos de cerámica (19x9x19)","subtitlePt":"8 pedestais de Cristal iluminados con Huevo de dragón, Estrela do Nether, Núcleo y Cabeças","icon":"textures/items/nether_star","color":"§e","javaTriggerId":145,"layoutDimensions":"19x9x19"},{"id":"Sala_esp_6_galeria_Armaduras","num":6,"category":"Salas_especiais","titlePt":"Galeria Imperial de Armaduras y Plantillas de herrería (19x8x15)","subtitlePt":"10 pedestais de exposición, Mesas de herrería y Cofres repletos de Plantillas y Netherita","icon":"textures/items/netherite_chestplate","color":"§6","javaTriggerId":146,"layoutDimensions":"19x8x15"},{"id":"Sala_esp_7_Cofre_Obsidiana_netherita","num":7,"category":"Salas_especiais","titlePt":"Cofre Bancário Blindado de Obsidiana y Netherita (15x8x15)","subtitlePt":"Paredes duplas anti-explosão con 12 Cofres Dobles de Lingotes de Netherita, Diamante y Esmeralda","icon":"textures/items/netherite_ingot","color":"§3","javaTriggerId":147,"layoutDimensions":"15x8x15"},{"id":"Sala_esp_8_estacao_Hierroviaria","num":8,"category":"Salas_especiais","titlePt":"Estação Hierroviária Central con 4 Plataformas (21x8x17)","subtitlePt":"4 linhas de embarque con Rieles elétricos ativados y Cofres de Vagonetas y logística","icon":"textures/items/minecart_normal","color":"§6","javaTriggerId":148,"layoutDimensions":"21x8x17"},{"id":"Sala_esp_9_santuario_portais","num":9,"category":"Salas_especiais","titlePt":"Santuario Dimensional de Portal do Nether y Âncoras (17x10x17)","subtitlePt":"Portal monumental 5x6 de Obsidiana, Cofres do fim, âncoras de renasCemento y pederneiras","icon":"textures/items/flint_and_steel","color":"§5","javaTriggerId":149,"layoutDimensions":"17x10x17"},{"id":"Sala_esp_10_estufa_botanica_abelhas","num":10,"category":"Salas_especiais","titlePt":"Invernadero botánico Subterrânea con Lavouras y Colmeias (19x8x19)","subtitlePt":"Canteiros irrigados já plantados, colmeias de abelhas, Flores raras y Cofres agrícolas","icon":"textures/items/wheat","color":"§a","javaTriggerId":150,"layoutDimensions":"19x8x19"},{"id":"Sala_esp_11_panteao_olimpico_beacons","num":11,"category":"Salas_especiais","titlePt":"Panteão Olímpico con Fonte Central y 4 Sinalizadores (19x10x19)","subtitlePt":"4 Altares de Esmeralda con Beacons ativos, fonte luminosa central y Cofres divinos","icon":"textures/items/emerald","color":"§b","javaTriggerId":151,"layoutDimensions":"19x10x19"},{"id":"Sala_esp_12_arena_gladiador_treino","num":12,"category":"Salas_especiais","titlePt":"Arena de Treinamento de Combate y Tiro ao Alvo (21x8x21)","subtitlePt":"Alvos de Redstone con lâmpadas indicadoras, bonecos de treino y Cofres de armas y flechas","icon":"textures/items/bow_standby","color":"§c","javaTriggerId":152,"layoutDimensions":"21x8x21"},{"id":"Sala_esp_13_biblioteca_dois_andares","num":13,"category":"Salas_especiais","titlePt":"Grande Biblioteca Imperial de Dois Andares (17x10x17)","subtitlePt":"Mezanino superior con Escaleras, 160 estantes de Libros, leiTroncois y Cofres de Encantamientos","icon":"textures/items/book_writable","color":"§6","javaTriggerId":153,"layoutDimensions":"17x10x17"},{"id":"Sala_esp_14_oficina_crafter_121","num":14,"category":"Salas_especiais","titlePt":"Oficina Mecânica de Crafters y Automatización 1.21 (17x8x17)","subtitlePt":"Mesas automáticas Crafter 1.21 con Tolvas, lâmpadas de Cobre y Cofres de Redstone","icon":"textures/items/comparator","color":"§c","javaTriggerId":154,"layoutDimensions":"17x8x17"},{"id":"Sala_esp_15_Salao_banquete_imperial","num":15,"category":"Salas_especiais","titlePt":"SaLanao de Banquete Imperial y Cozinha Real (19x8x15)","subtitlePt":"Longa mesa real decorada, bateria de defumadores con Combustible y Cofres de Manzanas Notch","icon":"textures/items/carrot_golden","color":"§e","javaTriggerId":155,"layoutDimensions":"19x8x15"},{"id":"Sala_esp_16_observatorio_astronomico","num":16,"category":"Salas_especiais","titlePt":"Observatório Astronômico con Cúpula de Cristal (17x11x17)","subtitlePt":"Abóbada celeste panorâmica de Cristal, Catalejos de Amatista y Cofres de foguetes y élitros","icon":"textures/items/spyglass","color":"§b","javaTriggerId":156,"layoutDimensions":"17x11x17"},{"id":"Sala_esp_17_santuario_aquatico_conduite","num":17,"category":"Salas_especiais","titlePt":"Santuario Aquático Panorâmico con Conduíte Ativo (17x9x17)","subtitlePt":"Tanque central de Prismarina y Cristal con Conduíte ativo, axolotes y Cofres oceânicos","icon":"textures/items/heart_of_the_sea","color":"§3","javaTriggerId":157,"layoutDimensions":"17x9x17"},{"id":"Sala_esp_18_quartel_guardioes_golems","num":18,"category":"Salas_especiais","titlePt":"Quartel Militar con 6 Golens de Hierro y Arsenal (19x8x17)","subtitlePt":"Guarnição protegida por 6 Golens de Hierro blindados, sinos de alarme y Cofres de defesa","icon":"textures/items/iron_chestplate","color":"§f","javaTriggerId":158,"layoutDimensions":"19x8x17"},{"id":"Sala_esp_19_doca_nautica_pesca","num":19,"category":"Salas_especiais","titlePt":"Pavilhão Náutico de Pesca con Lago Interno (19x8x17)","subtitlePt":"Píer coberto con piscina de Pesca iluminada, barris y Cofres de varas encantadas y tesOros","icon":"textures/items/fishing_rod_uncast","color":"§3","javaTriggerId":159,"layoutDimensions":"19x8x17"},{"id":"Sala_esp_20_complexo_cidadela_4_alas","num":20,"category":"Salas_especiais","titlePt":"Mega Complexo Imperial 4 Alas Conectadas (25x9x25)","subtitlePt":"Rotunda central con Beacon + Ala de Cofres + Ala de Encantamientos + Ala de Fornalhas + Ala de Alquimia","icon":"textures/items/totem","color":"§6","javaTriggerId":160,"layoutDimensions":"25x9x25"}];
 
 // Loop de automação em tempo real para as Funcionalidades e Melhorias toggleáveis
 system.runInterval(() => {
@@ -16003,7 +16003,7 @@ function openExpansion60HubMenu(player) {
   const form = new ActionFormData()
     .title("§l§6Centro de expansión: 100+ NoVidades y Salas")
     .body(
-      "§7Estilo arquitectónico Ativo: §y" + arch.shortTitle + " §8(25 Modelos Disponíveis)\n" +
+      "§7Estilo arquitectónico Ativo: §e" + arch.shortTitle + " §8(25 Modelos Disponíveis)\n" +
       "§7Escolha entre §620 Salas de Cofres Temáticas§7, §d20 Salas especiales de Base§7, §e20 Novas Coisas§7, §b20 Funcionalidades§7 y §a20 Melhorias§7:"
     )
     .button("§l§dCentral de Salas de Pociones (15 Formatos y 72 Pociones)\n§r§8Rotunda 360 graus, torre 5 andares, cruz 4 alas, fábrica y 72 Pociones", "textures/items/brewing_stand")
@@ -16045,7 +16045,7 @@ function openExpansion20ChestHallsMenu(player) {
   const form = new ActionFormData()
     .title("§l§620 Novas Salas de Cofres Temáticas")
     .body(
-      "§7Estilo arquitectónico Ativo: §y" + arch.shortTitle + "\n" +
+      "§7Estilo arquitectónico Ativo: §e" + arch.shortTitle + "\n" +
       "§7Cada Sala constrói Columnas verticais de §a10 Cofres Dobles por Columna§7 (1 Objeto Puro 54/54 Paquetes de 64x sin misturar) na Dirección do tu mirada:"
     )
     .button("§l§eTrocar estilo arquitectónico (25 Modelos)\n§r§8Estilo actual: " + arch.shortTitle + " — Toque para mudar o modelo da Sala", "textures/items/painting");
@@ -16075,7 +16075,7 @@ function openExpansion20SpecialRoomsMenu(player) {
   const form = new ActionFormData()
     .title("§l§d20 Novas Salas especiales y Layouts")
     .body(
-      "§7Estilo arquitectónico Ativo: §y" + arch.shortTitle + "\n" +
+      "§7Estilo arquitectónico Ativo: §e" + arch.shortTitle + "\n" +
       "§7Todas las 20 Salas especiales são erguidas na Dirección do tu mirada usando Los Bloques, Columnas, Techo de Cristal y Carteles do tu estilo arquitectónico actual:"
     )
     .button("§l§eTrocar estilo arquitectónico (25 Modelos)\n§r§8Estilo actual: " + arch.shortTitle + " — Toque para mudar a arquitetura", "textures/items/painting");
@@ -16259,7 +16259,7 @@ function executeCoisaItem(player, num) {
       applySafeEnchant(bow, "infinity", 1);
       applySafeEnchant(bow, "unbreaking", 3);
       const cbow = new ItemStack("minecraft:crossbow", 1);
-      cbow.nameTag = "§y§lBallesta Metralhadora Tripla";
+      cbow.nameTag = "§e§lBallesta Metralhadora Tripla";
       applySafeEnchant(cbow, "quick_charge", 3);
       applySafeEnchant(cbow, "multishot", 1);
       applySafeEnchant(cbow, "piercing", 4);
@@ -16355,7 +16355,7 @@ function executeCoisaItem(player, num) {
       for (let i = 0; i < 2; i++) {
         const camel = dim.spawnEntity("minecraft:camel", b.relTp(3, 0, i === 0 ? -1.5 : 1.5));
         try {
-          camel.nameTag = `§y§lCamelo Real #${i + 1}`;
+          camel.nameTag = `§e§lCamelo Real #${i + 1}`;
           camel.addEffect("speed", 20000000, { amplifier: 2, showParticles: false });
           camel.addEffect("regeneration", 20000000, { amplifier: 1, showParticles: false });
         } catch (e) {}
@@ -16633,7 +16633,7 @@ function executeFuncionalidadeItem(player, num) {
             try {
               const blk = dim.getBlock({ x: px + dx, y: py + dy, z: pz + dz });
               if (blk && targets[blk.typeId]) {
-                found.push(`§y${targets[blk.typeId]} §7em (${px + dx}, ${py + dy}, ${pz + dz})`);
+                found.push(`§e${targets[blk.typeId]} §7em (${px + dx}, ${py + dy}, ${pz + dz})`);
               }
             } catch (e) {}
           }
@@ -17368,13 +17368,13 @@ function executeSpecialRoomItem(player, num, spec) {
       dim,
       b.rel(1, 2, -2),
       b.backDir,
-      [`${arch.signColor}Sala especial #${num}`, `§f${spec.titlePt.slice(0, 15)}`, `§y${arch.shortTitle.slice(0, 15)}`, "§aPronta para Uso"],
+      [`${arch.signColor}Sala especial #${num}`, `§f${spec.titlePt.slice(0, 15)}`, `§e${arch.shortTitle.slice(0, 15)}`, "§aPronta para Uso"],
       arch.sign
     );
 
     try { player.playSound("random.levelup", { pitch: 1.2, volume: 1.0 }); } catch (e) {}
     player.sendMessage(
-      `§8[§dSalas especiales§8] §a${spec.titlePt} Construida frente a ti no estilo §y${arch.shortTitle}§a!`
+      `§8[§dSalas especiales§8] §a${spec.titlePt} Construida frente a ti no estilo §e${arch.shortTitle}§a!`
     );
   } catch (e) {
     player.sendMessage("§cErro ao Construir Sala especial: " + String(e));
@@ -17386,8 +17386,8 @@ function executeSpecialRoomItem(player, num, spec) {
 // ============================================================================
 // 🧪 CENTRAL SUPREMA DE SALAS DE POÇÕES: 15 FORMATOS DIFERENTES + TODAS AS 72 POÇÕES
 // ============================================================================
-const COMPLETE_POTION_72_LIST = [{"num":1,"category":"base","itemType":"minecraft:potion","auxId":0,"javaPotionId":"minecraft:water","signTitle":"GARRAFA D AGUA","namePt":"Garrafa de Água (Poción base)","subtitlePt":"54/54 Frascos de Água Pura para iniciar destilação","color":"§b"},{"num":2,"category":"base","itemType":"minecraft:potion","auxId":1,"javaPotionId":"minecraft:mundane","signTitle":"POCAO MUNDANA","namePt":"Poción Mundana (Mundane)","subtitlePt":"54/54 Pociones Mundanas de alquimia clássica","color":"§7"},{"num":3,"category":"base","itemType":"minecraft:potion","auxId":2,"javaPotionId":"minecraft:long_mundane","signTitle":"MUNDANA LONGA","namePt":"Poción Mundana Prolongada","subtitlePt":"54/54 Pociones Mundanas con Redstone","color":"§7"},{"num":4,"category":"base","itemType":"minecraft:potion","auxId":3,"javaPotionId":"minecraft:thick","signTitle":"POCAO ESPESSA","namePt":"Poción Espessa (Thick Potion)","subtitlePt":"54/54 Pociones Espessas con Polvo de piedra luminosa","color":"§y"},{"num":5,"category":"base","itemType":"minecraft:potion","auxId":4,"javaPotionId":"minecraft:awkward","signTitle":"POCAO ESTRANHA","namePt":"Poción Estranha (Awkward Base)","subtitlePt":"54/54 Pociones Estranhas prontas para cualquier efeito","color":"§9"},{"num":6,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":5,"javaPotionId":"minecraft:night_vision","signTitle":"VISAO NOTURNA","namePt":"Poción de Visão Noturna (3:00)","subtitlePt":"Enxerga perfeitamente no Oscuro y debaixo d’água","color":"§9"},{"num":7,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":6,"javaPotionId":"minecraft:long_night_vision","signTitle":"VISAO NOT. 8M","namePt":"Poción de Visão Noturna Prolongada (8:00)","subtitlePt":"Duração máxima de 8 minutos de visão clara total","color":"§9"},{"num":8,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":7,"javaPotionId":"minecraft:invisibility","signTitle":"INVISIBILIDADE","namePt":"Poción de Invisibilidad (3:00)","subtitlePt":"Oculta completamente o corpo do jogador","color":"§7"},{"num":9,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":8,"javaPotionId":"minecraft:long_invisibility","signTitle":"INVISIBIL. 8M","namePt":"Poción de Invisibilidad Prolongada (8:00)","subtitlePt":"Duração máxima de 8 minutos de camuflagem furtiva","color":"§7"},{"num":10,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":9,"javaPotionId":"minecraft:leaping","signTitle":"SUPER SALTO I","namePt":"Poción de Super Salto I (3:00)","subtitlePt":"Aumenta a altura do pulo y reduz daño de queda","color":"§a"},{"num":11,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":10,"javaPotionId":"minecraft:long_leaping","signTitle":"SUPER SALTO 8M","namePt":"Poción de Super Salto Prolongada (8:00)","subtitlePt":"8 minutos de impulso vertical contínuo","color":"§a"},{"num":12,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":11,"javaPotionId":"minecraft:strong_leaping","signTitle":"SUPER SALTO II","namePt":"Poción de Super Salto II (1:30)","subtitlePt":"Pulo duplo elevado para escalar montanhas y muros","color":"§a"},{"num":13,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":12,"javaPotionId":"minecraft:fire_resistance","signTitle":"RESIST. Fuego","namePt":"Poción de Resistência ao Fuego (3:00)","subtitlePt":"Imunidade total a lava, Fuego, magma y Blaze","color":"§6"},{"num":14,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":13,"javaPotionId":"minecraft:long_fire_resistance","signTitle":"RES. Fuego 8M","namePt":"Poción de Resistência ao Fuego Prolongada (8:00)","subtitlePt":"8 minutos nadando na lava do Nether sin sofrer daño","color":"§6"},{"num":15,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":14,"javaPotionId":"minecraft:swiftness","signTitle":"Velocidad I","namePt":"Poción de Velocidad I (3:00)","subtitlePt":"Aumenta +20% a Velocidad de corrida y sprint","color":"§b"},{"num":16,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":15,"javaPotionId":"minecraft:long_swiftness","signTitle":"Velocidad 8M","namePt":"Poción de Velocidad Prolongada (8:00)","subtitlePt":"8 minutos de deslocamento rápido pelo mapa","color":"§b"},{"num":17,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":16,"javaPotionId":"minecraft:strong_swiftness","signTitle":"Velocidad II","namePt":"Poción de Velocidad II (1:30)","subtitlePt":"Aumenta +40% a Velocidad para combate y exploração","color":"§b"},{"num":18,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":17,"javaPotionId":"minecraft:slowness","signTitle":"LENTIDAO I","namePt":"Poción de Lentidão I (1:30)","subtitlePt":"Reduz a Velocidad de movimento do alvo","color":"§8"},{"num":19,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":18,"javaPotionId":"minecraft:long_slowness","signTitle":"LENTIDAO 4M","namePt":"Poción de Lentidão Prolongada (4:00)","subtitlePt":"4 minutos de redução de movimento","color":"§8"},{"num":20,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":42,"javaPotionId":"minecraft:strong_slowness","signTitle":"LENTIDAO IV","namePt":"Poción de Lentidão IV (0:20)","subtitlePt":"Quase congela o movimento do alvo","color":"§8"},{"num":21,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":19,"javaPotionId":"minecraft:water_breathing","signTitle":"RESP. AQUATICA","namePt":"Poción de Respiración Aquática (3:00)","subtitlePt":"Oxigênio infinito en oceanos y cavernas submersas","color":"§3"},{"num":22,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":20,"javaPotionId":"minecraft:long_water_breathing","signTitle":"RESP. AGUA 8M","namePt":"Poción de Respiración Aquática Prolongada (8:00)","subtitlePt":"8 minutos de exploração submarina sin perder ar","color":"§3"},{"num":23,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":21,"javaPotionId":"minecraft:healing","signTitle":"Curación INSTANT. I","namePt":"Poción de Curación instantánea I","subtitlePt":"Restaura 4 pontos de Vida na hora","color":"§c"},{"num":24,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":22,"javaPotionId":"minecraft:strong_healing","signTitle":"Curación INSTANT II","namePt":"Poción de Curación instantánea II","subtitlePt":"Restaura 8 pontos de Vida (4 Corazones) instantaneamente","color":"§c"},{"num":25,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":23,"javaPotionId":"minecraft:harming","signTitle":"daño INSTANT. I","namePt":"Poción de daño instantáneo I","subtitlePt":"daño mágico direto que ignora Armadura","color":"§4"},{"num":26,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":24,"javaPotionId":"minecraft:strong_harming","signTitle":"daño INSTANT II","namePt":"Poción de daño instantáneo II","subtitlePt":"12 pontos de daño mágico Puro","color":"§4"},{"num":27,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":25,"javaPotionId":"minecraft:poison","signTitle":"Veneno I","namePt":"Poción de veneno I (0:45)","subtitlePt":"daño periódico contínuo ao longo do tempo","color":"§2"},{"num":28,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":26,"javaPotionId":"minecraft:long_poison","signTitle":"Veneno LONGO","namePt":"Poción de veneno Prolongada (1:30)","subtitlePt":"Veneno estendido por 1 minuto y 30 segundos","color":"§2"},{"num":29,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":27,"javaPotionId":"minecraft:strong_poison","signTitle":"Veneno II","namePt":"Poción de veneno II (0:21)","subtitlePt":"Veneno acelerado de alta potência","color":"§2"},{"num":30,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":28,"javaPotionId":"minecraft:regeneration","signTitle":"REGENERACAO I","namePt":"Poción de Regeneración I (0:45)","subtitlePt":"Recupera Corazones continuamente en combate","color":"§d"},{"num":31,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":29,"javaPotionId":"minecraft:long_regeneration","signTitle":"REGENERA. 1M30","namePt":"Poción de Regeneración Prolongada (1:30)","subtitlePt":"Regeneración constante por 1 minuto y meio","color":"§d"},{"num":32,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":30,"javaPotionId":"minecraft:strong_regeneration","signTitle":"REGENERACAO II","namePt":"Poción de Regeneración II (0:22)","subtitlePt":"Curación rápida de emergência para chefes y PvP","color":"§d"},{"num":33,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":31,"javaPotionId":"minecraft:strength","signTitle":"FORCA I","namePt":"Poción de fuerza I (3:00)","subtitlePt":"Aumenta o daño corpo a corpo de espadas y Mazas","color":"§6"},{"num":34,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":32,"javaPotionId":"minecraft:long_strength","signTitle":"FORCA LONGA 8M","namePt":"Poción de fuerza Prolongada (8:00)","subtitlePt":"8 minutos de bônus de ataque corpo a corpo","color":"§6"},{"num":35,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":33,"javaPotionId":"minecraft:strong_strength","signTitle":"FORCA II MAX","namePt":"Poción de fuerza II (1:30)","subtitlePt":"Poder ofensivo máximo para derrotar chefes","color":"§6"},{"num":36,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":34,"javaPotionId":"minecraft:weakness","signTitle":"Debilidad I","namePt":"Poción de Debilidad I (1:30)","subtitlePt":"Reduz ataque inimigo y Curación aldeanos Zumbis","color":"§8"},{"num":37,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":35,"javaPotionId":"minecraft:long_weakness","signTitle":"Debilidad 4M","namePt":"Poción de Debilidad Prolongada (4:00)","subtitlePt":"4 minutos de redução de daño físico","color":"§8"},{"num":38,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":36,"javaPotionId":"minecraft:decay","signTitle":"DECOMPOSICAO","namePt":"Poción de Decomposición (Wither II)","subtitlePt":"Rara Poción exclusiva do Bedrock con efeito Wither","color":"§8"},{"num":39,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":37,"javaPotionId":"minecraft:turtle_master","signTitle":"TARTARUGA I","namePt":"Poción do Mestre-Tartaruga I (Resistência III)","subtitlePt":"Reduz 60% de todo o daño recebido","color":"§2"},{"num":40,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":38,"javaPotionId":"minecraft:long_turtle_master","signTitle":"TARTARUGA 40S","namePt":"Poción do Mestre-Tartaruga Prolongada (0:40)","subtitlePt":"40 segundos de blindagem pesada de tartaruga","color":"§2"},{"num":41,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":39,"javaPotionId":"minecraft:strong_turtle_master","signTitle":"TARTARUGA II","namePt":"Poción do Mestre-Tartaruga II (Resistência IV)","subtitlePt":"Reduz 80% de todo o daño no jogo (quase imortal)","color":"§2"},{"num":42,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":40,"javaPotionId":"minecraft:slow_falling","signTitle":"Caída lenta","namePt":"Poción de Caída lenta (1:30)","subtitlePt":"Flutua suavemente no ar y anula 100% do daño de queda","color":"§f"},{"num":43,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":41,"javaPotionId":"minecraft:long_slow_falling","signTitle":"Caída lenta 4M","namePt":"Poción de Caída lenta Prolongada (4:00)","subtitlePt":"4 minutos de Protección aérea no The End y abismos","color":"§f"},{"num":44,"category":"provacao_121","itemType":"minecraft:splash_potion","auxId":43,"javaPotionId":"minecraft:wind_charged","signTitle":"CARGA VENTO 121","namePt":"Arrojadiza de Carga de Vento (Wind Charged 1.21)","subtitlePt":"Inimigos derrotados geram explosão de vento ao morrer","color":"§b"},{"num":45,"category":"provacao_121","itemType":"minecraft:splash_potion","auxId":44,"javaPotionId":"minecraft:weaving","signTitle":"TECELAGEM 1.21","namePt":"Arrojadiza de Tecelagem (Weaving 1.21)","subtitlePt":"Atravessa teias rápido y gera teias ao derrotar mobs","color":"§f"},{"num":46,"category":"provacao_121","itemType":"minecraft:splash_potion","auxId":45,"javaPotionId":"minecraft:oozing","signTitle":"GOSMA SLIME 121","namePt":"Arrojadiza de Gosma / Slime (Oozing 1.21)","subtitlePt":"Gera 2 Slimes automáticamente quando o alvo é abatido","color":"§a"},{"num":47,"category":"provacao_121","itemType":"minecraft:splash_potion","auxId":46,"javaPotionId":"minecraft:infested","signTitle":"INFESTACAO 121","namePt":"Arrojadiza de Infestação (Infested 1.21)","subtitlePt":"Gera traças prateadas ao Recibir daño en combate","color":"§7"},{"num":48,"category":"provacao_121","itemType":"minecraft:ominous_bottle","signTitle":"FRASCO SINISTRO","namePt":"Frasco Ominoso / Sinistro (Mau Presságio 1.21)","subtitlePt":"activa Prueba Ominosa nas Cámaras 1.21 ou Invasão","color":"§5"},{"num":49,"category":"splash","itemType":"minecraft:splash_potion","auxId":22,"javaPotionId":"minecraft:strong_healing","signTitle":"Arrojadiza Curación II","namePt":"Arrojadiza Arremessável de Curación instantánea II","subtitlePt":"Curación Tú y aliados no impacto ou fere mortos-vivos","color":"§c"},{"num":50,"category":"splash","itemType":"minecraft:splash_potion","auxId":30,"javaPotionId":"minecraft:strong_regeneration","signTitle":"Arrojadiza REGEN II","namePt":"Arrojadiza Arremessável de Regeneración II","subtitlePt":"Aplica Regeneración II en área para toda a equipe","color":"§d"},{"num":51,"category":"splash","itemType":"minecraft:splash_potion","auxId":33,"javaPotionId":"minecraft:strong_strength","signTitle":"Arrojadiza FORCA II","namePt":"Arrojadiza Arremessável de Fuerza II","subtitlePt":"Concede Fuerza II Instantánea ao jogar nos pés","color":"§6"},{"num":52,"category":"splash","itemType":"minecraft:splash_potion","auxId":16,"javaPotionId":"minecraft:strong_swiftness","signTitle":"Arrojadiza VELOC II","namePt":"Arrojadiza Arremessável de Velocidad II","subtitlePt":"Concede Velocidad II Instantánea sin atraso de beber","color":"§b"},{"num":53,"category":"splash","itemType":"minecraft:splash_potion","auxId":13,"javaPotionId":"minecraft:long_fire_resistance","signTitle":"Arrojadiza Fuego 8M","namePt":"Arrojadiza Arremessável de Resistência ao Fuego (8:00)","subtitlePt":"guardada al instante ao cair na lava con 1 Haz clic","color":"§6"},{"num":54,"category":"splash","itemType":"minecraft:splash_potion","auxId":35,"javaPotionId":"minecraft:long_weakness","signTitle":"Arrojadiza Debilidad","namePt":"Arrojadiza Arremessável de Debilidad (Curar Aldeano Zumbi)","subtitlePt":"Essencial para converter Zumbis en aldeanos por 1 Esmeralda","color":"§8"},{"num":55,"category":"splash","itemType":"minecraft:splash_potion","auxId":24,"javaPotionId":"minecraft:strong_harming","signTitle":"Arrojadiza daño II","namePt":"Arrojadiza Arremessável de daño instantáneo II","subtitlePt":"Granada alquímica de daño mágico direto","color":"§4"},{"num":56,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":22,"javaPotionId":"minecraft:strong_healing","signTitle":"NUVEM Curación II","namePt":"Poción Prolongada en Nuvem de Curación II (Persistente)","subtitlePt":"Cria campo sagrado de Curación contínua no suelo","color":"§d"},{"num":57,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":30,"javaPotionId":"minecraft:strong_regeneration","signTitle":"NUVEM REGEN II","namePt":"Poción Prolongada en Nuvem de Regeneración II","subtitlePt":"Mantém área de Regeneración activa durante Golpealhas","color":"§d"},{"num":58,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":33,"javaPotionId":"minecraft:strong_strength","signTitle":"NUVEM FORCA II","namePt":"Poción Prolongada en Nuvem de Fuerza II","subtitlePt":"Aura de Fuerza no suelo para arenas y chefes","color":"§6"},{"num":59,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":13,"javaPotionId":"minecraft:long_fire_resistance","signTitle":"NUVEM Fuego 8M","namePt":"Poción Prolongada en Nuvem de Resistência ao Fuego","subtitlePt":"Protege todos en el área contra chamas y lava","color":"§6"},{"num":60,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":24,"javaPotionId":"minecraft:strong_harming","signTitle":"NUVEM daño II","namePt":"Poción Prolongada en Nuvem de daño instantáneo II","subtitlePt":"Armadilha letal de nuvem mágica contra hordas","color":"§4"},{"num":61,"category":"flechas","itemType":"minecraft:arrow","auxId":25,"javaPotionId":"minecraft:strong_harming","signTitle":"FLECHA daño II","namePt":"Flechas Alquímicas de daño y Combate (64x)","subtitlePt":"Cofre doble lotado con 3.456 flechas prontas para Arcos y Ballestas","color":"§c"},{"num":62,"category":"flechas","itemType":"minecraft:arrow","auxId":19,"javaPotionId":"minecraft:strong_slowness","signTitle":"FLECHA LENTIDAO","namePt":"Flechas Alquímicas de Lentidão y Controle (64x)","subtitlePt":"Paralisa alvos à distância con Precisión","color":"§3"},{"num":63,"category":"flechas","itemType":"minecraft:arrow","auxId":27,"javaPotionId":"minecraft:strong_poison","signTitle":"FLECHA Veneno","namePt":"Flechas Alquímicas de Veneno y Debilidad (64x)","subtitlePt":"Envenena y enfraquece chefes y jogadores à distância","color":"§2"},{"num":64,"category":"flechas","itemType":"minecraft:arrow","auxId":23,"javaPotionId":"minecraft:strong_healing","signTitle":"FLECHA Curación II","namePt":"Flechas Alquímicas Sagradas Anti-Mortos-Vivos (64x)","subtitlePt":"daño massivo contra Wither, Esqueletos y Zumbis","color":"§y"},{"num":65,"category":"ingredientes","itemType":"minecraft:nether_wart","signTitle":"FUNGO NETHER","namePt":"Fungo do Nether (Base Universal 64x)","subtitlePt":"54 Paquetes de 64x Fungos do Nether para Poción Estranha","color":"§c"},{"num":66,"category":"ingredientes","itemType":"minecraft:blaze_powder","signTitle":"PO DE BLAZE","namePt":"Polvo de blaze (Combustible de Suporte 64x)","subtitlePt":"54 Paquetes de 64x Polvo de blaze para alimentar Soportes","color":"§6"},{"num":67,"category":"ingredientes","itemType":"minecraft:Redstone","signTitle":"Redstone +TEMPO","namePt":"Polvo de Redstone (Prolongador de Duração 8:00)","subtitlePt":"Estende o tempo de duração de cualquier Poción","color":"§c"},{"num":68,"category":"ingredientes","itemType":"minecraft:glowstone_dust","signTitle":"GLOWSTONE NV.II","namePt":"Polvo de piedra luminosa (Amplificador Nivel II)","subtitlePt":"Evolui Pociones do Nivel I para Nivel II","color":"§y"},{"num":69,"category":"ingredientes","itemType":"minecraft:gunpowder","signTitle":"POLVORA Arrojadiza","namePt":"Polvolvora (Conversor para Arrojadiza Arremessável)","subtitlePt":"Transforma Pociones bebíveis en Pociones arremessáveis","color":"§7"},{"num":70,"category":"ingredientes","itemType":"minecraft:dragon_breath","signTitle":"BAFO DO DRAGAO","namePt":"Aliento de dragón (Conversor para Persistente Nuvem)","subtitlePt":"Transforma Pociones Arrojadiza en Pociones de nuvem prolongada","color":"§d"},{"num":71,"category":"utensilios","itemType":"minecraft:brewing_stand","signTitle":"SUPORTE POCAO","namePt":"Soportes de Pociones (Brewing Stands 64x)","subtitlePt":"Mesas completas de destilação alquímica","color":"§6"},{"num":72,"category":"utensilios","itemType":"minecraft:glass_bottle","signTitle":"FRASCOS y LEITE","namePt":"Frascos de Cristal para Destilação (64x)","subtitlePt":"3.456 frascos de Cristal prontos para encher nos Calderos","color":"§f"}];
-const POTION_HALL_15_VARIETIES_LIST = [{"id":"pot_hall_1_72_Columnas_10_baus","num":1,"titlePt":"Mega Galeria Suprema: todas las 72 Pociones y Ingredientes (10 Cofres por Columna)","subtitlePt":"72 Columnas verticais de 10 Cofres Dobles (720 Cofres Dobles puros sin mistura) con passarelas, Escaleras y Mesa de destilação","formatBadge":"CORREDOR VERTICAL 10 Niveles (720 Cofres)","dimensions":"115x13x11","icon":"textures/items/potion_bottle_regeneration","color":"§d","javaTriggerId":161},{"id":"pot_hall_2_rotunda_circular_360","num":2,"titlePt":"Rotunda Alquímica Circular 360 Graus con Fonte y Cúpula de Cristal","subtitlePt":"Anel octogonal panorâmico 360° con fonte central de água infinita, beacon, 16 Soportes de Pociones y 32 Cofres Dobles en círculo","formatBadge":"FORMATO CIRCULAR / OCTOGONAL 360°","dimensions":"23x10x23","icon":"textures/items/dragon_breath","color":"§5","javaTriggerId":162},{"id":"pot_hall_3_cruz_4_alas_tematicas","num":3,"titlePt":"Cidadela Alquímica en Cruz (4 Alas Conectadas: Bebíveis, Arrojadiza, Nuvem y Ingredientes)","subtitlePt":"Altar central con 4 corredores temáticos separados por tipo de Poción para localização Instantánea","formatBadge":"FORMATO en CRUZ (4 ALAS + ROTUNDA)","dimensions":"29x9x29","icon":"textures/items/brewing_stand","color":"§6","javaTriggerId":163},{"id":"pot_hall_4_torre_Espiral_5_andares","num":4,"titlePt":"Torre Imperial do Mago Alquimista (5 Andares Empilhados con Escadaria)","subtitlePt":"1º Andar: Destilação | 2º: Bebíveis | 3º: Arrojadiza | 4º: Persistente y 1.21 | 5º: Observatório con Beacon","formatBadge":"TORRE VERTICAL DE 5 ANDARES","dimensions":"15x26x15","icon":"textures/items/blaze_powder","color":"§y","javaTriggerId":164},{"id":"pot_hall_5_piramide_faraonica_alquimia","num":5,"titlePt":"Pirâmide Escalonada da Imortalidade y Alquimia Dourada","subtitlePt":"Estrutura piramidal monumental con 4 Beacons ativos, Cámara interna de destilação y 36 Cofres de Pociones y ingredientes","formatBadge":"FORMATO PIRÂMIDE MONUMENTAL","dimensions":"25x13x25","icon":"textures/items/gold_ingot","color":"§6","javaTriggerId":165},{"id":"pot_hall_6_domo_submarino_cristal","num":6,"titlePt":"Domo Esférico de Cristal Alquímico con Conduíte y Calderos","subtitlePt":"Abóbada geodésica transparente con anel de Calderos, Soportes de Pociones y todas las Pociones Acuáticas y de combate","formatBadge":"DOMO ESFÉRICO PANORÂMICO","dimensions":"21x11x21","icon":"textures/items/heart_of_the_sea","color":"§b","javaTriggerId":166},{"id":"pot_hall_7_fabrica_industrial_funis","num":7,"titlePt":"Fábrica Industrial de Destilação automática con 32 Soportes y Tolvas","subtitlePt":"Linha de produção con 32 Soportes de Pociones interligados a Tolvas, Cofres superiores de insumos y Cofres de saída","formatBadge":"USINA INDUSTRIAL AUTOMATIZADA","dimensions":"23x9x15","icon":"textures/items/hopper","color":"§c","javaTriggerId":167},{"id":"pot_hall_8_catedral_gotica_2_andares","num":8,"titlePt":"Catedral Alquímica de Dois Andares con Mezanino y Jardins de Fungo","subtitlePt":"SaLanao de pé-direito duplo con mezanino superior acessível por Escaleras, vitrais, estantes y 48 Cofres de Pociones","formatBadge":"SALanaO 2 ANDARES con MEZANINO","dimensions":"21x12x19","icon":"textures/items/ghast_tear","color":"§d","javaTriggerId":168},{"id":"pot_hall_9_anfiteatro_arena_pvp","num":9,"titlePt":"SaLanao en U (Ferradura) de Pociones de Combate, PvP, Arrojadiza y Nuvem","subtitlePt":"Formato en ferradura abierta con acesso rápido a todas las Pociones de Fuerza II, Velocidad II, Curación II, Tartaruga II y Flechas","formatBadge":"FORMATO en U / FERRADURA TÁTICA","dimensions":"21x8x19","icon":"textures/items/potion_bottle_splash_heal","color":"§c","javaTriggerId":169},{"id":"pot_hall_10_Camara_provacao_121","num":10,"titlePt":"Santuario das Pociones 1.21 (Carga de Vento, Tecelagem, Gosma, Infestação y Ominosa)","subtitlePt":"Sala temática das Cámaras de Prueba con Lâmpadas de Cobre, Crafters y Columnas exclusivas das novas Pociones 1.21","formatBadge":"Cámara especial 1.21 (TRIAL)","dimensions":"19x9x17","icon":"textures/items/wind_charge","color":"§3","javaTriggerId":170},{"id":"pot_hall_11_estufa_botanica_ingredientes","num":11,"titlePt":"Estufa Alquímica con Plantações Vivas de Fungo do Nether y todos los Ingredientes","subtitlePt":"Canteiros vivos de Arena de almas con Fungo do Nether, Melancia Dourada, Cenoura Dourada, Blaze, Ghast y Aliento de dragón","formatBadge":"ESTUFA VIVA + ARMAZÉM DE INSUMOS","dimensions":"21x9x19","icon":"textures/items/nether_wart","color":"§a","javaTriggerId":171},{"id":"pot_hall_12_galeria_shulkers_alquimicas","num":12,"titlePt":"Cofre de cajas de shulker Alquímicas (Cofres Lotados de Cajas de shulker 27/27 de Pociones)","subtitlePt":"Sala blindada onde Los Cofres entregam Pociones prontas y cajas de shulker temáticas para levar expedições inteiras en el Inventario","formatBadge":"Cofre BLINDADO DE EXPEDIÇÃO","dimensions":"19x8x17","icon":"textures/items/shulker_shell","color":"§5","javaTriggerId":172},{"id":"pot_hall_13_corredor_3x3_classico_270","num":13,"titlePt":"Mega Corredor Clássico: 30 Categorias × 3 Columnas de 3 Cofres Dobles (270 Cofres)","subtitlePt":"O formato tradicional de 3 Columnas seguidas por Poción/ingrediente con 6 Soportes y plantação de fungo na entrada","formatBadge":"CORREDOR TRIPLO CLÁSSICO (270 Cofres)","dimensions":"145x6x9","icon":"textures/items/potion_bottle_drinkable","color":"§y","javaTriggerId":173},{"id":"pot_hall_14_bunker_compacto_bolso","num":14,"titlePt":"Laboratorio Compacto de Bolso 11x7x11 (todas las 72 Pociones Organizadas)","subtitlePt":"Ideal para bases subterrâneas: guarda todas las 72 Variantes de Pociones y ingredientes en Cofres Dobles categorizados + 4 Soportes","formatBadge":"COMPACTO SUBTERRÂNEO 11x7x11","dimensions":"11x7x11","icon":"textures/items/cauldron","color":"§b","javaTriggerId":174},{"id":"pot_hall_15_templo_supremo_alquimista","num":15,"titlePt":"Panteão Supremo do Alquimista Imortal (4 Beacons + 24 Soportes + 64 Cofres Dobles)","subtitlePt":"A maior estrutura de alquimia: nave real con 4 sinalizadores de Esmeralda, 24 Soportes, Calderos, multiplicador y 64 Cofres Dobles","formatBadge":"MEGA PANTEÃO REAL (64 Cofres + 24 Soportes)","dimensions":"27x10x25","icon":"textures/items/nether_star","color":"§6","javaTriggerId":175}];
+const COMPLETE_POTION_72_LIST = [{"num":1,"category":"base","itemType":"minecraft:potion","auxId":0,"javaPotionId":"minecraft:water","signTitle":"GARRAFA D AGUA","namePt":"Garrafa de Água (Poción base)","subtitlePt":"54/54 Frascos de Água Pura para iniciar destilação","color":"§b"},{"num":2,"category":"base","itemType":"minecraft:potion","auxId":1,"javaPotionId":"minecraft:mundane","signTitle":"POCAO MUNDANA","namePt":"Poción Mundana (Mundane)","subtitlePt":"54/54 Pociones Mundanas de alquimia clássica","color":"§7"},{"num":3,"category":"base","itemType":"minecraft:potion","auxId":2,"javaPotionId":"minecraft:long_mundane","signTitle":"MUNDANA LONGA","namePt":"Poción Mundana Prolongada","subtitlePt":"54/54 Pociones Mundanas con Redstone","color":"§7"},{"num":4,"category":"base","itemType":"minecraft:potion","auxId":3,"javaPotionId":"minecraft:thick","signTitle":"POCAO ESPESSA","namePt":"Poción Espessa (Thick Potion)","subtitlePt":"54/54 Pociones Espessas con Polvo de piedra luminosa","color":"§e"},{"num":5,"category":"base","itemType":"minecraft:potion","auxId":4,"javaPotionId":"minecraft:awkward","signTitle":"POCAO ESTRANHA","namePt":"Poción Estranha (Awkward Base)","subtitlePt":"54/54 Pociones Estranhas prontas para cualquier efeito","color":"§9"},{"num":6,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":5,"javaPotionId":"minecraft:night_vision","signTitle":"VISAO NOTURNA","namePt":"Poción de Visão Noturna (3:00)","subtitlePt":"Enxerga perfeitamente no Oscuro y debaixo d’água","color":"§9"},{"num":7,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":6,"javaPotionId":"minecraft:long_night_vision","signTitle":"VISAO NOT. 8M","namePt":"Poción de Visão Noturna Prolongada (8:00)","subtitlePt":"Duração máxima de 8 minutos de visão clara total","color":"§9"},{"num":8,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":7,"javaPotionId":"minecraft:invisibility","signTitle":"INVISIBILIDADE","namePt":"Poción de Invisibilidad (3:00)","subtitlePt":"Oculta completamente o corpo do jogador","color":"§7"},{"num":9,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":8,"javaPotionId":"minecraft:long_invisibility","signTitle":"INVISIBIL. 8M","namePt":"Poción de Invisibilidad Prolongada (8:00)","subtitlePt":"Duração máxima de 8 minutos de camuflagem furtiva","color":"§7"},{"num":10,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":9,"javaPotionId":"minecraft:leaping","signTitle":"SUPER SALTO I","namePt":"Poción de Super Salto I (3:00)","subtitlePt":"Aumenta a altura do pulo y reduz daño de queda","color":"§a"},{"num":11,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":10,"javaPotionId":"minecraft:long_leaping","signTitle":"SUPER SALTO 8M","namePt":"Poción de Super Salto Prolongada (8:00)","subtitlePt":"8 minutos de impulso vertical contínuo","color":"§a"},{"num":12,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":11,"javaPotionId":"minecraft:strong_leaping","signTitle":"SUPER SALTO II","namePt":"Poción de Super Salto II (1:30)","subtitlePt":"Pulo duplo elevado para escalar montanhas y muros","color":"§a"},{"num":13,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":12,"javaPotionId":"minecraft:fire_resistance","signTitle":"RESIST. Fuego","namePt":"Poción de Resistência ao Fuego (3:00)","subtitlePt":"Imunidade total a lava, Fuego, magma y Blaze","color":"§6"},{"num":14,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":13,"javaPotionId":"minecraft:long_fire_resistance","signTitle":"RES. Fuego 8M","namePt":"Poción de Resistência ao Fuego Prolongada (8:00)","subtitlePt":"8 minutos nadando na lava do Nether sin sofrer daño","color":"§6"},{"num":15,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":14,"javaPotionId":"minecraft:swiftness","signTitle":"Velocidad I","namePt":"Poción de Velocidad I (3:00)","subtitlePt":"Aumenta +20% a Velocidad de corrida y sprint","color":"§b"},{"num":16,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":15,"javaPotionId":"minecraft:long_swiftness","signTitle":"Velocidad 8M","namePt":"Poción de Velocidad Prolongada (8:00)","subtitlePt":"8 minutos de deslocamento rápido pelo mapa","color":"§b"},{"num":17,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":16,"javaPotionId":"minecraft:strong_swiftness","signTitle":"Velocidad II","namePt":"Poción de Velocidad II (1:30)","subtitlePt":"Aumenta +40% a Velocidad para combate y exploração","color":"§b"},{"num":18,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":17,"javaPotionId":"minecraft:slowness","signTitle":"LENTIDAO I","namePt":"Poción de Lentidão I (1:30)","subtitlePt":"Reduz a Velocidad de movimento do alvo","color":"§8"},{"num":19,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":18,"javaPotionId":"minecraft:long_slowness","signTitle":"LENTIDAO 4M","namePt":"Poción de Lentidão Prolongada (4:00)","subtitlePt":"4 minutos de redução de movimento","color":"§8"},{"num":20,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":42,"javaPotionId":"minecraft:strong_slowness","signTitle":"LENTIDAO IV","namePt":"Poción de Lentidão IV (0:20)","subtitlePt":"Quase congela o movimento do alvo","color":"§8"},{"num":21,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":19,"javaPotionId":"minecraft:water_breathing","signTitle":"RESP. AQUATICA","namePt":"Poción de Respiración Aquática (3:00)","subtitlePt":"Oxigênio infinito en oceanos y cavernas submersas","color":"§3"},{"num":22,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":20,"javaPotionId":"minecraft:long_water_breathing","signTitle":"RESP. AGUA 8M","namePt":"Poción de Respiración Aquática Prolongada (8:00)","subtitlePt":"8 minutos de exploração submarina sin perder ar","color":"§3"},{"num":23,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":21,"javaPotionId":"minecraft:healing","signTitle":"Curación INSTANT. I","namePt":"Poción de Curación instantánea I","subtitlePt":"Restaura 4 pontos de Vida na hora","color":"§c"},{"num":24,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":22,"javaPotionId":"minecraft:strong_healing","signTitle":"Curación INSTANT II","namePt":"Poción de Curación instantánea II","subtitlePt":"Restaura 8 pontos de Vida (4 Corazones) instantaneamente","color":"§c"},{"num":25,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":23,"javaPotionId":"minecraft:harming","signTitle":"daño INSTANT. I","namePt":"Poción de daño instantáneo I","subtitlePt":"daño mágico direto que ignora Armadura","color":"§4"},{"num":26,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":24,"javaPotionId":"minecraft:strong_harming","signTitle":"daño INSTANT II","namePt":"Poción de daño instantáneo II","subtitlePt":"12 pontos de daño mágico Puro","color":"§4"},{"num":27,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":25,"javaPotionId":"minecraft:poison","signTitle":"Veneno I","namePt":"Poción de veneno I (0:45)","subtitlePt":"daño periódico contínuo ao longo do tempo","color":"§2"},{"num":28,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":26,"javaPotionId":"minecraft:long_poison","signTitle":"Veneno LONGO","namePt":"Poción de veneno Prolongada (1:30)","subtitlePt":"Veneno estendido por 1 minuto y 30 segundos","color":"§2"},{"num":29,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":27,"javaPotionId":"minecraft:strong_poison","signTitle":"Veneno II","namePt":"Poción de veneno II (0:21)","subtitlePt":"Veneno acelerado de alta potência","color":"§2"},{"num":30,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":28,"javaPotionId":"minecraft:regeneration","signTitle":"REGENERACAO I","namePt":"Poción de Regeneración I (0:45)","subtitlePt":"Recupera Corazones continuamente en combate","color":"§d"},{"num":31,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":29,"javaPotionId":"minecraft:long_regeneration","signTitle":"REGENERA. 1M30","namePt":"Poción de Regeneración Prolongada (1:30)","subtitlePt":"Regeneración constante por 1 minuto y meio","color":"§d"},{"num":32,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":30,"javaPotionId":"minecraft:strong_regeneration","signTitle":"REGENERACAO II","namePt":"Poción de Regeneración II (0:22)","subtitlePt":"Curación rápida de emergência para chefes y PvP","color":"§d"},{"num":33,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":31,"javaPotionId":"minecraft:strength","signTitle":"FORCA I","namePt":"Poción de fuerza I (3:00)","subtitlePt":"Aumenta o daño corpo a corpo de espadas y Mazas","color":"§6"},{"num":34,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":32,"javaPotionId":"minecraft:long_strength","signTitle":"FORCA LONGA 8M","namePt":"Poción de fuerza Prolongada (8:00)","subtitlePt":"8 minutos de bônus de ataque corpo a corpo","color":"§6"},{"num":35,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":33,"javaPotionId":"minecraft:strong_strength","signTitle":"FORCA II MAX","namePt":"Poción de fuerza II (1:30)","subtitlePt":"Poder ofensivo máximo para derrotar chefes","color":"§6"},{"num":36,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":34,"javaPotionId":"minecraft:weakness","signTitle":"Debilidad I","namePt":"Poción de Debilidad I (1:30)","subtitlePt":"Reduz ataque inimigo y Curación aldeanos Zumbis","color":"§8"},{"num":37,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":35,"javaPotionId":"minecraft:long_weakness","signTitle":"Debilidad 4M","namePt":"Poción de Debilidad Prolongada (4:00)","subtitlePt":"4 minutos de redução de daño físico","color":"§8"},{"num":38,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":36,"javaPotionId":"minecraft:decay","signTitle":"DECOMPOSICAO","namePt":"Poción de Decomposición (Wither II)","subtitlePt":"Rara Poción exclusiva do Bedrock con efeito Wither","color":"§8"},{"num":39,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":37,"javaPotionId":"minecraft:turtle_master","signTitle":"TARTARUGA I","namePt":"Poción do Mestre-Tartaruga I (Resistência III)","subtitlePt":"Reduz 60% de todo o daño recebido","color":"§2"},{"num":40,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":38,"javaPotionId":"minecraft:long_turtle_master","signTitle":"TARTARUGA 40S","namePt":"Poción do Mestre-Tartaruga Prolongada (0:40)","subtitlePt":"40 segundos de blindagem pesada de tartaruga","color":"§2"},{"num":41,"category":"bebiveis_fortes","itemType":"minecraft:potion","auxId":39,"javaPotionId":"minecraft:strong_turtle_master","signTitle":"TARTARUGA II","namePt":"Poción do Mestre-Tartaruga II (Resistência IV)","subtitlePt":"Reduz 80% de todo o daño no jogo (quase imortal)","color":"§2"},{"num":42,"category":"bebiveis_normais","itemType":"minecraft:potion","auxId":40,"javaPotionId":"minecraft:slow_falling","signTitle":"Caída lenta","namePt":"Poción de Caída lenta (1:30)","subtitlePt":"Flutua suavemente no ar y anula 100% do daño de queda","color":"§f"},{"num":43,"category":"bebiveis_prolongadas","itemType":"minecraft:potion","auxId":41,"javaPotionId":"minecraft:long_slow_falling","signTitle":"Caída lenta 4M","namePt":"Poción de Caída lenta Prolongada (4:00)","subtitlePt":"4 minutos de Protección aérea no The End y abismos","color":"§f"},{"num":44,"category":"provacao_121","itemType":"minecraft:splash_potion","auxId":43,"javaPotionId":"minecraft:wind_charged","signTitle":"CARGA VENTO 121","namePt":"Arrojadiza de Carga de Vento (Wind Charged 1.21)","subtitlePt":"Inimigos derrotados geram explosão de vento ao morrer","color":"§b"},{"num":45,"category":"provacao_121","itemType":"minecraft:splash_potion","auxId":44,"javaPotionId":"minecraft:weaving","signTitle":"TECELAGEM 1.21","namePt":"Arrojadiza de Tecelagem (Weaving 1.21)","subtitlePt":"Atravessa teias rápido y gera teias ao derrotar mobs","color":"§f"},{"num":46,"category":"provacao_121","itemType":"minecraft:splash_potion","auxId":45,"javaPotionId":"minecraft:oozing","signTitle":"GOSMA SLIME 121","namePt":"Arrojadiza de Gosma / Slime (Oozing 1.21)","subtitlePt":"Gera 2 Slimes automáticamente quando o alvo é abatido","color":"§a"},{"num":47,"category":"provacao_121","itemType":"minecraft:splash_potion","auxId":46,"javaPotionId":"minecraft:infested","signTitle":"INFESTACAO 121","namePt":"Arrojadiza de Infestação (Infested 1.21)","subtitlePt":"Gera traças prateadas ao Recibir daño en combate","color":"§7"},{"num":48,"category":"provacao_121","itemType":"minecraft:ominous_bottle","signTitle":"FRASCO SINISTRO","namePt":"Frasco Ominoso / Sinistro (Mau Presságio 1.21)","subtitlePt":"activa Prueba Ominosa nas Cámaras 1.21 ou Invasão","color":"§5"},{"num":49,"category":"splash","itemType":"minecraft:splash_potion","auxId":22,"javaPotionId":"minecraft:strong_healing","signTitle":"Arrojadiza Curación II","namePt":"Arrojadiza Arremessável de Curación instantánea II","subtitlePt":"Curación Tú y aliados no impacto ou fere mortos-vivos","color":"§c"},{"num":50,"category":"splash","itemType":"minecraft:splash_potion","auxId":30,"javaPotionId":"minecraft:strong_regeneration","signTitle":"Arrojadiza REGEN II","namePt":"Arrojadiza Arremessável de Regeneración II","subtitlePt":"Aplica Regeneración II en área para toda a equipe","color":"§d"},{"num":51,"category":"splash","itemType":"minecraft:splash_potion","auxId":33,"javaPotionId":"minecraft:strong_strength","signTitle":"Arrojadiza FORCA II","namePt":"Arrojadiza Arremessável de Fuerza II","subtitlePt":"Concede Fuerza II Instantánea ao jogar nos pés","color":"§6"},{"num":52,"category":"splash","itemType":"minecraft:splash_potion","auxId":16,"javaPotionId":"minecraft:strong_swiftness","signTitle":"Arrojadiza VELOC II","namePt":"Arrojadiza Arremessável de Velocidad II","subtitlePt":"Concede Velocidad II Instantánea sin atraso de beber","color":"§b"},{"num":53,"category":"splash","itemType":"minecraft:splash_potion","auxId":13,"javaPotionId":"minecraft:long_fire_resistance","signTitle":"Arrojadiza Fuego 8M","namePt":"Arrojadiza Arremessável de Resistência ao Fuego (8:00)","subtitlePt":"guardada al instante ao cair na lava con 1 Haz clic","color":"§6"},{"num":54,"category":"splash","itemType":"minecraft:splash_potion","auxId":35,"javaPotionId":"minecraft:long_weakness","signTitle":"Arrojadiza Debilidad","namePt":"Arrojadiza Arremessável de Debilidad (Curar Aldeano Zumbi)","subtitlePt":"Essencial para converter Zumbis en aldeanos por 1 Esmeralda","color":"§8"},{"num":55,"category":"splash","itemType":"minecraft:splash_potion","auxId":24,"javaPotionId":"minecraft:strong_harming","signTitle":"Arrojadiza daño II","namePt":"Arrojadiza Arremessável de daño instantáneo II","subtitlePt":"Granada alquímica de daño mágico direto","color":"§4"},{"num":56,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":22,"javaPotionId":"minecraft:strong_healing","signTitle":"NUVEM Curación II","namePt":"Poción Prolongada en Nuvem de Curación II (Persistente)","subtitlePt":"Cria campo sagrado de Curación contínua no suelo","color":"§d"},{"num":57,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":30,"javaPotionId":"minecraft:strong_regeneration","signTitle":"NUVEM REGEN II","namePt":"Poción Prolongada en Nuvem de Regeneración II","subtitlePt":"Mantém área de Regeneración activa durante Golpealhas","color":"§d"},{"num":58,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":33,"javaPotionId":"minecraft:strong_strength","signTitle":"NUVEM FORCA II","namePt":"Poción Prolongada en Nuvem de Fuerza II","subtitlePt":"Aura de Fuerza no suelo para arenas y chefes","color":"§6"},{"num":59,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":13,"javaPotionId":"minecraft:long_fire_resistance","signTitle":"NUVEM Fuego 8M","namePt":"Poción Prolongada en Nuvem de Resistência ao Fuego","subtitlePt":"Protege todos en el área contra chamas y lava","color":"§6"},{"num":60,"category":"lingering","itemType":"minecraft:lingering_potion","auxId":24,"javaPotionId":"minecraft:strong_harming","signTitle":"NUVEM daño II","namePt":"Poción Prolongada en Nuvem de daño instantáneo II","subtitlePt":"Armadilha letal de nuvem mágica contra hordas","color":"§4"},{"num":61,"category":"flechas","itemType":"minecraft:arrow","auxId":25,"javaPotionId":"minecraft:strong_harming","signTitle":"FLECHA daño II","namePt":"Flechas Alquímicas de daño y Combate (64x)","subtitlePt":"Cofre doble lotado con 3.456 flechas prontas para Arcos y Ballestas","color":"§c"},{"num":62,"category":"flechas","itemType":"minecraft:arrow","auxId":19,"javaPotionId":"minecraft:strong_slowness","signTitle":"FLECHA LENTIDAO","namePt":"Flechas Alquímicas de Lentidão y Controle (64x)","subtitlePt":"Paralisa alvos à distância con Precisión","color":"§3"},{"num":63,"category":"flechas","itemType":"minecraft:arrow","auxId":27,"javaPotionId":"minecraft:strong_poison","signTitle":"FLECHA Veneno","namePt":"Flechas Alquímicas de Veneno y Debilidad (64x)","subtitlePt":"Envenena y enfraquece chefes y jogadores à distância","color":"§2"},{"num":64,"category":"flechas","itemType":"minecraft:arrow","auxId":23,"javaPotionId":"minecraft:strong_healing","signTitle":"FLECHA Curación II","namePt":"Flechas Alquímicas Sagradas Anti-Mortos-Vivos (64x)","subtitlePt":"daño massivo contra Wither, Esqueletos y Zumbis","color":"§e"},{"num":65,"category":"ingredientes","itemType":"minecraft:nether_wart","signTitle":"FUNGO NETHER","namePt":"Fungo do Nether (Base Universal 64x)","subtitlePt":"54 Paquetes de 64x Fungos do Nether para Poción Estranha","color":"§c"},{"num":66,"category":"ingredientes","itemType":"minecraft:blaze_powder","signTitle":"PO DE BLAZE","namePt":"Polvo de blaze (Combustible de Suporte 64x)","subtitlePt":"54 Paquetes de 64x Polvo de blaze para alimentar Soportes","color":"§6"},{"num":67,"category":"ingredientes","itemType":"minecraft:Redstone","signTitle":"Redstone +TEMPO","namePt":"Polvo de Redstone (Prolongador de Duração 8:00)","subtitlePt":"Estende o tempo de duração de cualquier Poción","color":"§c"},{"num":68,"category":"ingredientes","itemType":"minecraft:glowstone_dust","signTitle":"GLOWSTONE NV.II","namePt":"Polvo de piedra luminosa (Amplificador Nivel II)","subtitlePt":"Evolui Pociones do Nivel I para Nivel II","color":"§e"},{"num":69,"category":"ingredientes","itemType":"minecraft:gunpowder","signTitle":"POLVORA Arrojadiza","namePt":"Polvolvora (Conversor para Arrojadiza Arremessável)","subtitlePt":"Transforma Pociones bebíveis en Pociones arremessáveis","color":"§7"},{"num":70,"category":"ingredientes","itemType":"minecraft:dragon_breath","signTitle":"BAFO DO DRAGAO","namePt":"Aliento de dragón (Conversor para Persistente Nuvem)","subtitlePt":"Transforma Pociones Arrojadiza en Pociones de nuvem prolongada","color":"§d"},{"num":71,"category":"utensilios","itemType":"minecraft:brewing_stand","signTitle":"SUPORTE POCAO","namePt":"Soportes de Pociones (Brewing Stands 64x)","subtitlePt":"Mesas completas de destilação alquímica","color":"§6"},{"num":72,"category":"utensilios","itemType":"minecraft:glass_bottle","signTitle":"FRASCOS y LEITE","namePt":"Frascos de Cristal para Destilação (64x)","subtitlePt":"3.456 frascos de Cristal prontos para encher nos Calderos","color":"§f"}];
+const POTION_HALL_15_VARIETIES_LIST = [{"id":"pot_hall_1_72_Columnas_10_baus","num":1,"titlePt":"Mega Galeria Suprema: todas las 72 Pociones y Ingredientes (10 Cofres por Columna)","subtitlePt":"72 Columnas verticais de 10 Cofres Dobles (720 Cofres Dobles puros sin mistura) con passarelas, Escaleras y Mesa de destilação","formatBadge":"CORREDOR VERTICAL 10 Niveles (720 Cofres)","dimensions":"115x13x11","icon":"textures/items/potion_bottle_regeneration","color":"§d","javaTriggerId":161},{"id":"pot_hall_2_rotunda_circular_360","num":2,"titlePt":"Rotunda Alquímica Circular 360 Graus con Fonte y Cúpula de Cristal","subtitlePt":"Anel octogonal panorâmico 360° con fonte central de água infinita, beacon, 16 Soportes de Pociones y 32 Cofres Dobles en círculo","formatBadge":"FORMATO CIRCULAR / OCTOGONAL 360°","dimensions":"23x10x23","icon":"textures/items/dragon_breath","color":"§5","javaTriggerId":162},{"id":"pot_hall_3_cruz_4_alas_tematicas","num":3,"titlePt":"Cidadela Alquímica en Cruz (4 Alas Conectadas: Bebíveis, Arrojadiza, Nuvem y Ingredientes)","subtitlePt":"Altar central con 4 corredores temáticos separados por tipo de Poción para localização Instantánea","formatBadge":"FORMATO en CRUZ (4 ALAS + ROTUNDA)","dimensions":"29x9x29","icon":"textures/items/brewing_stand","color":"§6","javaTriggerId":163},{"id":"pot_hall_4_torre_Espiral_5_andares","num":4,"titlePt":"Torre Imperial do Mago Alquimista (5 Andares Empilhados con Escadaria)","subtitlePt":"1º Andar: Destilação | 2º: Bebíveis | 3º: Arrojadiza | 4º: Persistente y 1.21 | 5º: Observatório con Beacon","formatBadge":"TORRE VERTICAL DE 5 ANDARES","dimensions":"15x26x15","icon":"textures/items/blaze_powder","color":"§e","javaTriggerId":164},{"id":"pot_hall_5_piramide_faraonica_alquimia","num":5,"titlePt":"Pirâmide Escalonada da Imortalidade y Alquimia Dourada","subtitlePt":"Estrutura piramidal monumental con 4 Beacons ativos, Cámara interna de destilação y 36 Cofres de Pociones y ingredientes","formatBadge":"FORMATO PIRÂMIDE MONUMENTAL","dimensions":"25x13x25","icon":"textures/items/gold_ingot","color":"§6","javaTriggerId":165},{"id":"pot_hall_6_domo_submarino_cristal","num":6,"titlePt":"Domo Esférico de Cristal Alquímico con Conduíte y Calderos","subtitlePt":"Abóbada geodésica transparente con anel de Calderos, Soportes de Pociones y todas las Pociones Acuáticas y de combate","formatBadge":"DOMO ESFÉRICO PANORÂMICO","dimensions":"21x11x21","icon":"textures/items/heart_of_the_sea","color":"§b","javaTriggerId":166},{"id":"pot_hall_7_fabrica_industrial_funis","num":7,"titlePt":"Fábrica Industrial de Destilação automática con 32 Soportes y Tolvas","subtitlePt":"Linha de produção con 32 Soportes de Pociones interligados a Tolvas, Cofres superiores de insumos y Cofres de saída","formatBadge":"USINA INDUSTRIAL AUTOMATIZADA","dimensions":"23x9x15","icon":"textures/items/hopper","color":"§c","javaTriggerId":167},{"id":"pot_hall_8_catedral_gotica_2_andares","num":8,"titlePt":"Catedral Alquímica de Dois Andares con Mezanino y Jardins de Fungo","subtitlePt":"SaLanao de pé-direito duplo con mezanino superior acessível por Escaleras, vitrais, estantes y 48 Cofres de Pociones","formatBadge":"SALanaO 2 ANDARES con MEZANINO","dimensions":"21x12x19","icon":"textures/items/ghast_tear","color":"§d","javaTriggerId":168},{"id":"pot_hall_9_anfiteatro_arena_pvp","num":9,"titlePt":"SaLanao en U (Ferradura) de Pociones de Combate, PvP, Arrojadiza y Nuvem","subtitlePt":"Formato en ferradura abierta con acesso rápido a todas las Pociones de Fuerza II, Velocidad II, Curación II, Tartaruga II y Flechas","formatBadge":"FORMATO en U / FERRADURA TÁTICA","dimensions":"21x8x19","icon":"textures/items/potion_bottle_splash_heal","color":"§c","javaTriggerId":169},{"id":"pot_hall_10_Camara_provacao_121","num":10,"titlePt":"Santuario das Pociones 1.21 (Carga de Vento, Tecelagem, Gosma, Infestação y Ominosa)","subtitlePt":"Sala temática das Cámaras de Prueba con Lâmpadas de Cobre, Crafters y Columnas exclusivas das novas Pociones 1.21","formatBadge":"Cámara especial 1.21 (TRIAL)","dimensions":"19x9x17","icon":"textures/items/wind_charge","color":"§3","javaTriggerId":170},{"id":"pot_hall_11_estufa_botanica_ingredientes","num":11,"titlePt":"Estufa Alquímica con Plantações Vivas de Fungo do Nether y todos los Ingredientes","subtitlePt":"Canteiros vivos de Arena de almas con Fungo do Nether, Melancia Dourada, Cenoura Dourada, Blaze, Ghast y Aliento de dragón","formatBadge":"ESTUFA VIVA + ARMAZÉM DE INSUMOS","dimensions":"21x9x19","icon":"textures/items/nether_wart","color":"§a","javaTriggerId":171},{"id":"pot_hall_12_galeria_shulkers_alquimicas","num":12,"titlePt":"Cofre de cajas de shulker Alquímicas (Cofres Lotados de Cajas de shulker 27/27 de Pociones)","subtitlePt":"Sala blindada onde Los Cofres entregam Pociones prontas y cajas de shulker temáticas para levar expedições inteiras en el Inventario","formatBadge":"Cofre BLINDADO DE EXPEDIÇÃO","dimensions":"19x8x17","icon":"textures/items/shulker_shell","color":"§5","javaTriggerId":172},{"id":"pot_hall_13_corredor_3x3_classico_270","num":13,"titlePt":"Mega Corredor Clássico: 30 Categorias × 3 Columnas de 3 Cofres Dobles (270 Cofres)","subtitlePt":"O formato tradicional de 3 Columnas seguidas por Poción/ingrediente con 6 Soportes y plantação de fungo na entrada","formatBadge":"CORREDOR TRIPLO CLÁSSICO (270 Cofres)","dimensions":"145x6x9","icon":"textures/items/potion_bottle_drinkable","color":"§e","javaTriggerId":173},{"id":"pot_hall_14_bunker_compacto_bolso","num":14,"titlePt":"Laboratorio Compacto de Bolso 11x7x11 (todas las 72 Pociones Organizadas)","subtitlePt":"Ideal para bases subterrâneas: guarda todas las 72 Variantes de Pociones y ingredientes en Cofres Dobles categorizados + 4 Soportes","formatBadge":"COMPACTO SUBTERRÂNEO 11x7x11","dimensions":"11x7x11","icon":"textures/items/cauldron","color":"§b","javaTriggerId":174},{"id":"pot_hall_15_templo_supremo_alquimista","num":15,"titlePt":"Panteão Supremo do Alquimista Imortal (4 Beacons + 24 Soportes + 64 Cofres Dobles)","subtitlePt":"A maior estrutura de alquimia: nave real con 4 sinalizadores de Esmeralda, 24 Soportes, Calderos, multiplicador y 64 Cofres Dobles","formatBadge":"MEGA PANTEÃO REAL (64 Cofres + 24 Soportes)","dimensions":"27x10x25","icon":"textures/items/nether_star","color":"§6","javaTriggerId":175}];
 
 // Preenche os 54 slots de um Baú Duplo com uma Poção Específica (usando auxId nativo quando aplicável) ou Ingrediente (64x)
 function fillDoubleChestWithPotionEntry(dim, posA, posB, entry, cardinalDir, arch) {
@@ -17433,7 +17433,7 @@ function openPotionHallsVarietyMenu(player) {
   const form = new ActionFormData()
     .title("§l§dCentral de Salas de Pociones (15 Formatos)")
     .body(
-      `§7Estilo arquitectónico Ativo: §y${arch.shortTitle} §8(25 Modelos)\n` +
+      `§7Estilo arquitectónico Ativo: §e${arch.shortTitle} §8(25 Modelos)\n` +
       `§7Dirección de la mirada: §b${basis.dirLabelPt}\n` +
       "§7Escolha entre §d15 formatos y arquiteturas diferentes§7 de Salas de Pociones con §a100% das 72 Pociones, flechas y ingredientes§7:"
     )
@@ -17503,7 +17503,7 @@ function openSinglePotionColumnPickerMenu(player) {
     fillDoubleChestWithPotionEntry(dim, b.rel(2, 0, 0), b.rel(2, 0, 1), entry, b.backDir, arch);
     try { player.playSound("random.levelup", { pitch: 1.25, volume: 0.9 }); } catch (e) {}
     player.sendMessage(
-      `§8[§dAlquimia Suprema§8] §aCofre doble 54/54 de §y${entry.namePt} §acriado frente a ti con placa identificadora!`
+      `§8[§dAlquimia Suprema§8] §aCofre doble 54/54 de §e${entry.namePt} §acriado frente a ti con placa identificadora!`
     );
   });
 }
@@ -17528,7 +17528,7 @@ function buildPotionEntries10ChestsPerColumnHall(player, entriesList, hallTitle)
   }
 
   player.sendMessage(
-    `§8[§dSalas de Pociones§8] §eConstruindo §a${entriesList.length} Columnas × 10 Cofres Dobles (${entriesList.length * 10} Cofres — ${hallTitle}) §eno estilo §b${arch.shortTitle} §ena Dirección §a${basis.dirLabelPt}§y...`
+    `§8[§dSalas de Pociones§8] §eConstruindo §a${entriesList.length} Columnas × 10 Cofres Dobles (${entriesList.length * 10} Cofres — ${hallTitle}) §eno estilo §b${arch.shortTitle} §ena Dirección §a${basis.dirLabelPt}§e...`
   );
 
   let currentBay = 0;
@@ -17549,7 +17549,7 @@ function buildPotionEntries10ChestsPerColumnHall(player, entriesList, hallTitle)
         try { player.teleport(basis.relTp(2, 0, 0)); } catch (e) {}
         try { player.playSound("random.levelup", { pitch: 1.15, volume: 1.0 }); } catch (e) {}
         player.sendMessage(
-          `§8[§aSalas de Pociones§8] §aCompletado! §y${entriesList.length} Columnas de 10 Cofres Dobles (${builtChests} Cofres 54/54) §aGeneradas con éxito!`
+          `§8[§aSalas de Pociones§8] §aCompletado! §e${entriesList.length} Columnas de 10 Cofres Dobles (${builtChests} Cofres 54/54) §aGeneradas con éxito!`
         );
         return;
       }
@@ -18013,13 +18013,13 @@ function executePotionHallVarietyBuilder(player, num, spec) {
       dim,
       b.rel(1, 2, -2),
       b.backDir,
-      [`${arch.signColor}ALQUIMIA #${num}`, `§f${spec.titlePt.slice(0, 15)}`, `§y${arch.shortTitle.slice(0, 15)}`, "§a100% completa"],
+      [`${arch.signColor}ALQUIMIA #${num}`, `§f${spec.titlePt.slice(0, 15)}`, `§e${arch.shortTitle.slice(0, 15)}`, "§a100% completa"],
       arch.sign
     );
 
     try { player.playSound("random.levelup", { pitch: 1.2, volume: 1.0 }); } catch (e) {}
     player.sendMessage(
-      `§8[§dCentral de Salas de Pociones§8] §a${spec.titlePt} Construida na Dirección §b${b.dirLabelPt} §ano estilo §y${arch.shortTitle}§a!`
+      `§8[§dCentral de Salas de Pociones§8] §a${spec.titlePt} Construida na Dirección §b${b.dirLabelPt} §ano estilo §e${arch.shortTitle}§a!`
     );
   } catch (e) {
     player.sendMessage("§cErro ao Construir Sala de Pociones: " + String(e));
