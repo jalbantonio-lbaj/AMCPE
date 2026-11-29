@@ -1,8 +1,8 @@
 {
   "format_version": 2,
   "header": {
-    "name": "SurvivalMenu Pro v26.60.29 [RP - Interface & HUD]",
-    "description": "Texturas e UI para SurvivalMenu Pro (Bedrock 26.60.29). Mantém 100% das conquistas e progressão ativas.",
+    "name": "SurvivalMenu Pro v26.60.29 [RP - Interfaz y HUD]",
+    "description": "Texturas e interfaz para SurvivalMenu Pro (Bedrock 26.60.29). Mantiene activos el 100 % de los logros y la progresión.",
     "uuid": "a95ec8c5-11a4-43fc-b314-50498a639ff5",
     "version": [
       1,
@@ -17,7 +17,7 @@
   },
   "modules": [
     {
-      "description": "Recursos Visuais e Texturas do Menu Survival",
+      "description": "Recursos visuales y texturas del menú de supervivencia",
       "type": "resources",
       "uuid": "919eeca0-e34d-467d-a1de-02660843587d",
       "version": [
