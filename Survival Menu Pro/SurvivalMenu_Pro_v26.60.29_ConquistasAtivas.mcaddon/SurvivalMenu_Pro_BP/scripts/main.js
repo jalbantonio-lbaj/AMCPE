@@ -315,7 +315,7 @@ system.runInterval(() => {
         const items = player.dimension.getEntities({
           location: player.location,
           maxDistance: 16,
-          type: "minecraft:Objeto"
+          type: "minecraft:item"
         });
         for (const it of items) {
           it.teleport(player.location);
@@ -9644,7 +9644,7 @@ function useCajadoTrovaoZeus(player, isSneaking) {
     const entities = dim.getEntities({
       location: player.location,
       maxDistance: 24,
-      excludeTypes: ["minecraft:player", "minecraft:Objeto", "minecraft:xp_orb", "minecraft:villager_v2", "minecraft:iron_golem", "minecraft:wolf", "minecraft:cat", "minecraft:allay", "minecraft:horse"]
+      excludeTypes: ["minecraft:player", "minecraft:item", "minecraft:xp_orb", "minecraft:villager_v2", "minecraft:iron_golem", "minecraft:wolf", "minecraft:cat", "minecraft:allay", "minecraft:horse"]
     });
     for (const ent of entities) {
       if (struckCount >= 18) break;
@@ -9827,7 +9827,7 @@ function useExcaliburVampiricaBlade(player) {
     const targets = dim.getEntities({
       location: player.location,
       maxDistance: 14,
-      excludeTypes: ["minecraft:player", "minecraft:Objeto", "minecraft:xp_orb", "minecraft:villager_v2", "minecraft:iron_golem", "minecraft:wolf", "minecraft:cat", "minecraft:allay", "minecraft:horse", "minecraft:armor_stand"]
+      excludeTypes: ["minecraft:player", "minecraft:item", "minecraft:xp_orb", "minecraft:villager_v2", "minecraft:iron_golem", "minecraft:wolf", "minecraft:cat", "minecraft:allay", "minecraft:horse", "minecraft:armor_stand"]
     });
     for (const t of targets) {
       try {
@@ -9924,7 +9924,7 @@ function useImaQuanticoLootXp(player, isSneaking) {
 
   let pulled = 0;
   try {
-    const items = dim.getEntities({ type: "minecraft:Objeto", location: player.location, maxDistance: 64 });
+    const items = dim.getEntities({ type: "minecraft:item", location: player.location, maxDistance: 64 });
     for (const it of items) {
       it.teleport(player.location);
       pulled++;
@@ -13218,7 +13218,7 @@ function resolveShulkerSpecFromItemStack(itemStack) {
 // Gera um ItemStack de Caja de shulker com os 27 slots do MESMO Objeto JÁ SALVOS no NBT nativo do Minecraft Bedrock!
 // Funciona colocando temporariamente o Bloque de Caja de shulker em workPos, enchendo os 27 slots do container do Bloque com o mesmo Objeto,
 // quebrando com "setblock ... air destroy" para o motor C++ do Bedrock serializar os 27 Objetos no ItemStack dropado,
-// capturando o ItemStack da entidade "minecraft:Objeto" e limpando o Bloque/entidade no mesmo tick!
+// capturando o ItemStack da entidade "minecraft:item" e limpando o Bloque/entidade no mesmo tick!
 function createNativeNbtShulkerItemStack(dim, workPos, chestSpec, pageIndex = 0) {
   if (!dim || !workPos || !chestSpec) return null;
   try {
@@ -13229,7 +13229,7 @@ function createNativeNbtShulkerItemStack(dim, workPos, chestSpec, pageIndex = 0)
     // Limpa eventuais drops antigos no ponto de trabalho antes de Generar
     const centerLoc = { x: workPos.x + 0.5, y: workPos.y + 0.5, z: workPos.z + 0.5 };
     try {
-      const oldDrops = dim.getEntities({ location: centerLoc, maxDistance: 1.8, type: "minecraft:Objeto" });
+      const oldDrops = dim.getEntities({ location: centerLoc, maxDistance: 1.8, type: "minecraft:item" });
       for (const oldEnt of oldDrops) {
         try { oldEnt.remove(); } catch (e) {}
       }
@@ -13247,10 +13247,10 @@ function createNativeNbtShulkerItemStack(dim, workPos, chestSpec, pageIndex = 0)
 
     // 3. Captura o ItemStack serializado da entidade dropada e remove a entidade do mundo imediatamente
     let capturedStack = null;
-    const drops = dim.getEntities({ location: centerLoc, maxDistance: 2.4, type: "minecraft:Objeto" });
+    const drops = dim.getEntities({ location: centerLoc, maxDistance: 2.4, type: "minecraft:item" });
     for (const ent of drops) {
       try {
-        const itemComp = ent.getComponent("minecraft:Objeto");
+        const itemComp = ent.getComponent("minecraft:item");
         const st = itemComp?.itemStack;
         if (st && st.typeId && st.typeId.includes("shulker_box") && !capturedStack) {
           capturedStack = st.clone ? st.clone() : st;
@@ -16641,7 +16641,7 @@ function executeFuncionalidadeItem(player, num) {
       }
       player.sendMessage(found.length > 0 ? `§8[§dScanner 24m§8] §aEncontrados:\n${found.join("\n")}` : "§8[§dScanner 24m§8] §7Nenhum spawner ou Mineral raro detectado nos 20 Bloques imediatos.");
     } else if (num === 10) {
-      const items = dim.getEntities({ location: player.location, maxDistance: 48, type: "minecraft:Objeto" });
+      const items = dim.getEntities({ location: player.location, maxDistance: 48, type: "minecraft:item" });
       const orbs = dim.getEntities({ location: player.location, maxDistance: 48, type: "minecraft:xp_orb" });
       for (const it of items) it.teleport(player.location);
       for (const ob of orbs) ob.teleport(player.location);
