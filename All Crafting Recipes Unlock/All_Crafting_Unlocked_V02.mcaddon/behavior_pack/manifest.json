@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "All Crafting Unlocked V02",
+    "description": "Unlocks all crafting recipes instantly.\nSurvival Friendly.\nMade by Creator Studios",
+    "uuid": "ba575f28-9152-4891-93ce-fcb517de3c7d",
+    "version": [
+      0,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "98bb21b9-7083-4d38-82ed-dbbc924faeda",
+      "version": [
+        0,
+        2,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "817f48e0-8da9-4f60-88e1-612e5880fb5b",
+      "version": [
+        0,
+        2,
+        0
+      ]
+    }
+  ]
+}

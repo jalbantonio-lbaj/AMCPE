@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "All Crafting Unlocked V02",
+    "description": "Resource pack for All Crafting Unlocked V02.\nMade by Creator Studios",
+    "uuid": "817f48e0-8da9-4f60-88e1-612e5880fb5b",
+    "version": [
+      0,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "bbb091ba-13a3-42ec-a7ee-a41d1cae8581",
+      "version": [
+        0,
+        2,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "ba575f28-9152-4891-93ce-fcb517de3c7d",
+      "version": [
+        0,
+        2,
+        0
+      ]
+    }
+  ]
+}
