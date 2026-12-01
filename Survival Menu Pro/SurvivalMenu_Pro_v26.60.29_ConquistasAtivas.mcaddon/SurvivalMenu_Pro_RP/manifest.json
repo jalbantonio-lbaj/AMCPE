@@ -1,36 +1,19 @@
 {
   "format_version": 2,
   "header": {
-    "name": "SurvivalMenu Pro v26.60.29 [RP - Recursos visuales]",
-    "description": "Texturas y recursos visuales de SurvivalMenu Pro para Minecraft Bedrock 26.60.29. Compatible con el paquete de datos y con los logros activos.",
+    "name": "SurvivalMenu Pro v26.60.29 v.01 [RP - Recursos visuales]",
+    "description": "Texturas y recursos visuales de SurvivalMenu Pro para Minecraft Bedrock 26.60.29. Compatible con el paquete de datos traducido y con los logros activos.",
     "uuid": "a95ec8c5-11a4-43fc-b314-50498a639ff5",
-    "version": [
-      1,
-      0,
-      0
-    ],
-    "min_engine_version": [
-      1,
-      21,
-      0
-    ]
+    "version": [1, 0, 1],
+    "min_engine_version": [1, 21, 0]
   },
   "modules": [
     {
       "description": "Texturas y recursos visuales del menú de supervivencia",
       "type": "resources",
       "uuid": "919eeca0-e34d-467d-a1de-02660843587d",
-      "version": [
-        1,
-        0,
-        0
-      ]
+      "version": [1, 0, 1]
     }
   ],
-  "metadata": {
-    "authors": [
-      "BedrockForge"
-    ],
-    "product_type": "addon"
-  }
+  "metadata": {"authors": ["BedrockForge"], "product_type": "addon"}
 }
