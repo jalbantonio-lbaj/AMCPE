@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "SurvivalMenu Pro v26.60.29 [BP - Datos y scripts]",
-    "description": "Menú de supervivencia, forja de armaduras y herramientas, catálogo de objetos, multiplicador, granjas y poderes. Mantiene los logros activos en Minecraft Bedrock 26.60.29.",
+    "name": "SurvivalMenu Pro v.01 [BP - Datos y scripts]",
+    "description": "Menú de supervivencia, forja de armaduras y herramientas, catálogo de objetos, multiplicador, granjas y poderes. Traducción al español de México.",
     "uuid": "d25386d4-dbfb-4a7e-8847-c86099eeb4d2",
     "version": [
       1,
       0,
-      0
+      1
     ],
     "min_engine_version": [
       1,
@@ -17,13 +17,13 @@
   },
   "modules": [
     {
-      "description": "Datos, objetos y recetas del menú de supervivencia (26.60.29)",
+      "description": "Datos, objetos y recetas del menú de supervivencia en español de México.",
       "type": "data",
       "uuid": "ae682fe1-cf93-463f-9c45-0796b53f74af",
       "version": [
         1,
         0,
-        0
+        1
       ]
     },
     {
@@ -34,7 +34,7 @@
       "version": [
         1,
         0,
-        0
+        1
       ],
       "entry": "scripts/main.js"
     }
@@ -53,7 +53,7 @@
       "version": [
         1,
         0,
-        0
+        1
       ]
     }
   ],
