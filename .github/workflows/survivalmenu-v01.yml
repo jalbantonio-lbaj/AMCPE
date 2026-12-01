@@ -1,0 +1,51 @@
+name: Empaquetar SurvivalMenu Pro v.01
+
+on:
+  push:
+    branches:
+      - SurvivalMenu_Pro_v.01_es-MX
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validar sintaxis del script
+        run: |
+          node --check "Survival Menu Pro/SurvivalMenu_Pro_v26.60.29_ConquistasAtivas.mcaddon/SurvivalMenu_Pro_BP/scripts/main.js"
+
+      - name: Validar archivos JSON
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path("Survival Menu Pro/SurvivalMenu_Pro_v26.60.29_ConquistasAtivas.mcaddon")
+          files = list(root.rglob("*.json"))
+          for file in files:
+              with file.open(encoding="utf-8") as stream:
+                  json.load(stream)
+          print(f"JSON válidos: {len(files)}")
+          PY
+
+      - name: Crear paquete MCAddon v.01
+        run: |
+          ROOT="Survival Menu Pro/SurvivalMenu_Pro_v26.60.29_ConquistasAtivas.mcaddon"
+          mkdir -p package
+          (cd "$ROOT/SurvivalMenu_Pro_BP" && zip -qr "$GITHUB_WORKSPACE/package/SurvivalMenu_Pro_BP.mcpack" .)
+          (cd "$ROOT/SurvivalMenu_Pro_RP" && zip -qr "$GITHUB_WORKSPACE/package/SurvivalMenu_Pro_RP.mcpack" .)
+          (cd package && zip -q "SurvivalMenu_Pro_v.01.mcaddon" SurvivalMenu_Pro_BP.mcpack SurvivalMenu_Pro_RP.mcpack)
+
+      - name: Publicar paquete descargable
+        uses: actions/upload-artifact@v4
+        with:
+          name: SurvivalMenu_Pro_v.01
+          path: package/SurvivalMenu_Pro_v.01.mcaddon
+          if-no-files-found: error
+          retention-days: 30
