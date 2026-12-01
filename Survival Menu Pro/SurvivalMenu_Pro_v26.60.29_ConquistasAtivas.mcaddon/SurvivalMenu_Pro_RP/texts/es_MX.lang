@@ -1,4 +1,4 @@
 pack.name=SurvivalMenu Pro v26.60.29 [RP - Recursos visuales]
 pack.description=Texturas y recursos visuales de SurvivalMenu Pro para Minecraft Bedrock 26.60.29. Compatible con el paquete de datos y con los logros activos.
 item.survivalmenu:amuleto.name=§a§lTeclado y menú de supervivencia 26.60.29
-item.survivalmenu:graveto_identificador.name=§b§lVarita identificadora de cofres (coloca un marco luminoso con el objeto)
+item.survivalmenu:graveto_identificador.name=§b§lVarita para identificar cofres (coloca un marco luminoso con el objeto)
