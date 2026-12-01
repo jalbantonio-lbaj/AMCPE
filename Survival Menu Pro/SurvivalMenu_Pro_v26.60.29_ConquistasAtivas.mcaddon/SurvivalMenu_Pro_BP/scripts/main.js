@@ -406,13 +406,13 @@ function openMainMenu(player) {
     .button("§l§6Arsenal de armaduras y herramientas\n§r§8244 columnas puras sin mezclas y galería de las 18 plantillas", "textures/items/netherite_chestplate")
     .button("§l§6Panel de forja y encantamientos\n§r§8Forja armaduras, armas y herramientas; 5 cajas de shulker", "textures/items/diamond_chestplate")
     .button("§l§6Centro de 20 kits y granjas\n§r§8Kit de granja de oro y XP, más otros 19 kits en cofres dobles o cajas de shulker", "textures/items/trident")
-    .button("§l§bOrganizador inteligente y reparación\n§r§8Quick-Stack en Cofres cercanos, ordenar Cofre, compactador 9x y reparación", "textures/items/hopper")
+    .button("§l§bOrganizador inteligente y reparación\n§r§8Apilado rápido en Cofres cercanos, ordenar Cofre, compactador 9x y reparación", "textures/items/hopper")
     .button("§l§bVara identificadora y multiplicador\n§r§8marco brillante Automática en los Cofres y estación multiplicadora", "textures/items/stick")
     .button("§l§dMultiplicador de Objetos y yunque\n§r§8Clona Objetos, genera cajas de shulker llenas y renombra con colores", "textures/items/shulker_shell")
     .button("§l§bCatálogo universal de objetos\n§r§8buscar más de 1.600 Objetos del juego o Obtener por ID", "textures/items/diamond")
     .button("§l§5Mega almacén y salas de cofres\n§r§825 estilos arquitectónicos, 20 nuevas salas de cofres, sectores y pociones", "textures/items/chest_minecart")
     .button("§l§dSala de encantamientos y 42 aldeanos\n§r§842 libros al nivel máximo, materiales y trueques por 1 Esmeralda", "textures/items/book_enchanted")
-    .button("§l§b§l§bTrampa de Mobs definitiva (18 pisos)\n§r§8§r§8construir a estructura en el cielo y Generar o Cofre con Los materiales exactos", "textures/items/bucket_water")
+    .button("§l§b§l§bTrampa de Mobs definitiva (18 pisos)\n§r§8§r§8construir la estructura en el cielo y generar el cofre con los materiales exactos", "textures/items/bucket_water")
     .button("§l§aGranjas automáticas, mascotas y Tocadiscos\n§r§8caña y Bambú, Lana 16 Colores, generador de Piedra, caballo real y discos", "textures/items/reeds")
     .button("§l§cConstructor de salas y horno 64x\n§r§820 Salas especiales, Horno 64x, Cofre 360 grados, Centro del Nether y abrigo", "textures/items/blast_furnace")
     .button("§l§ePuntos de referencia, dimensiones y vuelo\n§r§85 puntos guardados, viaja al Nether o al End y vuelve al lugar de tu muerte", "textures/items/ender_pearl")
@@ -1294,7 +1294,7 @@ function openDuplicatorMenu(player) {
       `§7Objeto actual en la mano: §e${handName}\n` +
       "§7Bloque multiplicador: haz clic para agregar paquetes o golpéalo para generar una caja de shulker llena."
     )
-    .button("§l§dEstação del Bloque Multiplicador y Cofre doble\n§r§8Instala el bloque multiplicador frente a ti, listo para usarse", "textures/items/compass_item")
+    .button("§l§dEstación del Bloque Multiplicador y Cofre doble\n§r§8Instala el bloque multiplicador frente a ti, listo para usarse", "textures/items/compass_item")
     .button("§l§bGenerar caja de shulker llena con el Objeto de tu mano\n§r§827 espacios completos con hasta 1,728 Objetos o 27 copias del equipo", "textures/items/shulker_shell")
     .button("§l§aMultiplicar Objeto de la mano (cantidad libre)\n§r§8Elige cualquier cantidad exacta, como 64, 500 o 2,304", "textures/items/nether_star")
     .button("§l§bElegir Objeto del inventario para multiplicar\n§r§8Selecciona cualquier espacio del inventario para clonarlo", "textures/items/chest_minecart")
@@ -1808,7 +1808,7 @@ function openMultiWaypointsMenu(player) {
           z: Math.floor(loc.z),
           dimension: player.dimension.id
         }));
-        player.sendMessage(`§8[§aWaypoints§8] §aguardado "${name}" en el Espacio #${slotNum}!`);
+        player.sendMessage(`§8[§aPuntos de referencia§8] §aguardado "${name}" en el Espacio #${slotNum}!`);
       });
     } else {
       const data = JSON.parse(String(existing));
@@ -1822,7 +1822,7 @@ function openMultiWaypointsMenu(player) {
         if (aRes.selection === 0) {
           const dim = world.getDimension(data.dimension);
           player.teleport({ x: data.x + 0.5, y: data.y, z: data.z + 0.5 }, { dimension: dim });
-          player.sendMessage(`§8[§aWaypoints§8] §bTeleportado para ${data.name}!`);
+          player.sendMessage(`§8[§aPuntos de referencia§8] §bTeleportado para ${data.name}!`);
         } else if (aRes.selection === 1) {
           const loc = player.location;
           player.setDynamicProperty(key, JSON.stringify({
@@ -1832,10 +1832,10 @@ function openMultiWaypointsMenu(player) {
             z: Math.floor(loc.z),
             dimension: player.dimension.id
           }));
-          player.sendMessage(`§8[§aWaypoints§8] §ePosición de ${data.name} actualizada!`);
+          player.sendMessage(`§8[§aPuntos de referencia§8] §ePosición de ${data.name} actualizada!`);
         } else if (aRes.selection === 2) {
           player.setDynamicProperty(key, undefined);
-          player.sendMessage("§8[§aWaypoints§8] §cWaypoint eliminado.");
+          player.sendMessage("§8[§aPuntos de referencia§8] §cPunto de referencia eliminado.");
         }
       });
     }
@@ -16683,7 +16683,7 @@ function executeFuncionalidadeItem(player, num) {
           safeSetBlock(dim, b.rel(f, 1, -1), "minecraft:torch");
         }
       }
-      player.sendMessage("§8[§6Túnel 3x3§8] §aGaleria de Minería 3x3x15 iluminada abierta en la Dirección de tu mirada!");
+      player.sendMessage("§8[§6Túnel 3x3§8] §aGalería de Minería 3x3x15 iluminada abierta en la Dirección de tu mirada!");
     } else if (num === 15) {
       for (let step = 1; step <= 20; step++) {
         const dyBase = -step;
