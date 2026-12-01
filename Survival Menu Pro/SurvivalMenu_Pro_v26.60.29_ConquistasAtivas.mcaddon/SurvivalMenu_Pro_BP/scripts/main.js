@@ -42,7 +42,7 @@ world.afterEvents.playerSpawn.subscribe((event) => {
   if (initialSpawn) {
     system.runTimeout(() => {
       try {
-        player.sendMessage("§8[§aSurvivalMenu Para el v26.60.29§8] §f¡Supermenú, arsenal vanilla de 244 columnas y multiplicador cargados! §aLogros activos.");
+        player.sendMessage("§8[§aSurvivalMenu Pro v26.60.29§8] §f¡Supermenú, arsenal vanilla de 244 columnas y multiplicador cargados! §aLogros activos.");
         player.sendMessage("§7Atajos sin objeto: §emira hacia abajo y agáchate 2 veces (armaduras) §7o §bmira hacia arriba y agáchate 2 veces (menú)");
         if (!player.getDynamicProperty("survivalmenu:received_book")) {
           const inv = player.getComponent("minecraft:inventory")?.container;
@@ -394,7 +394,7 @@ function openMainMenu(player) {
   try { player.playSound("random.pop", { pitch: 1.2, volume: 0.8 }); } catch (e) {}
   const basis = getLookBasis(player);
   const form = new ActionFormData()
-    .title("§l§2SurvivalMenu Para el v26.60.29")
+    .title("§l§2SurvivalMenu Pro v26.60.29")
     .body(
       "§7Modo Supervivencia §8| §aLogros: activos\n" +
       `§7Dirección de la mirada para construir: §b${basis.dirLabelPt}\n` +
