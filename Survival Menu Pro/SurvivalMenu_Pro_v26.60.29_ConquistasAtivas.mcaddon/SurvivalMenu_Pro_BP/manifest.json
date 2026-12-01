@@ -1,66 +1,32 @@
 {
   "format_version": 2,
   "header": {
-    "name": "SurvivalMenu Pro v26.60.29 [BP - Datos y scripts]",
-    "description": "Menú de supervivencia, forja de armaduras y herramientas, catálogo de objetos, multiplicador, granjas y poderes. Mantiene los logros activos en Minecraft Bedrock 26.60.29.",
+    "name": "SurvivalMenu Pro v26.60.29 v.01 [BP - Datos y scripts]",
+    "description": "Menú de supervivencia, forja de armaduras y herramientas, catálogo de objetos, multiplicador, granjas y poderes. Traducción al español de México; conserva los logros activos en Minecraft Bedrock 26.60.29.",
     "uuid": "d25386d4-dbfb-4a7e-8847-c86099eeb4d2",
-    "version": [
-      1,
-      0,
-      0
-    ],
-    "min_engine_version": [
-      1,
-      21,
-      0
-    ]
+    "version": [1, 0, 1],
+    "min_engine_version": [1, 21, 0]
   },
   "modules": [
     {
       "description": "Datos, objetos y recetas del menú de supervivencia (26.60.29)",
       "type": "data",
       "uuid": "ae682fe1-cf93-463f-9c45-0796b53f74af",
-      "version": [
-        1,
-        0,
-        0
-      ]
+      "version": [1, 0, 1]
     },
     {
       "description": "Motor de Script API para menús e interacciones de supervivencia",
       "language": "javascript",
       "type": "script",
       "uuid": "011fbcf0-788f-495a-b329-b068fd5f9e0a",
-      "version": [
-        1,
-        0,
-        0
-      ],
+      "version": [1, 0, 1],
       "entry": "scripts/main.js"
     }
   ],
   "dependencies": [
-    {
-      "module_name": "@minecraft/server",
-      "version": "1.14.0"
-    },
-    {
-      "module_name": "@minecraft/server-ui",
-      "version": "1.3.0"
-    },
-    {
-      "uuid": "a95ec8c5-11a4-43fc-b314-50498a639ff5",
-      "version": [
-        1,
-        0,
-        0
-      ]
-    }
+    {"module_name": "@minecraft/server", "version": "1.14.0"},
+    {"module_name": "@minecraft/server-ui", "version": "1.3.0"},
+    {"uuid": "a95ec8c5-11a4-43fc-b314-50498a639ff5", "version": [1, 0, 1]}
   ],
-  "metadata": {
-    "authors": [
-      "BedrockForge"
-    ],
-    "product_type": "addon"
-  }
+  "metadata": {"authors": ["BedrockForge"], "product_type": "addon"}
 }
