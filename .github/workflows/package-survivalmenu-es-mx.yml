@@ -1,0 +1,28 @@
+name: Package SurvivalMenu Pro es-MX v.01
+
+on:
+  push:
+    branches:
+      - SurvivalMenu-Pro-es-MX-v.01
+    paths:
+      - 'Survival Menu Pro/SurvivalMenu_Pro_v26.60.29_ConquistasAtivas.mcaddon/**'
+      - '.github/workflows/package-survivalmenu-es-mx.yml'
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build installable mcaddon
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "Survival Menu Pro/SurvivalMenu_Pro_v26.60.29_ConquistasAtivas.mcaddon"
+          zip -qr "$GITHUB_WORKSPACE/SurvivalMenu_Pro_v26.60.29_ConquistasAtivas v.01.mcaddon" SurvivalMenu_Pro_BP SurvivalMenu_Pro_RP
+          unzip -t "$GITHUB_WORKSPACE/SurvivalMenu_Pro_v26.60.29_ConquistasAtivas v.01.mcaddon"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SurvivalMenu_Pro_v26.60.29_ConquistasAtivas-v.01
+          path: SurvivalMenu_Pro_v26.60.29_ConquistasAtivas v.01.mcaddon
+          if-no-files-found: error
+          retention-days: 30
